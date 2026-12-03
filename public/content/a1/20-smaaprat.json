@@ -1,0 +1,98 @@
+{
+  "id": "a1-20",
+  "level": "A1",
+  "nr": 20,
+  "title": "Småprat",
+  "titleDe": "Smalltalk und Meinungen",
+  "intro": "Meinungen äußern, Gefühle zeigen und Smalltalk – mit den kleinen Wörtern, die Norwegisch natürlich klingen lassen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "synes, tro, mene",
+      "md": [
+        "Drei Verben für „meinen“ – eine häufige Fehlerquelle:",
+        "| Verb | wann? | Beispiel |",
+        "|---|---|---|",
+        "| [[synes]] | persönlicher Eindruck, Geschmack (finden) | [[Jeg synes Bergen er vakker.]] |",
+        "| [[tro]] | vermuten, glauben | [[Jeg tror det blir regn.]] |",
+        "| [[mene]] | Standpunkt, Überzeugung (meinen) | [[Jeg mener at skatten er for høy.]] |",
+        "- „Ich finde den Film gut“ → [[Jeg synes filmen er bra.]] – **nicht** *tror*.",
+        "- [[Hva synes du om …?]] – Was hältst du von …?",
+        "- [[Hva mener du?]] – Was meinst du (damit)?"
+      ]
+    },
+    {
+      "title": "Reflexive Verben und kleine Wörter",
+      "md": [
+        "Reflexivpronomen: [[meg]], [[deg]], [[seg]], [[oss]], [[dere]], [[seg]] – wie *mich, dich, sich …*",
+        "- [[Jeg gleder meg til ferien.]] – Ich freue mich auf den Urlaub.",
+        "- [[Vi koser oss.]] – Wir machen es uns gemütlich.",
+        "- [[Hun interesserer seg for økonomi.]] – Sie interessiert sich für Wirtschaft.",
+        "## Kleine Wörter mit großer Wirkung",
+        "- [[jo]] – ja, doch (wie bekannt): [[Det er jo fint!]]",
+        "- [[vel]] – wohl, doch (Bitte um Bestätigung): [[Du kommer vel?]]",
+        "- [[nok]] – wohl, sicher (Vermutung): [[Det går nok bra.]]",
+        "> [[kos]] / [[koselig]] ist ein Schlüsselwort der norwegischen Kultur: Gemütlichkeit mit Kerzen, Kaffee, Familie und Freunden."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Meinungen und Gefühle",
+      "words": [
+        { "nb": "synes", "pos": "verb", "forms": ["synes", "syntes", "syntes"], "de": "finden, meinen (Eindruck)", "en": "to think, to find", "note": "Präsens auch: syns.", "ex": ["Hva synes du om Bergen?", "Was hältst du von Bergen?"] },
+        { "nb": "tro", "pos": "verb", "forms": ["tror", "trodde", "trodd"], "de": "glauben", "en": "to believe, to think", "ex": ["Jeg tror det blir regn i morgen.", "Ich glaube, morgen gibt es Regen."] },
+        { "nb": "mene", "pos": "verb", "forms": ["mener", "mente", "ment"], "de": "meinen", "en": "to mean; to hold the view", "ex": ["Hva mener du?", "Was meinst du?"] },
+        { "nb": "glad", "pos": "adj", "forms": ["glad", "glade"], "de": "froh", "en": "happy, glad", "note": "„glad i“ = gern haben, lieben: Jeg er glad i deg.", "ex": ["Jeg er glad for at du kom.", "Ich freue mich, dass du gekommen bist."] },
+        { "nb": "redd", "pos": "adj", "forms": ["redd", "redde"], "de": "ängstlich", "en": "afraid", "note": "„redd for“ = Angst haben vor.", "ex": ["Barnet er redd for hunden.", "Das Kind hat Angst vor dem Hund."] },
+        { "nb": "fornøyd", "pos": "adj", "forms": ["fornøyd", "fornøyde"], "de": "zufrieden", "en": "satisfied", "ex": ["Er du fornøyd med jobben?", "Bist du mit der Arbeit zufrieden?"] },
+        { "nb": "sur", "pos": "adj", "forms": ["surt", "sure"], "de": "sauer (Geschmack und Laune)", "en": "sour; grumpy", "ex": ["Hvorfor er du så sur i dag?", "Warum bist du heute so schlecht gelaunt?"] },
+        { "nb": "lei seg", "pos": "uttr", "de": "traurig", "en": "sad, sorry", "note": "„lei av“ = etwas satt haben.", "ex": ["Hun er lei seg fordi katten er syk.", "Sie ist traurig, weil die Katze krank ist."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg synes norsk er et fint språk.", "de": "Ich finde, Norwegisch ist eine schöne Sprache." },
+        { "nb": "Tror du det blir sol i morgen?", "de": "Glaubst du, morgen scheint die Sonne?" },
+        { "nb": "Hun er glad i jobben sin.", "de": "Sie mag ihre Arbeit sehr." }
+      ]
+    },
+    {
+      "title": "Freuen, treffen, grüßen",
+      "words": [
+        { "id": "glede-seg", "nb": "glede seg", "pos": "verb", "forms": ["gleder seg", "gledet seg", "gledet seg"], "de": "sich freuen", "en": "to look forward", "note": "„glede seg til“ = sich freuen auf.", "ex": ["Barna gleder seg til jul.", "Die Kinder freuen sich auf Weihnachten."] },
+        { "id": "interessere-seg", "nb": "interessere seg", "pos": "verb", "forms": ["interesserer seg", "interesserte seg", "interessert seg"], "de": "sich interessieren", "en": "to be interested", "note": "„interessere seg for“ = sich interessieren für.", "ex": ["Han interesserer seg for økonomi.", "Er interessiert sich für Wirtschaft."] },
+        { "id": "kose-seg", "nb": "kose seg", "pos": "verb", "forms": ["koser seg", "koste seg", "kost seg"], "de": "es sich gemütlich machen, genießen", "en": "to have a nice time", "note": "„Kos deg!“ = Viel Spaß! Lass es dir gut gehen!", "ex": ["De koser seg på hytta.", "Sie machen es sich in der Hütte gemütlich."] },
+        { "nb": "hilse", "pos": "verb", "forms": ["hilser", "hilste", "hilst"], "de": "grüßen", "en": "to greet", "note": "„hilse på“ = begrüßen, kennenlernen; „Hils fra meg!“ = Grüß von mir!", "ex": ["Hun hilser på naboen.", "Sie grüßt den Nachbarn."] },
+        { "nb": "treffe", "pos": "verb", "forms": ["treffer", "traff", "truffet"], "de": "treffen", "en": "to meet", "ex": ["Jeg traff en gammel venn i byen.", "Ich habe in der Stadt einen alten Freund getroffen."] },
+        { "nb": "snakkes", "pos": "uttr", "de": "bis bald, man hört sich", "en": "talk to you later", "ex": ["Ha det, snakkes!", "Tschüss, bis bald!"] },
+        { "nb": "kanskje", "pos": "adv", "de": "vielleicht", "en": "maybe", "ex": ["Vi kan kanskje ta en kaffe?", "Wir könnten vielleicht einen Kaffee trinken?"] },
+        { "nb": "selvfølgelig", "pos": "adv", "de": "selbstverständlich", "en": "of course", "ex": ["Selvfølgelig kan du komme!", "Selbstverständlich kannst du kommen!"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg gleder meg til helga!", "de": "Ich freue mich aufs Wochenende!" },
+        { "nb": "Kos deg i Bergen!", "de": "Viel Spaß in Bergen!" },
+        { "nb": "Hyggelig å treffe deg!", "de": "Schön, dich zu treffen!" },
+        { "nb": "Hils fra meg!", "de": "Grüß schön von mir!" }
+      ]
+    },
+    {
+      "title": "Kleine Wörter",
+      "words": [
+        { "nb": "vel", "pos": "adv", "de": "wohl, doch (Bestätigung erwartet)", "en": "surely, I suppose", "ex": ["Du kommer vel i morgen?", "Du kommst doch morgen, oder?"] },
+        { "nb": "jo", "pos": "adv", "de": "ja, doch (bekannt)", "en": "after all, you know", "note": "Auch als Antwort: „Jo!“ = doch! (auf eine verneinte Frage).", "ex": ["Det er jo fint vær i dag!", "Es ist doch schönes Wetter heute!"] },
+        { "nb": "nok", "pos": "adv", "de": "wohl, sicher; genug", "en": "probably; enough", "ex": ["Det blir nok regn i morgen.", "Morgen regnet es wohl."] },
+        { "nb": "egentlig", "pos": "adv", "de": "eigentlich", "en": "actually", "ex": ["Hva gjør du egentlig?", "Was machst du eigentlich?"] },
+        { "nb": "veldig", "pos": "adv", "de": "sehr", "en": "very", "ex": ["Det var veldig hyggelig!", "Das war sehr schön!"] },
+        { "nb": "mye", "pos": "adv", "de": "viel", "en": "much, a lot", "ex": ["Hun jobber mye.", "Sie arbeitet viel."] },
+        { "nb": "helt", "pos": "adv", "de": "ganz, völlig", "en": "completely", "ex": ["Det er helt greit.", "Das ist völlig in Ordnung."] },
+        { "nb": "ganske", "pos": "adv", "de": "ziemlich", "en": "quite, rather", "ex": ["Det er ganske kaldt i dag.", "Heute ist es ziemlich kalt."] },
+        { "nb": "koselig", "pos": "adj", "forms": ["koselig", "koselige"], "de": "gemütlich, nett", "en": "cosy, nice", "ex": ["For et koselig hus!", "Was für ein gemütliches Haus!"] }
+      ],
+      "sentences": [
+        { "nb": "Takk for sist!", "de": "Danke fürs letzte Mal!" },
+        { "nb": "Det er jo ganske koselig her.", "de": "Es ist doch ziemlich gemütlich hier." },
+        { "nb": "Du er vel ikke sur?", "de": "Du bist doch nicht sauer?" },
+        { "nb": "Det var egentlig veldig hyggelig.", "de": "Es war eigentlich sehr nett." }
+      ]
+    }
+  ]
+}

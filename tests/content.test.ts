@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { buildContent } from '../src/core/content';
+import { buildContent, setContent } from '../src/core/content';
+import { wordDistractors } from '../src/session/distractors';
 import type { LessonRaw, Manifest } from '../src/types';
 
 const root = join(process.cwd(), 'public', 'content');
@@ -23,5 +24,12 @@ describe('Inhalte', () => {
   });
   it('Formenindex findet gebeugte Formen', () => {
     expect(C.formIndex.size).toBeGreaterThan(C.words.length);
+  });
+  it('jedes Wort hat genug eindeutige Ablenker', () => {
+    setContent(C);
+    for (const w of C.words) {
+      expect(wordDistractors(w, 3, 'de').length, w.nb).toBe(3);
+      expect(wordDistractors(w, 3, 'nb').length, w.nb).toBe(3);
+    }
   });
 });

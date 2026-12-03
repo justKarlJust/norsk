@@ -1,0 +1,97 @@
+{
+  "id": "a1-17",
+  "level": "A1",
+  "nr": 17,
+  "title": "Offentlige kontorer",
+  "titleDe": "Behörden und Formulare",
+  "intro": "Formulare, Anträge und Behörden – und das Perfekt: was du schon erledigt hast.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Perfekt: har + Partizip",
+      "md": [
+        "Das Perfekt bildet man mit [[har]] und dem Partizip – praktisch immer mit [[har]], auch bei Bewegung:",
+        "- [[Jeg har fylt ut skjemaet.]] – Ich habe das Formular ausgefüllt.",
+        "- [[Hun har flyttet til Bergen.]] – Sie ist nach Bergen gezogen. (Deutsch: *ist*!)",
+        "- [[Vi har ventet i en time.]] – Wir haben eine Stunde gewartet.",
+        "## Präteritum oder Perfekt?",
+        "| Perfekt | Präteritum |",
+        "|---|---|",
+        "| ohne Zeitpunkt, Ergebnis zählt jetzt | mit Zeitpunkt in der Vergangenheit |",
+        "| [[Jeg har sendt søknaden.]] | [[Jeg sendte søknaden i går.]] |",
+        "| [[Har du vært i Bergen?]] | [[Jeg var i Bergen i fjor.]] |",
+        "> Das funktioniert wie im Englischen: *I have sent the application* / *I sent it yesterday*."
+      ]
+    },
+    {
+      "title": "Ankommen in Norwegen (EU/EWR)",
+      "md": [
+        "Ein Überblick über die typischen Schritte nach dem Umzug:",
+        "- [[registrere seg hos politiet]] – Registrierung als EU-Bürger (Antrag online bei UDI, dann Termin bei der Polizei) → [[registreringsbevis]]",
+        "- ID-Kontrolle bei [[Skatteetaten]] → [[fødselsnummer]] (bei Aufenthalt ab 6 Monaten) oder [[D-nummer]]",
+        "- [[skattekort]] – Steuerkarte für den Arbeitgeber",
+        "- [[melde flytting]] – Umzug melden (Folkeregister bei Skatteetaten)",
+        "- [[BankID]] – digitale Identität für fast alle Online-Dienste, bekommst du bei der Bank",
+        "> ⚠ Abläufe ändern sich – vor dem Umzug aktuell auf udi.no und skatteetaten.no prüfen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Papiere",
+      "words": [
+        { "nb": "skjema", "pos": "subst", "g": "n", "forms": ["skjemaet", "skjemaer", "skjemaene"], "de": "Formular", "en": "form", "ex": ["Du må fylle ut skjemaet.", "Du musst das Formular ausfüllen."] },
+        { "nb": "adresse", "pos": "subst", "g": "m", "forms": ["adressen", "adresser", "adressene"], "de": "Adresse", "en": "address", "ex": ["Hva er adressen din?", "Wie ist deine Adresse?"] },
+        { "nb": "fødselsnummer", "pos": "subst", "g": "n", "forms": ["fødselsnummeret", "fødselsnumre", "fødselsnumrene"], "de": "Personennummer (11 Ziffern)", "en": "national ID number", "note": "Geburtsdatum + 5 Ziffern. Braucht man für Bank, Arzt, Arbeit.", "ex": ["Har du et norsk fødselsnummer?", "Hast du eine norwegische Personennummer?"] },
+        { "nb": "pass", "pos": "subst", "g": "n", "forms": ["passet", "pass", "passene"], "de": "Pass, Reisepass", "en": "passport", "ex": ["Husk å ta med passet!", "Denk daran, den Pass mitzunehmen!"] },
+        { "nb": "legitimasjon", "pos": "subst", "g": "m", "forms": ["legitimasjonen", "-", "-"], "de": "Ausweis(papiere)", "en": "ID", "ex": ["Har du legitimasjon?", "Haben Sie einen Ausweis?"] },
+        { "nb": "søknad", "pos": "subst", "g": "m", "forms": ["søknaden", "søknader", "søknadene"], "de": "Antrag; Bewerbung", "en": "application", "ex": ["Søknaden er sendt.", "Der Antrag ist verschickt."] },
+        { "nb": "kø", "pos": "subst", "g": "m", "forms": ["køen", "køer", "køene"], "de": "Warteschlange", "en": "queue", "note": "„stå i kø“ = Schlange stehen. Oft zieht man eine Nummer: „trekke kølapp“.", "ex": ["Det er lang kø i dag.", "Heute ist die Schlange lang."] },
+        { "nb": "skatt", "pos": "subst", "g": "m", "forms": ["skatten", "skatter", "skattene"], "de": "Steuer", "en": "tax", "ex": ["Vi betaler mye skatt i Norge.", "Wir zahlen in Norwegen viel Steuern."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har ikke fødselsnummer ennå.", "de": "Ich habe noch keine Personennummer." },
+        { "nb": "Kan jeg se passet ditt?", "de": "Kann ich Ihren Pass sehen?" },
+        { "nb": "Skriv navnet og adressen din her.", "de": "Schreiben Sie Ihren Namen und Ihre Adresse hier hin." }
+      ]
+    },
+    {
+      "title": "Ausfüllen und abschicken",
+      "words": [
+        { "nb": "fylle", "pos": "verb", "forms": ["fyller", "fylte", "fylt"], "de": "füllen", "en": "to fill", "note": "„fylle ut“ = ausfüllen.", "ex": ["Jeg fyller ut søknaden.", "Ich fülle den Antrag aus."] },
+        { "nb": "skrive", "pos": "verb", "forms": ["skriver", "skrev", "skrevet"], "de": "schreiben", "en": "to write", "ex": ["Hun skriver et brev.", "Sie schreibt einen Brief."] },
+        { "nb": "sende", "pos": "verb", "forms": ["sender", "sendte", "sendt"], "de": "schicken, senden", "en": "to send", "ex": ["Jeg sendte e-posten i går.", "Ich habe die E-Mail gestern geschickt."] },
+        { "nb": "vente", "pos": "verb", "forms": ["venter", "ventet", "ventet"], "de": "warten", "en": "to wait", "note": "„vente på“ = warten auf.", "ex": ["Vi venter på svar.", "Wir warten auf Antwort."] },
+        { "nb": "registrere", "pos": "verb", "forms": ["registrerer", "registrerte", "registrert"], "de": "registrieren", "en": "to register", "ex": ["Du må registrere deg hos politiet.", "Du musst dich bei der Polizei registrieren."] },
+        { "nb": "flytte", "pos": "verb", "forms": ["flytter", "flyttet", "flyttet"], "de": "umziehen; verschieben", "en": "to move", "ex": ["Vi flytter til Norge i august.", "Wir ziehen im August nach Norwegen."] },
+        { "nb": "signere", "pos": "verb", "forms": ["signerer", "signerte", "signert"], "de": "unterschreiben", "en": "to sign", "note": "Auch: underskrive.", "ex": ["Du må signere her.", "Du musst hier unterschreiben."] },
+        { "nb": "spørre", "pos": "verb", "forms": ["spør", "spurte", "spurt"], "de": "fragen", "en": "to ask", "ex": ["Kan jeg spørre om noe?", "Darf ich etwas fragen?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har fylt ut skjemaet.", "de": "Ich habe das Formular ausgefüllt." },
+        { "nb": "Har du sendt søknaden?", "de": "Hast du den Antrag abgeschickt?" },
+        { "nb": "Vi har ventet i en time.", "de": "Wir haben eine Stunde gewartet." },
+        { "nb": "Hun har flyttet til Bergen.", "de": "Sie ist nach Bergen gezogen." }
+      ]
+    },
+    {
+      "title": "Ämter",
+      "words": [
+        { "nb": "kommune", "pos": "subst", "g": "m", "forms": ["kommunen", "kommuner", "kommunene"], "de": "Gemeinde, Kommune", "en": "municipality", "ex": ["Kommunen har ansvar for skolen.", "Die Gemeinde ist für die Schule zuständig."] },
+        { "nb": "politi", "pos": "subst", "g": "n", "forms": ["politiet", "-", "-"], "de": "Polizei", "en": "police", "note": "Steht meist bestimmt: politiet. Notruf: 112.", "ex": ["Ring politiet!", "Ruf die Polizei!"] },
+        { "nb": "Nav", "pos": "egn", "de": "Arbeits- und Sozialverwaltung", "en": "Norwegian Labour and Welfare Administration", "note": "Zuständig für Arbeitssuche, Kindergeld, Krankengeld, Rente.", "ex": ["Jeg har et møte på Nav.", "Ich habe einen Termin beim Nav."] },
+        { "nb": "Skatteetaten", "pos": "egn", "de": "Steuerbehörde (auch Melderegister)", "en": "Norwegian Tax Administration", "ex": ["Skatteetaten sender skattekortet.", "Die Steuerbehörde schickt die Steuerkarte."] },
+        { "nb": "brev", "pos": "subst", "g": "n", "forms": ["brevet", "brev", "brevene"], "de": "Brief", "en": "letter", "ex": ["Jeg fikk et brev fra kommunen.", "Ich habe einen Brief von der Gemeinde bekommen."] },
+        { "nb": "e-post", "pos": "subst", "g": "m", "forms": ["e-posten", "e-poster", "e-postene"], "de": "E-Mail", "en": "email", "ex": ["Send meg en e-post!", "Schick mir eine E-Mail!"] },
+        { "nb": "viktig", "pos": "adj", "forms": ["viktig", "viktige"], "de": "wichtig", "en": "important", "ex": ["Dette er et viktig brev.", "Das ist ein wichtiger Brief."] },
+        { "nb": "nødvendig", "pos": "adj", "forms": ["nødvendig", "nødvendige"], "de": "notwendig, nötig", "en": "necessary", "ex": ["Er det nødvendig?", "Ist das nötig?"] },
+        { "nb": "svar", "pos": "subst", "g": "n", "forms": ["svaret", "svar", "svarene"], "de": "Antwort", "en": "answer, reply", "ex": ["Svaret kommer om to uker.", "Die Antwort kommt in zwei Wochen."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har fått et brev fra Skatteetaten.", "de": "Ich habe einen Brief von der Steuerbehörde bekommen." },
+        { "nb": "Hvilke papirer er nødvendige?", "de": "Welche Unterlagen sind nötig?" },
+        { "nb": "Det er viktig å svare raskt.", "de": "Es ist wichtig, schnell zu antworten." }
+      ]
+    }
+  ]
+}

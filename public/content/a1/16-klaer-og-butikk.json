@@ -1,0 +1,99 @@
+{
+  "id": "a1-16",
+  "level": "A1",
+  "nr": 16,
+  "title": "Klær og butikk",
+  "titleDe": "Kleidung, Farben, Einkaufen",
+  "intro": "Kleidung und Farben, im Laden bezahlen – und die doppelte Bestimmtheit: den røde jakka.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Bestimmtes Adjektiv: den røde jakka",
+      "md": [
+        "Mit Adjektiv wird das Nomen **doppelt** bestimmt: vorne [[den]] / [[det]] / [[de]], hinten die Endung – und das Adjektiv endet auf **-e**:",
+        "| | unbestimmt | bestimmt |",
+        "|---|---|---|",
+        "| en / ei | [[en rød jakke]] | [[den røde jakka]] |",
+        "| et | [[et rødt skjerf]] | [[det røde skjerfet]] |",
+        "| Plural | [[røde sko]] | [[de røde skoene]] |",
+        "- Deutsch: *die rote Jacke* – Norwegisch markiert zweimal: [[den]] … [[jakka]].",
+        "- Ohne Adjektiv genügt die Endung: [[jakka]] = die Jacke.",
+        "- [[de]] spricht man hier „di“, wie das Pronomen."
+      ]
+    },
+    {
+      "title": "Steigerung: billig – billigere – billigst",
+      "md": [
+        "| Grundform | Komparativ | Superlativ |",
+        "|---|---|---|",
+        "| [[billig]] | [[billigere]] | [[billigst]] |",
+        "| [[dyr]] | [[dyrere]] | [[dyrest]] |",
+        "| [[stor]] | [[større]] | [[størst]] |",
+        "| [[god]] | [[bedre]] | [[best]] |",
+        "| [[liten]] | [[mindre]] | [[minst]] |",
+        "| [[gammel]] | [[eldre]] | [[eldst]] |",
+        "- „als“ = [[enn]]: [[Jakka er billigere enn kjolen.]]",
+        "- „so … wie“ = [[like … som]]: [[Buksa er like dyr som jakka.]]",
+        "> Wörter auf -ig bekommen im Superlativ nur **-st**: [[billigst]], [[vanskeligst]]."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kleidung",
+      "words": [
+        { "nb": "jakke", "pos": "subst", "g": "f", "forms": ["jakka", "jakker", "jakkene"], "de": "Jacke", "en": "jacket", "ex": ["Jakka er for liten.", "Die Jacke ist zu klein."] },
+        { "nb": "bukse", "pos": "subst", "g": "f", "forms": ["buksa", "bukser", "buksene"], "de": "Hose", "en": "trousers", "note": "Singular wie im Deutschen: ei bukse = eine Hose.", "ex": ["Buksa er for lang.", "Die Hose ist zu lang."] },
+        { "nb": "skjorte", "pos": "subst", "g": "f", "forms": ["skjorta", "skjorter", "skjortene"], "de": "Hemd", "en": "shirt", "ex": ["Han har på seg ei hvit skjorte.", "Er trägt ein weißes Hemd."] },
+        { "nb": "genser", "pos": "subst", "g": "m", "forms": ["genseren", "gensere", "genserne"], "de": "Pullover", "en": "sweater", "ex": ["Mormor strikker en genser til meg.", "Oma strickt mir einen Pullover."] },
+        { "nb": "kjole", "pos": "subst", "g": "m", "forms": ["kjolen", "kjoler", "kjolene"], "de": "Kleid", "en": "dress", "ex": ["Kjolen er veldig fin.", "Das Kleid ist sehr schön."] },
+        { "nb": "sko", "pos": "subst", "g": "m", "forms": ["skoen", "sko", "skoene"], "de": "Schuh", "en": "shoe", "ex": ["Skoene mine er våte.", "Meine Schuhe sind nass."] },
+        { "nb": "lue", "pos": "subst", "g": "f", "forms": ["lua", "luer", "luene"], "de": "Mütze", "en": "hat, beanie", "ex": ["Ta på deg lua, det er kaldt!", "Setz die Mütze auf, es ist kalt!"] },
+        { "nb": "støvel", "pos": "subst", "g": "m", "forms": ["støvelen", "støvler", "støvlene"], "de": "Stiefel", "en": "boot", "ex": ["Jeg trenger nye støvler til vinteren.", "Ich brauche neue Stiefel für den Winter."] }
+      ],
+      "sentences": [
+        { "nb": "Kan jeg prøve denne jakka?", "de": "Kann ich diese Jacke anprobieren?" },
+        { "nb": "Hvor er skoene mine?", "de": "Wo sind meine Schuhe?" },
+        { "nb": "Hun har på seg en blå kjole.", "de": "Sie trägt ein blaues Kleid." }
+      ]
+    },
+    {
+      "title": "Farben",
+      "words": [
+        { "nb": "rød", "pos": "adj", "forms": ["rødt", "røde"], "de": "rot", "en": "red", "ex": ["Hun har ei rød jakke.", "Sie hat eine rote Jacke."] },
+        { "nb": "gul", "pos": "adj", "forms": ["gult", "gule"], "de": "gelb", "en": "yellow", "ex": ["Huset vårt er gult.", "Unser Haus ist gelb."] },
+        { "nb": "hvit", "pos": "adj", "forms": ["hvitt", "hvite"], "de": "weiß", "en": "white", "ex": ["Snøen er hvit.", "Der Schnee ist weiß."] },
+        { "nb": "svart", "pos": "adj", "forms": ["svart", "svarte"], "de": "schwarz", "en": "black", "ex": ["Jeg kjøper svarte sko.", "Ich kaufe schwarze Schuhe."] },
+        { "nb": "grå", "pos": "adj", "forms": ["grått", "grå"], "de": "grau", "en": "grey", "ex": ["Himmelen er grå i dag.", "Der Himmel ist heute grau."] },
+        { "nb": "brun", "pos": "adj", "forms": ["brunt", "brune"], "de": "braun", "en": "brown", "ex": ["Han har brune øyne.", "Er hat braune Augen."] },
+        { "nb": "farge", "pos": "subst", "g": "m", "forms": ["fargen", "farger", "fargene"], "de": "Farbe", "en": "colour", "ex": ["Hvilken farge liker du best?", "Welche Farbe magst du am liebsten?"] },
+        { "nb": "størrelse", "pos": "subst", "g": "m", "forms": ["størrelsen", "størrelser", "størrelsene"], "de": "Größe", "en": "size", "ex": ["Har du denne i en annen størrelse?", "Haben Sie das in einer anderen Größe?"] }
+      ],
+      "sentences": [
+        { "nb": "Den røde jakka er fin.", "de": "Die rote Jacke ist schön." },
+        { "nb": "Jeg liker det gule huset.", "de": "Ich mag das gelbe Haus." },
+        { "nb": "De svarte skoene er nye.", "de": "Die schwarzen Schuhe sind neu." }
+      ]
+    },
+    {
+      "title": "An der Kasse",
+      "words": [
+        { "nb": "pris", "pos": "subst", "g": "m", "forms": ["prisen", "priser", "prisene"], "de": "Preis", "en": "price", "ex": ["Prisen er for høy.", "Der Preis ist zu hoch."] },
+        { "nb": "krone", "pos": "subst", "g": "f", "forms": ["krona", "kroner", "kronene"], "de": "Krone (Währung)", "en": "krone", "note": "Abgekürzt kr oder NOK.", "ex": ["Det koster hundre kroner.", "Das kostet hundert Kronen."] },
+        { "nb": "betale", "pos": "verb", "forms": ["betaler", "betalte", "betalt"], "de": "bezahlen", "en": "to pay", "ex": ["Hvem betaler?", "Wer bezahlt?"] },
+        { "nb": "billig", "pos": "adj", "forms": ["billig", "billige", "billigere", "billigst"], "de": "billig, günstig", "en": "cheap", "ex": ["Genseren var billig.", "Der Pullover war günstig."] },
+        { "id": "dyr-adj", "nb": "dyr", "pos": "adj", "forms": ["dyrt", "dyre", "dyrere", "dyrest"], "de": "teuer", "en": "expensive", "note": "Gleich geschrieben: et dyr = ein Tier.", "ex": ["Norge er et dyrt land.", "Norwegen ist ein teures Land."] },
+        { "nb": "passe", "pos": "verb", "forms": ["passer", "passet", "passet"], "de": "passen", "en": "to fit, to suit", "note": "„passe på“ = aufpassen.", "ex": ["Buksa passer ikke.", "Die Hose passt nicht."] },
+        { "nb": "kort", "pos": "subst", "g": "n", "forms": ["kortet", "kort", "kortene"], "de": "Karte (Bank-, Spiel-, Post-)", "en": "card", "note": "Gleich geschrieben: kort (Adjektiv) = kurz.", "ex": ["Kortet mitt virker ikke.", "Meine Karte funktioniert nicht."] },
+        { "nb": "salg", "pos": "subst", "g": "n", "forms": ["salget", "salg", "salgene"], "de": "Verkauf; Ausverkauf", "en": "sale", "note": "„på salg“ = im Angebot.", "ex": ["Jakkene er på salg.", "Die Jacken sind im Angebot."] },
+        { "nb": "kasse", "pos": "subst", "g": "f", "forms": ["kassa", "kasser", "kassene"], "de": "Kasse; Kiste", "en": "checkout; box", "ex": ["Du kan betale i kassa.", "Du kannst an der Kasse bezahlen."] }
+      ],
+      "sentences": [
+        { "nb": "Hva koster den?", "de": "Was kostet die?" },
+        { "nb": "Jakka er billigere enn kjolen.", "de": "Die Jacke ist billiger als das Kleid." },
+        { "nb": "Kan jeg betale med kort?", "de": "Kann ich mit Karte bezahlen?" },
+        { "nb": "Skoene er for dyre.", "de": "Die Schuhe sind zu teuer." }
+      ]
+    }
+  ]
+}

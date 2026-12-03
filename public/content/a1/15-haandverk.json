@@ -1,0 +1,97 @@
+{
+  "id": "a1-15",
+  "level": "A1",
+  "nr": 15,
+  "title": "Håndverk",
+  "titleDe": "Werkzeug und Heimwerken",
+  "intro": "Werkzeug, reparieren und bauen – und das Präteritum: was du gestern gemacht hast.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Präteritum: regelmäßige Verben",
+      "md": [
+        "Es gibt vier Endungen. Welche ein Verb nimmt, lernst du am besten mit dem Verb – grobe Faustregeln:",
+        "| Endung | wann? | Beispiel |",
+        "|---|---|---|",
+        "| **-et** | häufigste Gruppe, oft nach zwei Konsonanten | [[jobbe]] → [[jobbet]], [[vaske]] → [[vasket]] |",
+        "| **-te** | oft nach einem Konsonanten, und -ll/-mm/-nn | [[spise]] → [[spiste]], [[glemme]] → [[glemte]] |",
+        "| **-de** | nach -v, -g, -ei | [[prøve]] → [[prøvde]], [[bygge]] → [[bygde]] |",
+        "| **-dde** | Verb endet auf betonten Vokal | [[bo]] → [[bodde]], [[tro]] → [[trodde]] |",
+        "- Wie im Präsens: **eine Form für alle Personen**: [[jeg bygde]], [[vi bygde]], [[de bygde]]."
+      ]
+    },
+    {
+      "title": "Starke Verben – und wann man das Präteritum benutzt",
+      "md": [
+        "Die wichtigsten unregelmäßigen Verben musst du auswendig lernen:",
+        "| Infinitiv | Präteritum | | Infinitiv | Präteritum |",
+        "|---|---|---|---|---|",
+        "| [[være]] | [[var]] | | [[gjøre]] | [[gjorde]] |",
+        "| [[ha]] | [[hadde]] | | [[ta]] | [[tok]] |",
+        "| [[gå]] | [[gikk]] | | [[se]] | [[så]] |",
+        "| [[få]] | [[fikk]] | | [[si]] | [[sa]] |",
+        "- Für abgeschlossene Ereignisse mit Zeitangabe nimmt man das **Präteritum** – wie im Englischen:",
+        "- [[I går reparerte jeg sykkelen.]] – *Yesterday I repaired the bike.*",
+        "> Im gesprochenen Deutsch sagt man hier meist Perfekt („Gestern **habe** ich das Rad **repariert**“). Im Norwegischen klingt das falsch – bleib beim Präteritum."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Werkzeug",
+      "words": [
+        { "nb": "verktøy", "pos": "subst", "g": "n", "forms": ["verktøyet", "verktøy", "verktøyene"], "de": "Werkzeug", "en": "tool(s)", "ex": ["Verktøyet ligger i garasjen.", "Das Werkzeug liegt in der Garage."] },
+        { "nb": "hammer", "pos": "subst", "g": "m", "forms": ["hammeren", "hamrer", "hamrene"], "de": "Hammer", "en": "hammer", "ex": ["Kan du gi meg hammeren?", "Kannst du mir den Hammer geben?"] },
+        { "nb": "spiker", "pos": "subst", "g": "m", "forms": ["spikeren", "spikere", "spikerne"], "de": "Nagel", "en": "nail", "note": "Plural auch: spiker.", "ex": ["Spikeren er for kort.", "Der Nagel ist zu kurz."] },
+        { "nb": "skrue", "pos": "subst", "g": "m", "forms": ["skruen", "skruer", "skruene"], "de": "Schraube", "en": "screw", "ex": ["Skruen sitter fast.", "Die Schraube sitzt fest."] },
+        { "nb": "sag", "pos": "subst", "g": "f", "forms": ["saga", "sager", "sagene"], "de": "Säge", "en": "saw", "ex": ["Saga er skarp.", "Die Säge ist scharf."] },
+        { "nb": "drill", "pos": "subst", "g": "m", "forms": ["drillen", "driller", "drillene"], "de": "Bohrmaschine, Akkuschrauber", "en": "drill", "ex": ["Jeg låner drillen til naboen.", "Ich leihe mir die Bohrmaschine des Nachbarn."] },
+        { "nb": "planke", "pos": "subst", "g": "m", "forms": ["planken", "planker", "plankene"], "de": "Brett, Planke", "en": "plank, board", "ex": ["Plankene er tunge.", "Die Bretter sind schwer."] },
+        { "nb": "maling", "pos": "subst", "g": "m", "forms": ["malingen", "malinger", "malingene"], "de": "Farbe (zum Streichen)", "en": "paint", "note": "Farbe als Eigenschaft = farge.", "ex": ["Vi kjøper maling til gjerdet.", "Wir kaufen Farbe für den Zaun."] }
+      ],
+      "sentences": [
+        { "nb": "Har du en hammer og noen spiker?", "de": "Hast du einen Hammer und ein paar Nägel?" },
+        { "nb": "Vi trenger en ny drill.", "de": "Wir brauchen eine neue Bohrmaschine." },
+        { "nb": "Malingen er ikke tørr ennå.", "de": "Die Farbe ist noch nicht trocken." }
+      ]
+    },
+    {
+      "title": "Machen, bauen, nehmen",
+      "words": [
+        { "nb": "reparere", "pos": "verb", "forms": ["reparerer", "reparerte", "reparert"], "de": "reparieren", "en": "to repair", "ex": ["Han reparerer sykkelen.", "Er repariert das Fahrrad."] },
+        { "nb": "bygge", "pos": "verb", "forms": ["bygger", "bygde", "bygd"], "de": "bauen", "en": "to build", "ex": ["Vi bygde en terrasse i fjor.", "Letztes Jahr haben wir eine Terrasse gebaut."] },
+        { "nb": "bruke", "pos": "verb", "forms": ["bruker", "brukte", "brukt"], "de": "benutzen, verwenden; (Zeit) brauchen", "en": "to use", "ex": ["Jeg bruker hammeren hver dag.", "Ich benutze den Hammer jeden Tag."] },
+        { "nb": "gjøre", "pos": "verb", "forms": ["gjør", "gjorde", "gjort"], "de": "machen, tun", "en": "to do", "ex": ["Hva gjorde du i går?", "Was hast du gestern gemacht?"] },
+        { "nb": "ta", "pos": "verb", "forms": ["tar", "tok", "tatt"], "de": "nehmen", "en": "to take", "ex": ["Jeg tok bussen til jobben.", "Ich habe den Bus zur Arbeit genommen."] },
+        { "nb": "se", "pos": "verb", "forms": ["ser", "så", "sett"], "de": "sehen", "en": "to see", "ex": ["Ser du skruen?", "Siehst du die Schraube?"] },
+        { "nb": "si", "pos": "verb", "forms": ["sier", "sa", "sagt"], "de": "sagen", "en": "to say", "ex": ["Hva sa du?", "Was hast du gesagt?"] },
+        { "nb": "få", "pos": "verb", "forms": ["får", "fikk", "fått"], "de": "bekommen; dürfen", "en": "to get; to be allowed", "note": "„Kan jeg få …?“ = Kann ich … haben?", "ex": ["Jeg fikk en drill til jul.", "Ich habe zu Weihnachten eine Bohrmaschine bekommen."] }
+      ],
+      "sentences": [
+        { "nb": "I går reparerte jeg sykkelen.", "de": "Gestern habe ich das Fahrrad repariert." },
+        { "nb": "Hva gjorde du i helga?", "de": "Was hast du am Wochenende gemacht?" },
+        { "nb": "Han tok bilen til byen.", "de": "Er ist mit dem Auto in die Stadt gefahren." },
+        { "nb": "Vi så en film og spiste pizza.", "de": "Wir haben einen Film gesehen und Pizza gegessen." }
+      ]
+    },
+    {
+      "title": "Leicht oder schwer?",
+      "words": [
+        { "nb": "fikse", "pos": "verb", "forms": ["fikser", "fikset", "fikset"], "de": "reparieren, hinkriegen", "en": "to fix", "note": "Umgangssprachlich.", "ex": ["Kan du fikse vasken?", "Kannst du das Waschbecken reparieren?"] },
+        { "nb": "måle", "pos": "verb", "forms": ["måler", "målte", "målt"], "de": "messen", "en": "to measure", "ex": ["Jeg måler veggen.", "Ich messe die Wand aus."] },
+        { "nb": "ødelagt", "pos": "adj", "forms": ["ødelagt", "ødelagte"], "de": "kaputt", "en": "broken", "note": "Partizip von „ødelegge“ (zerstören, kaputt machen).", "ex": ["Vaskemaskinen er ødelagt.", "Die Waschmaschine ist kaputt."] },
+        { "nb": "hel", "pos": "adj", "forms": ["helt", "hele"], "de": "ganz, heil", "en": "whole, intact", "note": "„hele dagen“ = den ganzen Tag.", "ex": ["Er koppen hel?", "Ist die Tasse noch ganz?"] },
+        { "nb": "tung", "pos": "adj", "forms": ["tungt", "tunge", "tyngre", "tyngst"], "de": "schwer (Gewicht)", "en": "heavy", "ex": ["Steinen er tung.", "Der Stein ist schwer."] },
+        { "nb": "lett", "pos": "adj", "forms": ["lett", "lette", "lettere", "lettest"], "de": "leicht (Gewicht und Schwierigkeit)", "en": "light; easy", "ex": ["Det er lett!", "Das ist leicht!"] },
+        { "nb": "vanskelig", "pos": "adj", "forms": ["vanskelig", "vanskelige"], "de": "schwierig, schwer", "en": "difficult", "ex": ["Det er vanskelig å bygge et hus.", "Es ist schwierig, ein Haus zu bauen."] },
+        { "nb": "enkel", "pos": "adj", "forms": ["enkelt", "enkle"], "de": "einfach", "en": "simple", "ex": ["Det er en enkel jobb.", "Das ist eine einfache Arbeit."] },
+        { "nb": "hanske", "pos": "subst", "g": "m", "forms": ["hansken", "hansker", "hanskene"], "de": "Handschuh", "en": "glove", "ex": ["Bruk hansker når du sager!", "Trag Handschuhe, wenn du sägst!"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg fikset taket i fjor.", "de": "Ich habe letztes Jahr das Dach repariert." },
+        { "nb": "Det er ikke så vanskelig.", "de": "Das ist nicht so schwierig." },
+        { "nb": "Sofaen er for tung for meg.", "de": "Das Sofa ist zu schwer für mich." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "a1-19",
+  "level": "A1",
+  "nr": 19,
+  "title": "Penger og bank",
+  "titleDe": "Geld, Bank, Märkte",
+  "intro": "Konto, Kredit, Zinsen und Märkte – dein Berufswortschatz beginnt. Dazu: Nebensätze mit at, fordi, hvis.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Nebensätze: ikke vor dem Verb",
+      "md": [
+        "Nebensätze beginnen mit [[at]] (dass), [[fordi]] (weil), [[hvis]] (falls, wenn), [[når]] (wenn, als), [[om]] (ob), [[som]] (der/die/das).",
+        "Das Verb bleibt **hinter dem Subjekt** – anders als im Deutschen geht es **nicht** ans Ende. Aber: [[ikke]] und andere kurze Adverbien rücken **vor** das Verb:",
+        "| Hauptsatz | Nebensatz |",
+        "|---|---|",
+        "| [[Han har ikke penger.]] | [[… at han ikke har penger.]] |",
+        "| [[Renten er alltid lav.]] | [[… fordi renten alltid er lav.]] |",
+        "- Deutsch: *…, dass er kein Geld **hat*** – Verb am Ende.",
+        "- Englisch: *…that he doesn't have money* – ähnliche Reihenfolge wie im Norwegischen."
+      ]
+    },
+    {
+      "title": "Nebensatz zuerst → Inversion",
+      "md": [
+        "Steht der Nebensatz vorne, zählt er als Position 1 – das Verb des Hauptsatzes kommt direkt danach (wie im Deutschen):",
+        "- [[Hvis renten stiger, blir lånet dyrere.]] – Wenn der Zins steigt, **wird** der Kredit teurer.",
+        "- [[Når inflasjonen faller, kutter Norges Bank renten.]]",
+        "> [[Norges Bank]] ist die Zentralbank; ihr Leitzins heißt [[styringsrenten]]. Die Währung ist die Krone (NOK)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Konto und Kredit",
+      "words": [
+        { "nb": "penger", "pos": "subst", "plOnly": true, "forms": ["-", "penger", "pengene"], "de": "Geld", "en": "money", "note": "Steht im Plural: pengene = das Geld.", "ex": ["Jeg har ikke penger på meg.", "Ich habe kein Geld dabei."] },
+        { "nb": "kontanter", "pos": "subst", "plOnly": true, "forms": ["-", "kontanter", "kontantene"], "de": "Bargeld", "en": "cash", "note": "Viele Läden in Norwegen sind fast bargeldlos.", "ex": ["Mange butikker tar ikke kontanter.", "Viele Läden nehmen kein Bargeld."] },
+        { "nb": "konto", "pos": "subst", "g": "m", "forms": ["kontoen", "kontoer", "kontoene"], "de": "Konto", "en": "account", "ex": ["Jeg vil åpne en konto.", "Ich möchte ein Konto eröffnen."] },
+        { "nb": "regning", "pos": "subst", "g": "m", "forms": ["regningen", "regninger", "regningene"], "de": "Rechnung", "en": "bill", "ex": ["Har du betalt regningen?", "Hast du die Rechnung bezahlt?"] },
+        { "nb": "lån", "pos": "subst", "g": "n", "forms": ["lånet", "lån", "lånene"], "de": "Kredit, Darlehen", "en": "loan", "note": "boliglån = Hypothek.", "ex": ["Vi trenger et lån til huset.", "Wir brauchen einen Kredit für das Haus."] },
+        { "nb": "rente", "pos": "subst", "g": "m", "forms": ["renten", "renter", "rentene"], "de": "Zins", "en": "interest (rate)", "note": "Auch feminin: renta.", "ex": ["Renten på lånet er fem prosent.", "Der Zins auf den Kredit beträgt fünf Prozent."] },
+        { "nb": "minibank", "pos": "subst", "g": "m", "forms": ["minibanken", "minibanker", "minibankene"], "de": "Geldautomat", "en": "ATM", "ex": ["Finnes det en minibank her?", "Gibt es hier einen Geldautomaten?"] },
+        { "nb": "nettbank", "pos": "subst", "g": "m", "forms": ["nettbanken", "nettbanker", "nettbankene"], "de": "Onlinebanking", "en": "online banking", "ex": ["Jeg betaler regninger i nettbanken.", "Ich bezahle Rechnungen im Onlinebanking."] }
+      ],
+      "sentences": [
+        { "nb": "Kan vi få regningen, takk?", "de": "Können wir bitte die Rechnung haben?" },
+        { "nb": "Jeg har ikke kontanter. Kan jeg betale med kort?", "de": "Ich habe kein Bargeld. Kann ich mit Karte zahlen?" },
+        { "nb": "Pengene står på kontoen.", "de": "Das Geld ist auf dem Konto." }
+      ]
+    },
+    {
+      "title": "Sparen, leihen, verdienen",
+      "words": [
+        { "nb": "spare", "pos": "verb", "forms": ["sparer", "sparte", "spart"], "de": "sparen", "en": "to save", "ex": ["Vi sparer til en ny bil.", "Wir sparen auf ein neues Auto."] },
+        { "nb": "låne", "pos": "verb", "forms": ["låner", "lånte", "lånt"], "de": "(aus)leihen", "en": "to borrow; to lend", "note": "„låne av“ = leihen von, „låne ut“ = verleihen.", "ex": ["Kan jeg låne penger av deg?", "Kann ich mir Geld von dir leihen?"] },
+        { "nb": "tjene", "pos": "verb", "forms": ["tjener", "tjente", "tjent"], "de": "verdienen", "en": "to earn", "ex": ["Hun tjener godt.", "Sie verdient gut."] },
+        { "nb": "overføre", "pos": "verb", "forms": ["overfører", "overførte", "overført"], "de": "überweisen, übertragen", "en": "to transfer", "ex": ["Jeg overfører pengene i morgen.", "Ich überweise das Geld morgen."] },
+        { "nb": "investere", "pos": "verb", "forms": ["investerer", "investerte", "investert"], "de": "investieren", "en": "to invest", "ex": ["Han investerer i aksjer.", "Er investiert in Aktien."] },
+        { "nb": "stige", "pos": "verb", "forms": ["stiger", "steg", "steget"], "de": "steigen", "en": "to rise", "ex": ["Prisene stiger.", "Die Preise steigen."] },
+        { "nb": "falle", "pos": "verb", "forms": ["faller", "falt", "falt"], "de": "fallen", "en": "to fall", "ex": ["Aksjen falt ti prosent i går.", "Die Aktie ist gestern um zehn Prozent gefallen."] },
+        { "nb": "skylde", "pos": "verb", "forms": ["skylder", "skyldte", "skyldt"], "de": "schulden", "en": "to owe", "ex": ["Du skylder meg hundre kroner.", "Du schuldest mir hundert Kronen."] }
+      ],
+      "sentences": [
+        { "nb": "Vi har spart penger hele året.", "de": "Wir haben das ganze Jahr Geld gespart." },
+        { "nb": "Prisene har steget mye.", "de": "Die Preise sind stark gestiegen." },
+        { "nb": "Han sier at han ikke har penger.", "de": "Er sagt, dass er kein Geld hat." }
+      ]
+    },
+    {
+      "title": "Märkte",
+      "words": [
+        { "nb": "obligasjon", "pos": "subst", "g": "m", "forms": ["obligasjonen", "obligasjoner", "obligasjonene"], "de": "Anleihe", "en": "bond", "note": "statsobligasjon = Staatsanleihe.", "ex": ["Staten selger obligasjoner.", "Der Staat verkauft Anleihen."] },
+        { "nb": "aksje", "pos": "subst", "g": "m", "forms": ["aksjen", "aksjer", "aksjene"], "de": "Aktie", "en": "share, stock", "ex": ["Aksjene steg i dag.", "Die Aktien sind heute gestiegen."] },
+        { "nb": "marked", "pos": "subst", "g": "n", "forms": ["markedet", "markeder", "markedene"], "de": "Markt", "en": "market", "ex": ["Markedet er nervøst i dag.", "Der Markt ist heute nervös."] },
+        { "nb": "prosent", "pos": "subst", "g": "m", "forms": ["prosenten", "prosent", "prosentene"], "de": "Prozent", "en": "per cent", "ex": ["Inflasjonen er tre prosent.", "Die Inflation liegt bei drei Prozent."] },
+        { "nb": "inflasjon", "pos": "subst", "g": "m", "forms": ["inflasjonen", "-", "-"], "de": "Inflation", "en": "inflation", "ex": ["Norges Bank vil få ned inflasjonen.", "Die Norges Bank will die Inflation senken."] },
+        { "nb": "lav", "pos": "adj", "forms": ["lavt", "lave", "lavere", "lavest"], "de": "niedrig", "en": "low", "ex": ["Renten er lav.", "Der Zins ist niedrig."] },
+        { "nb": "fordi", "pos": "subj", "de": "weil", "en": "because", "ex": ["Jeg sparer fordi jeg vil kjøpe hus.", "Ich spare, weil ich ein Haus kaufen will."] },
+        { "nb": "hvis", "pos": "subj", "de": "wenn, falls", "en": "if", "ex": ["Hvis renten stiger, blir lånet dyrere.", "Wenn der Zins steigt, wird der Kredit teurer."] },
+        { "nb": "at", "pos": "subj", "de": "dass", "en": "that", "note": "Wird in der Umgangssprache oft weggelassen.", "ex": ["Jeg tror at renten faller.", "Ich glaube, dass der Zins fällt."] }
+      ],
+      "sentences": [
+        { "nb": "Hvis inflasjonen er høy, stiger renten.", "de": "Wenn die Inflation hoch ist, steigt der Zins." },
+        { "nb": "Jeg jobber i bank fordi jeg liker økonomi.", "de": "Ich arbeite in einer Bank, weil ich Wirtschaft mag." },
+        { "nb": "Jeg vet ikke om aksjen stiger.", "de": "Ich weiß nicht, ob die Aktie steigt." },
+        { "nb": "Norges Bank har satt opp renten.", "de": "Die Norges Bank hat den Zins erhöht." }
+      ]
+    }
+  ]
+}

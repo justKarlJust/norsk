@@ -23,8 +23,27 @@ function tiered<T extends { lesson: string; level: string }>(self: T, pool: T[],
   return out;
 }
 
+/** deutsche Bedeutungen einzeln: „Meer, See (die)“ → {meer, see} */
+export function senses(de: string): Set<string> {
+  return new Set(
+    de
+      .replace(/\([^)]*\)/g, '')
+      .split(/[,;/]/)
+      .map((x) => normalize(x))
+      .filter(Boolean)
+  );
+}
+
+/** Ablenker dürfen keine Bedeutung mit dem gesuchten Wort teilen (sonst wären zwei Antworten richtig) */
+function overlaps(a: Set<string>, b: Set<string>): boolean {
+  for (const x of a) if (b.has(x)) return true;
+  return false;
+}
+
 export function wordDistractors(w: Word, n: number, by: 'de' | 'nb'): Word[] {
   const used = new Set<string>([normalize(w[by])]);
+  const mine = senses(w.de);
+  const chosen: Set<string>[] = [];
   const samePos = C.words.filter((x) => x.pos === w.pos);
   const pool = samePos.length > n + 2 ? samePos : C.words;
   return tiered(
@@ -32,8 +51,10 @@ export function wordDistractors(w: Word, n: number, by: 'de' | 'nb'): Word[] {
     pool,
     (x) => {
       const k = normalize(x[by]);
-      if (used.has(k) || normalize(x.de) === normalize(w.de)) return false;
+      const theirs = senses(x.de);
+      if (used.has(k) || overlaps(mine, theirs) || chosen.some((c) => overlaps(c, theirs))) return false;
       used.add(k);
+      chosen.push(theirs);
       return true;
     },
     n

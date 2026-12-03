@@ -54,6 +54,16 @@ const pick = (ps, pred) => new Set(ps.flatMap((p) => p.forms.filter((x) => pred(
 const has = (tags, ...t) => t.every((x) => tags.includes(x));
 const G = { m: 'Masc', f: 'Fem', n: 'Neuter' };
 
+// von Hand geprüft (ordbokene hat keinen eigenen Eintrag in dieser Form)
+const MANUAL_OK = {
+  'ødelagt': 'Partizip von ødelegge: ødelagt / ødelagte',
+  'forsinket': 'Partizip von forsinke: forsinket / forsinkede',
+  'siste': 'bestimmte Form von sist',
+  'penger': 'Plural von penge: penger / pengene',
+  'kontanter': 'Plural von kontant (m): kontanter / kontantene',
+  bybane: 'Zusammensetzung by + bane (m): banen / baner / banene'
+};
+
 const problems = [];
 const notFound = [];
 let checked = 0;
@@ -91,8 +101,9 @@ for (const lv of manifest.levels) {
           if (!best || issues.length < best.length) best = issues;
           if (!issues.length) break;
         }
-        if (best === null) notFound.push(`${at} „${w.nb}“ (${w.pos})`);
-        else for (const msg of best) report(at, w, msg);
+        if (best === null) {
+          if (!MANUAL_OK[w.nb]) notFound.push(`${at} „${w.nb}“ (${w.pos})`);
+        } else for (const msg of best) report(at, w, msg);
       }
     }
   }

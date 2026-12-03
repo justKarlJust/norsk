@@ -64,3 +64,11 @@ describe('FSRS', () => {
     expect(c.due - now).toBeGreaterThan(first);
   });
 });
+
+describe('Ablenker', async () => {
+  const { senses } = await import('../src/session/distractors');
+  it('zerlegt deutsche Bedeutungen', () => {
+    expect([...senses('Meer, See (die)')]).toEqual(['meer', 'see']);
+    expect([...senses('Stunde; Termin')]).toEqual(['stunde', 'termin']);
+  });
+});

@@ -1,0 +1,94 @@
+{
+  "id": "a1-18",
+  "level": "A1",
+  "nr": 18,
+  "title": "På reise",
+  "titleDe": "Unterwegs: Verkehr und Reisen",
+  "intro": "Bus, Bahn, Fähre – unterwegs in Westnorwegen. Dazu: über die Zukunft sprechen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Zukunft: skal, kommer til å, Präsens",
+      "md": [
+        "Ein eigenes Futur gibt es nicht. Man hat drei Möglichkeiten:",
+        "| Form | Bedeutung | Beispiel |",
+        "|---|---|---|",
+        "| [[skal]] + Infinitiv | Plan, Absicht | [[Jeg skal reise til Bergen i morgen.]] |",
+        "| [[kommer til å]] + Infinitiv | Vorhersage, wird passieren | [[Det kommer til å regne.]] |",
+        "| Präsens + Zeitangabe | wie im Deutschen | [[Jeg reiser i morgen.]] |",
+        "- [[skal]] kann sogar ohne Bewegungsverb stehen: [[Jeg skal til Bergen.]] – Ich fahre nach Bergen.",
+        "- Vorsicht: [[vil]] heißt im Alltag „wollen“ – nicht englisch *will*.",
+        "> Faustregel: Wenn *du* etwas vorhast → [[skal]]. Wenn etwas einfach passieren wird → [[kommer til å]]."
+      ]
+    },
+    {
+      "title": "Unterwegs rund um Bergen",
+      "md": [
+        "- [[Bybanen]] – Stadtbahn von Bergen, fährt bis zum Flughafen [[Flesland]]",
+        "- [[ferje]] und [[hurtigbåt]] verbinden die Inseln und Fjorde",
+        "- [[Bergensbanen]] – die berühmte Bahnstrecke Oslo–Bergen über das Hochgebirge",
+        "- [[Når går neste buss?]] – Wann fährt der nächste Bus?",
+        "- [[En billett til Voss, takk.]] – Eine Fahrkarte nach Voss, bitte.",
+        "> Öffentlicher Verkehr heißt [[kollektivtransport]]. Tickets kauft man meist per App – in Vestland bei *Skyss*."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Verkehrsmittel",
+      "words": [
+        { "nb": "buss", "pos": "subst", "g": "m", "forms": ["bussen", "busser", "bussene"], "de": "Bus", "en": "bus", "ex": ["Bussen går hvert tiende minutt.", "Der Bus fährt alle zehn Minuten."] },
+        { "nb": "tog", "pos": "subst", "g": "n", "forms": ["toget", "tog", "togene"], "de": "Zug", "en": "train", "ex": ["Toget til Oslo går klokka åtte.", "Der Zug nach Oslo fährt um acht."] },
+        { "nb": "fly", "pos": "subst", "g": "n", "forms": ["flyet", "fly", "flyene"], "de": "Flugzeug", "en": "plane", "note": "Auch Verb: fly – flyr – fløy – fløyet = fliegen.", "ex": ["Flyet lander på Flesland.", "Das Flugzeug landet in Flesland."] },
+        { "nb": "ferje", "pos": "subst", "g": "f", "forms": ["ferja", "ferjer", "ferjene"], "de": "Fähre", "en": "ferry", "note": "Auch: ferge.", "ex": ["Vi tar ferja over fjorden.", "Wir nehmen die Fähre über den Fjord."] },
+        { "nb": "båt", "pos": "subst", "g": "m", "forms": ["båten", "båter", "båtene"], "de": "Boot, Schiff", "en": "boat", "ex": ["Han har en liten båt.", "Er hat ein kleines Boot."] },
+        { "nb": "billett", "pos": "subst", "g": "m", "forms": ["billetten", "billetter", "billettene"], "de": "Fahrkarte, Eintrittskarte", "en": "ticket", "ex": ["Har du kjøpt billett?", "Hast du ein Ticket gekauft?"] },
+        { "nb": "flyplass", "pos": "subst", "g": "m", "forms": ["flyplassen", "flyplasser", "flyplassene"], "de": "Flughafen", "en": "airport", "ex": ["Hvordan kommer jeg til flyplassen?", "Wie komme ich zum Flughafen?"] },
+        { "nb": "bybane", "pos": "subst", "g": "m", "forms": ["bybanen", "bybaner", "bybanene"], "de": "Stadtbahn", "en": "light rail", "ex": ["Bybanen går fra sentrum til flyplassen.", "Die Stadtbahn fährt vom Zentrum zum Flughafen."] }
+      ],
+      "sentences": [
+        { "nb": "Vi tar toget til Oslo.", "de": "Wir nehmen den Zug nach Oslo." },
+        { "nb": "Ferja går hver time.", "de": "Die Fähre fährt jede Stunde." },
+        { "nb": "En billett til Voss, takk.", "de": "Eine Fahrkarte nach Voss, bitte." }
+      ]
+    },
+    {
+      "title": "Reisen und besuchen",
+      "words": [
+        { "nb": "reise", "pos": "verb", "forms": ["reiser", "reiste", "reist"], "de": "reisen, fahren", "en": "to travel", "ex": ["Vi reiser til Tyskland i jula.", "Wir fahren über Weihnachten nach Deutschland."] },
+        { "nb": "kjøre", "pos": "verb", "forms": ["kjører", "kjørte", "kjørt"], "de": "fahren (selbst am Steuer)", "en": "to drive", "ex": ["Kan du kjøre meg til stasjonen?", "Kannst du mich zum Bahnhof fahren?"] },
+        { "nb": "rekke", "pos": "verb", "forms": ["rekker", "rakk", "rukket"], "de": "erreichen, schaffen (rechtzeitig)", "en": "to catch, to make it", "ex": ["Vi rakk ikke bussen.", "Wir haben den Bus nicht mehr erwischt."] },
+        { "nb": "dra", "pos": "verb", "forms": ["drar", "dro", "dratt"], "de": "losfahren, aufbrechen; ziehen", "en": "to leave, to go; to pull", "ex": ["Når drar dere?", "Wann fahrt ihr los?"] },
+        { "nb": "bli", "pos": "verb", "forms": ["blir", "ble", "blitt"], "de": "bleiben; werden", "en": "to stay; to become", "ex": ["Hvor lenge blir du i Bergen?", "Wie lange bleibst du in Bergen?"] },
+        { "nb": "ligge", "pos": "verb", "forms": ["ligger", "lå", "ligget"], "de": "liegen", "en": "to lie, to be located", "ex": ["Hotellet ligger ved sjøen.", "Das Hotel liegt am Meer."] },
+        { "nb": "besøke", "pos": "verb", "forms": ["besøker", "besøkte", "besøkt"], "de": "besuchen", "en": "to visit", "ex": ["Vi besøker besteforeldrene i sommer.", "Diesen Sommer besuchen wir die Großeltern."] },
+        { "nb": "bestille", "pos": "verb", "forms": ["bestiller", "bestilte", "bestilt"], "de": "bestellen, buchen", "en": "to order, to book", "ex": ["Jeg har bestilt billetter.", "Ich habe Tickets gebucht."] }
+      ],
+      "sentences": [
+        { "nb": "Vi skal reise til Bergen i morgen.", "de": "Wir fahren morgen nach Bergen." },
+        { "nb": "Jeg skal besøke en venn i helga.", "de": "Am Wochenende besuche ich einen Freund." },
+        { "nb": "Hun ble i Bergen i tre år.", "de": "Sie ist drei Jahre in Bergen geblieben." }
+      ]
+    },
+    {
+      "title": "Früh, spät, bald",
+      "words": [
+        { "nb": "Bergen", "pos": "egn", "de": "Bergen", "en": "Bergen", "note": "Zweitgrößte Stadt Norwegens, „die Stadt zwischen den sieben Bergen“.", "ex": ["Bergen er den nest største byen i Norge.", "Bergen ist die zweitgrößte Stadt Norwegens."] },
+        { "nb": "Vestlandet", "pos": "egn", "de": "Westnorwegen", "en": "Western Norway", "note": "Mit „på“: på Vestlandet.", "ex": ["Det regner mye på Vestlandet.", "In Westnorwegen regnet es viel."] },
+        { "nb": "forsinket", "pos": "adj", "forms": ["forsinket", "forsinkede"], "de": "verspätet", "en": "delayed", "note": "Partizip von „forsinke“ (verzögern).", "ex": ["Toget er forsinket.", "Der Zug hat Verspätung."] },
+        { "nb": "tidlig", "pos": "adj", "forms": ["tidlig", "tidlige", "tidligere", "tidligst"], "de": "früh", "en": "early", "ex": ["Vi må stå opp tidlig.", "Wir müssen früh aufstehen."] },
+        { "nb": "sent", "pos": "adv", "de": "spät", "en": "late", "ex": ["Det er sent. Vi må hjem.", "Es ist spät. Wir müssen nach Hause."] },
+        { "nb": "neste", "pos": "adj", "forms": ["neste", "neste"], "de": "nächste(r)", "en": "next", "ex": ["Neste stopp er Bergen stasjon.", "Nächster Halt: Bergen Bahnhof."] },
+        { "nb": "siste", "pos": "adj", "forms": ["siste", "siste"], "de": "letzte(r)", "en": "last", "note": "Bestimmte Form von „sist“ – steht fast immer so: den siste bussen, siste gang.", "ex": ["Når går siste buss?", "Wann fährt der letzte Bus?"] },
+        { "nb": "kommer til å", "pos": "uttr", "de": "wird (Vorhersage)", "en": "is going to", "ex": ["Det kommer til å regne i morgen.", "Morgen wird es regnen."] },
+        { "nb": "landsbygd", "pos": "subst", "g": "f", "forms": ["landsbygda", "-", "-"], "de": "das Land, ländliche Gegend", "en": "countryside", "ex": ["Vi vil bo på landsbygda.", "Wir wollen auf dem Land wohnen."] }
+      ],
+      "sentences": [
+        { "nb": "Det kommer til å bli kaldt i kveld.", "de": "Heute Abend wird es kalt." },
+        { "nb": "Bussen er forsinket igjen.", "de": "Der Bus hat schon wieder Verspätung." },
+        { "nb": "Vi skal flytte til landsbygda utenfor Bergen.", "de": "Wir ziehen aufs Land außerhalb von Bergen." },
+        { "nb": "Når går neste ferje?", "de": "Wann fährt die nächste Fähre?" }
+      ]
+    }
+  ]
+}
