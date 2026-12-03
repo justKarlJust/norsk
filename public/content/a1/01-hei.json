@@ -1,0 +1,104 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "nr": 1,
+  "title": "Hei!",
+  "titleDe": "Begrüßen und sich vorstellen",
+  "intro": "Die wichtigsten Begrüßungen, sich vorstellen und die Personalpronomen – plus die ersten Ausspracheregeln.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Personalpronomen und „være“ (sein)",
+      "md": [
+        "Norwegische Verben haben im Präsens **eine einzige Form für alle Personen** – viel einfacher als im Deutschen.",
+        "| Norwegisch | Deutsch | Englisch |",
+        "|---|---|---|",
+        "| [[jeg er]] | ich bin | I am |",
+        "| [[du er]] | du bist | you are |",
+        "| [[han er]] / [[hun er]] | er / sie ist | he / she is |",
+        "| [[den er]] / [[det er]] | er/sie/es ist (Sache) | it is |",
+        "| [[vi er]] | wir sind | we are |",
+        "| [[dere er]] | ihr seid | you are |",
+        "| [[de er]] | sie sind | they are |",
+        "- **du** = eine Person, **dere** = mehrere Personen (ihr)",
+        "- **de** (sie, Plural) spricht man „di“, **jeg** etwa „jäi“",
+        "> Eine Höflichkeitsform „Sie“ wird praktisch nicht mehr benutzt: Man duzt fast alle – auch Chefin, Arzt oder Behörde."
+      ]
+    },
+    {
+      "title": "Aussprache: die ersten Regeln",
+      "md": [
+        "| Buchstabe | klingt etwa wie | Beispiel |",
+        "|---|---|---|",
+        "| æ | offenes ä wie in „Bär“ | [[være]] |",
+        "| ø | ö | [[søster]] |",
+        "| å | offenes o wie in „Ort“ | [[gå]] |",
+        "| o | oft wie u | [[god]], [[bok]] |",
+        "| u | zwischen u und ü | [[du]], [[hus]] |",
+        "| y | ü | [[by]] |",
+        "- **hv-** am Wortanfang: das h ist stumm → [[hva]] „va“, [[hvordan]] „vurdan“",
+        "- **-d** am Wortende ist oft stumm: [[god]] „gu“, [[med]] „me“",
+        "- **og** (und) spricht man meist „å“",
+        "> Tipp: Tippe auf jedes norwegische Wort, um es zu hören. Lange drücken = langsam."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Hallo und Tschüss",
+      "words": [
+        { "nb": "hei", "pos": "interj", "de": "hallo, hi", "en": "hi", "ex": ["Hei, Anna! Hvordan går det?", "Hallo, Anna! Wie geht's?"] },
+        { "nb": "hallo", "pos": "interj", "de": "hallo", "en": "hello", "ex": ["Hallo, er det noen hjemme?", "Hallo, ist jemand zu Hause?"] },
+        { "nb": "ha det", "pos": "uttr", "de": "tschüss", "en": "bye", "note": "Kurz für „ha det bra“ (wörtlich: hab es gut).", "ex": ["Ha det, vi ses i morgen!", "Tschüss, bis morgen!"] },
+        { "nb": "takk", "pos": "interj", "de": "danke", "en": "thanks", "note": "„Tusen takk“ = vielen Dank (wörtlich: tausend Dank).", "ex": ["Takk for hjelpen!", "Danke für die Hilfe!"] },
+        { "nb": "ja", "pos": "interj", "de": "ja", "en": "yes", "ex": ["Ja, jeg snakker litt norsk.", "Ja, ich spreche ein bisschen Norwegisch."] },
+        { "nb": "nei", "pos": "interj", "de": "nein", "en": "no", "ex": ["Nei, takk.", "Nein, danke."] },
+        { "nb": "unnskyld", "pos": "interj", "de": "Entschuldigung", "en": "excuse me, sorry", "ex": ["Unnskyld, hvor er toalettet?", "Entschuldigung, wo ist die Toilette?"] },
+        { "nb": "vær så god", "pos": "uttr", "de": "bitte (beim Geben/Anbieten)", "en": "here you are", "note": "Beim Überreichen oder als „Bitte zu Tisch!“. Ein eigenes Wort für „bitte“ beim Bitten gibt es nicht – man fragt höflich: „Kan jeg få …?“", "ex": ["Vær så god, her er kaffen.", "Bitte schön, hier ist der Kaffee."] }
+      ],
+      "sentences": [
+        { "nb": "Hei, hvordan går det?", "de": "Hallo, wie geht's?" },
+        { "nb": "Takk, bare bra. Og du?", "de": "Danke, ganz gut. Und du?" },
+        { "nb": "Ha det bra!", "de": "Mach's gut!" }
+      ]
+    },
+    {
+      "title": "Wer bist du?",
+      "words": [
+        { "nb": "jeg", "pos": "pron", "de": "ich", "en": "I", "note": "Aussprache etwa „jäi“.", "ex": ["Jeg heter Anna.", "Ich heiße Anna."] },
+        { "nb": "du", "pos": "pron", "de": "du", "en": "you", "ex": ["Hva heter du?", "Wie heißt du?"] },
+        { "nb": "han", "pos": "pron", "de": "er", "en": "he", "ex": ["Han heter Ola.", "Er heißt Ola."] },
+        { "nb": "hun", "pos": "pron", "de": "sie (Singular)", "en": "she", "ex": ["Hun kommer fra Bergen.", "Sie kommt aus Bergen."] },
+        { "nb": "være", "pos": "verb", "forms": ["er", "var", "vært"], "de": "sein", "en": "to be", "ex": ["Jeg er glad i dag.", "Ich bin heute froh."] },
+        { "nb": "hete", "pos": "verb", "forms": ["heter", "het", "hett"], "de": "heißen", "en": "to be called", "ex": ["Hun heter Kari.", "Sie heißt Kari."] },
+        { "nb": "navn", "pos": "subst", "g": "n", "forms": ["navnet", "navn", "navnene"], "de": "Name", "en": "name", "ex": ["Navnet mitt er Lars.", "Mein Name ist Lars."] },
+        { "nb": "og", "pos": "konj", "de": "und", "en": "and", "note": "Aussprache meist „å“.", "ex": ["Ola og Kari er venner.", "Ola und Kari sind Freunde."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg heter Anna. Hva heter du?", "de": "Ich heiße Anna. Wie heißt du?" },
+        { "nb": "Han heter Ola, og hun heter Kari.", "de": "Er heißt Ola, und sie heißt Kari." },
+        { "nb": "Er du Kari?", "de": "Bist du Kari?" }
+      ]
+    },
+    {
+      "title": "Wie geht's?",
+      "words": [
+        { "nb": "vi", "pos": "pron", "de": "wir", "en": "we", "ex": ["Vi bor i Bergen.", "Wir wohnen in Bergen."] },
+        { "nb": "dere", "pos": "pron", "de": "ihr", "en": "you (plural)", "ex": ["Hvor kommer dere fra?", "Woher kommt ihr?"] },
+        { "nb": "de", "pos": "pron", "de": "sie (Plural)", "en": "they", "note": "Aussprache „di“.", "ex": ["De snakker norsk.", "Sie sprechen Norwegisch."] },
+        { "nb": "hva", "pos": "pron", "de": "was", "en": "what", "note": "Das h ist stumm: „va“.", "ex": ["Hva gjør du?", "Was machst du?"] },
+        { "nb": "hvordan", "pos": "adv", "de": "wie", "en": "how", "ex": ["Hvordan går det?", "Wie geht's?"] },
+        { "nb": "bra", "pos": "adj", "forms": ["bra", "bra", "bedre", "best"], "de": "gut", "en": "good, well", "note": "Unveränderlich: et bra hus, bra folk.", "ex": ["Det går bra, takk.", "Es geht gut, danke."] },
+        { "nb": "hyggelig", "pos": "adj", "forms": ["hyggelig", "hyggelige"], "de": "nett, angenehm", "en": "nice, pleasant", "ex": ["Det var hyggelig å møte deg!", "Es war schön, dich kennenzulernen!"] },
+        { "nb": "god", "pos": "adj", "forms": ["godt", "gode", "bedre", "best"], "de": "gut", "en": "good", "note": "Aussprache „gu“. „God morgen!“ = Guten Morgen!", "ex": ["God morgen! Har du sovet godt?", "Guten Morgen! Hast du gut geschlafen?"] },
+        { "nb": "også", "pos": "adv", "de": "auch", "en": "also, too", "ex": ["Jeg snakker også engelsk.", "Ich spreche auch Englisch."] }
+      ],
+      "sentences": [
+        { "nb": "Hyggelig å hilse på deg!", "de": "Schön, dich kennenzulernen!" },
+        { "nb": "Vi er fra Tyskland.", "de": "Wir sind aus Deutschland." },
+        { "nb": "Er dere også fra Tyskland?", "de": "Seid ihr auch aus Deutschland?" },
+        { "nb": "Hva gjør dere i Norge?", "de": "Was macht ihr in Norwegen?" }
+      ]
+    }
+  ]
+}
