@@ -1,0 +1,94 @@
+{
+  "id": "a1-11",
+  "level": "A1",
+  "nr": 11,
+  "title": "Trening",
+  "titleDe": "Sport und Training",
+  "intro": "Schwimmen, Radfahren, Laufen – und die Modalverben können, wollen, müssen, sollen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Triathlon auf Norwegisch",
+      "md": [
+        "- [[svømme]] – [[sykle]] – [[løpe]]: schwimmen – Rad fahren – laufen",
+        "- [[gå på ski]] – Ski fahren (meist Langlauf!), [[gå på tur]] – wandern, einen Ausflug machen",
+        "- [[ta en pause]] – eine Pause machen",
+        "- [[ei mil]] = **10 Kilometer**! [[Jeg løper ei mil.]] = Ich laufe 10 km.",
+        "> Rund um Bergen sind Läufe auf die sieben Stadtberge beliebt, z. B. [[Fløyen]] und [[Ulriken]]."
+      ]
+    },
+    {
+      "title": "Modalverben: kan, vil, må, skal, bør",
+      "md": [
+        "Nach einem Modalverb steht der Infinitiv **ohne** [[å]] – wie im Deutschen („ich kann schwimmen“) und Englischen (*I can swim*).",
+        "| Norwegisch | Deutsch | Vorsicht |",
+        "|---|---|---|",
+        "| [[Jeg kan svømme.]] | Ich kann schwimmen. | auch: dürfen |",
+        "| [[Jeg vil løpe.]] | Ich will laufen. | ≠ engl. *will* (Zukunft)! |",
+        "| [[Jeg må trene.]] | Ich muss trainieren. | [[må ikke]] = darf nicht! |",
+        "| [[Jeg skal sykle.]] | Ich werde / soll Rad fahren. | Plan, Absicht |",
+        "| [[Du bør hvile.]] | Du solltest dich ausruhen. | Rat |",
+        "- „muss nicht“ heißt [[trenger ikke]]: [[Du trenger ikke komme.]] – Du musst nicht kommen.",
+        "- Präsens immer gleich für alle Personen: [[jeg kan]], [[vi kan]], [[de kan]]."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Sportarten",
+      "words": [
+        { "nb": "trene", "pos": "verb", "forms": ["trener", "trente", "trent"], "de": "trainieren", "en": "to train, to work out", "ex": ["Jeg trener i bassenget hver tirsdag.", "Ich trainiere jeden Dienstag im Schwimmbad."] },
+        { "nb": "svømme", "pos": "verb", "forms": ["svømmer", "svømte", "svømt"], "de": "schwimmen", "en": "to swim", "ex": ["Vi svømmer i sjøen om sommeren.", "Im Sommer schwimmen wir im Meer."] },
+        { "nb": "sykle", "pos": "verb", "forms": ["sykler", "syklet", "syklet"], "de": "Rad fahren", "en": "to cycle", "ex": ["Jeg sykler til jobben.", "Ich fahre mit dem Rad zur Arbeit."] },
+        { "nb": "løpe", "pos": "verb", "forms": ["løper", "løp", "løpt"], "de": "laufen, rennen", "en": "to run", "note": "„gå“ = zu Fuß gehen, „løpe“ = rennen, joggen.", "ex": ["Hun løper hver morgen.", "Sie läuft jeden Morgen."] },
+        { "nb": "ski", "pos": "subst", "g": "m", "forms": ["skien", "ski", "skiene"], "de": "Ski", "en": "ski", "note": "Aussprache „schi“. „gå på ski“ = Ski fahren.", "ex": ["Hvor er skiene mine?", "Wo sind meine Skier?"] },
+        { "nb": "tur", "pos": "subst", "g": "m", "forms": ["turen", "turer", "turene"], "de": "Ausflug, Tour, Wanderung", "en": "trip, hike", "note": "„God tur!“ = Gute Reise / Viel Spaß unterwegs!", "ex": ["Skal vi gå en tur?", "Wollen wir spazieren gehen?"] },
+        { "nb": "konkurranse", "pos": "subst", "g": "m", "forms": ["konkurransen", "konkurranser", "konkurransene"], "de": "Wettkampf; Wettbewerb", "en": "competition, race", "ex": ["Konkurransen begynner klokka ni.", "Der Wettkampf beginnt um neun."] },
+        { "nb": "mål", "pos": "subst", "g": "n", "forms": ["målet", "mål", "målene"], "de": "Ziel; Tor (Sport)", "en": "goal, target", "ex": ["Målet mitt er å løpe en maraton.", "Mein Ziel ist es, einen Marathon zu laufen."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg trener tre ganger i uka.", "de": "Ich trainiere dreimal pro Woche." },
+        { "nb": "Hun går på ski hver helg.", "de": "Sie fährt jedes Wochenende Ski." },
+        { "nb": "Målet mitt er en triatlon i Bergen.", "de": "Mein Ziel ist ein Triathlon in Bergen." }
+      ]
+    },
+    {
+      "title": "Können, wollen, müssen",
+      "words": [
+        { "nb": "kunne", "pos": "verb", "forms": ["kan", "kunne", "kunnet"], "de": "können; dürfen", "en": "can, to be able to", "ex": ["Kan du hjelpe meg?", "Kannst du mir helfen?"] },
+        { "nb": "ville", "pos": "verb", "forms": ["vil", "ville", "villet"], "de": "wollen", "en": "to want", "note": "Falscher Freund: „vil“ heißt „will“ im deutschen Sinn, nicht engl. „will“.", "ex": ["Jeg vil lære norsk.", "Ich will Norwegisch lernen."] },
+        { "nb": "måtte", "pos": "verb", "forms": ["må", "måtte", "måttet"], "de": "müssen", "en": "must, to have to", "note": "„må ikke“ = darf nicht!", "ex": ["Jeg må gå nå.", "Ich muss jetzt gehen."] },
+        { "nb": "skulle", "pos": "verb", "forms": ["skal", "skulle", "skullet"], "de": "sollen; werden (Plan)", "en": "shall, to be going to", "ex": ["Vi skal til Bergen i sommer.", "Wir fahren diesen Sommer nach Bergen."] },
+        { "nb": "burde", "pos": "verb", "forms": ["bør", "burde", "burdet"], "de": "sollte(n)", "en": "should, ought to", "ex": ["Du bør hvile litt.", "Du solltest dich etwas ausruhen."] },
+        { "nb": "sykkel", "pos": "subst", "g": "m", "forms": ["sykkelen", "sykler", "syklene"], "de": "Fahrrad", "en": "bicycle", "ex": ["Sykkelen min er ny.", "Mein Fahrrad ist neu."] },
+        { "nb": "basseng", "pos": "subst", "g": "n", "forms": ["bassenget", "basseng", "bassengene"], "de": "Schwimmbecken", "en": "pool", "ex": ["Bassenget er femti meter langt.", "Das Becken ist fünfzig Meter lang."] },
+        { "nb": "sjø", "pos": "subst", "g": "m", "forms": ["sjøen", "sjøer", "sjøene"], "de": "Meer, See (die)", "en": "sea", "note": "Binnensee = innsjø.", "ex": ["Sjøen er kald i mai.", "Das Meer ist im Mai kalt."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg kan ikke svømme så godt.", "de": "Ich kann nicht so gut schwimmen." },
+        { "nb": "Vil du sykle med meg i morgen?", "de": "Willst du morgen mit mir Rad fahren?" },
+        { "nb": "Du bør drikke mer vann.", "de": "Du solltest mehr Wasser trinken." },
+        { "nb": "Du må ikke svømme her.", "de": "Du darfst hier nicht schwimmen." }
+      ]
+    },
+    {
+      "title": "Schnell und müde",
+      "words": [
+        { "nb": "rask", "pos": "adj", "forms": ["raskt", "raske", "raskere", "raskest"], "de": "schnell", "en": "fast, quick", "ex": ["Hun er veldig rask.", "Sie ist sehr schnell."] },
+        { "nb": "sakte", "pos": "adv", "de": "langsam", "en": "slowly", "ex": ["Han sykler sakte opp bakken.", "Er fährt langsam den Hügel hinauf."] },
+        { "nb": "sterk", "pos": "adj", "forms": ["sterkt", "sterke", "sterkere", "sterkest"], "de": "stark", "en": "strong", "ex": ["Han er sterk som en bjørn.", "Er ist stark wie ein Bär."] },
+        { "nb": "sliten", "pos": "adj", "forms": ["slitent", "slitne"], "de": "erschöpft, kaputt", "en": "tired, worn out", "ex": ["Jeg er sliten etter jobben.", "Ich bin nach der Arbeit erschöpft."] },
+        { "nb": "trøtt", "pos": "adj", "forms": ["trøtt", "trøtte"], "de": "müde (schläfrig)", "en": "sleepy, tired", "ex": ["Barna er trøtte i kveld.", "Die Kinder sind heute Abend müde."] },
+        { "nb": "frisk", "pos": "adj", "forms": ["friskt", "friske"], "de": "gesund; frisch (Luft)", "en": "healthy, well", "note": "Falscher Freund: frisches Brot = ferskt brød.", "ex": ["Er du frisk igjen?", "Bist du wieder gesund?"] },
+        { "nb": "kilometer", "pos": "subst", "g": "m", "forms": ["kilometeren", "kilometer", "kilometerne"], "de": "Kilometer", "en": "kilometre", "note": "ei mil = 10 km.", "ex": ["Det er ti kilometer til byen.", "Es sind zehn Kilometer bis in die Stadt."] },
+        { "nb": "trening", "pos": "subst", "g": "m", "forms": ["treningen", "treninger", "treningene"], "de": "Training", "en": "training, exercise", "ex": ["Treningen var hard i dag.", "Das Training war heute hart."] },
+        { "nb": "pause", "pos": "subst", "g": "m", "forms": ["pausen", "pauser", "pausene"], "de": "Pause", "en": "break", "ex": ["Nå tar vi en pause.", "Jetzt machen wir eine Pause."] }
+      ],
+      "sentences": [
+        { "nb": "Etter treningen er jeg sliten.", "de": "Nach dem Training bin ich erschöpft." },
+        { "nb": "Han er rask på sykkelen.", "de": "Er ist schnell auf dem Fahrrad." },
+        { "nb": "Jeg løper ti kilometer på en time.", "de": "Ich laufe zehn Kilometer in einer Stunde." }
+      ]
+    }
+  ]
+}

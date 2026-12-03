@@ -1,0 +1,95 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "nr": 9,
+  "title": "I byen",
+  "titleDe": "In der Stadt – Orte und Wege",
+  "intro": "Orte in der Stadt, nach dem Weg fragen und den Weg beschreiben.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "„i“ oder „på“?",
+      "md": [
+        "Beide heißen oft „in“ oder „auf“. Feste Regeln gibt es nur teilweise – lerne die Präposition am besten mit dem Ort zusammen.",
+        "| [[i]] | [[på]] |",
+        "|---|---|",
+        "| Städte, Länder: [[i Bergen]], [[i Norge]] | Inseln: [[på Askøy]], [[på Sotra]] |",
+        "| Räume, Gebäude allgemein: [[i huset]], [[i butikken]] | viele Einrichtungen: [[på skolen]], [[på sykehuset]], [[på biblioteket]] |",
+        "| [[i banken]], [[i parken]] | [[på kino]], [[på kafé]], [[på torget]], [[på jobb]] |",
+        "| [[i byen]] – in der Stadt | [[på landet]] – auf dem Land |",
+        "- Richtung: [[til]] = zu, nach: [[til Bergen]], [[til banken]], [[til venstre]].",
+        "- [[hjem]] (nach Hause) und [[hjemme]] (zu Hause) brauchen keine Präposition.",
+        "> Für dich wichtig: Die Inseln und Orte rund um Bergen nehmen meist [[på]]: [[på Askøy]], [[på Os]], [[på Voss]]."
+      ]
+    },
+    {
+      "title": "Nach dem Weg fragen",
+      "md": [
+        "- [[Unnskyld, hvor er banken?]] – Entschuldigung, wo ist die Bank?",
+        "- [[Hvordan kommer jeg til sykehuset?]] – Wie komme ich zum Krankenhaus?",
+        "- [[Er det langt?]] – Ist es weit?",
+        "- [[Gå rett fram.]] · [[Ta til venstre.]] · [[Ta til høyre.]]",
+        "- [[Det ligger ved siden av kirken.]] – Es liegt neben der Kirche.",
+        "> [[ligge]] (liegen) benutzt man für Gebäude und Orte: [[Banken ligger ved torget.]] Im Deutschen sagt man oft „ist“ oder „befindet sich“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Orte",
+      "words": [
+        { "nb": "gate", "pos": "subst", "g": "f", "forms": ["gata", "gater", "gatene"], "de": "Straße (in der Stadt)", "en": "street", "ex": ["Gata er full av folk.", "Die Straße ist voller Leute."] },
+        { "nb": "vei", "pos": "subst", "g": "m", "forms": ["veien", "veier", "veiene"], "de": "Weg, Straße (Landstraße)", "en": "road, way", "ex": ["Kan du vise meg veien?", "Kannst du mir den Weg zeigen?"] },
+        { "nb": "torg", "pos": "subst", "g": "n", "forms": ["torget", "torg", "torgene"], "de": "Marktplatz", "en": "square, market", "ex": ["På torget i Bergen kan du kjøpe fisk.", "Auf dem Markt in Bergen kannst du Fisch kaufen."] },
+        { "nb": "kirke", "pos": "subst", "g": "m", "forms": ["kirken", "kirker", "kirkene"], "de": "Kirche", "en": "church", "note": "Auch feminin: ei kirke – kirka.", "ex": ["Kirken er veldig gammel.", "Die Kirche ist sehr alt."] },
+        { "nb": "skole", "pos": "subst", "g": "m", "forms": ["skolen", "skoler", "skolene"], "de": "Schule", "en": "school", "ex": ["Barna går på skolen.", "Die Kinder gehen zur Schule."] },
+        { "nb": "sykehus", "pos": "subst", "g": "n", "forms": ["sykehuset", "sykehus", "sykehusene"], "de": "Krankenhaus", "en": "hospital", "note": "In Bergen heißt das große Krankenhaus „Haukeland universitetssjukehus“ (nynorsk).", "ex": ["Hun jobber på sykehuset.", "Sie arbeitet im Krankenhaus."] },
+        { "nb": "apotek", "pos": "subst", "g": "n", "forms": ["apoteket", "apotek", "apotekene"], "de": "Apotheke", "en": "pharmacy", "ex": ["Apoteket er åpent til åtte.", "Die Apotheke hat bis acht geöffnet."] },
+        { "nb": "bank", "pos": "subst", "g": "m", "forms": ["banken", "banker", "bankene"], "de": "Bank (Geldinstitut)", "en": "bank", "note": "Sitzbank = benk.", "ex": ["Hun jobber i en bank.", "Sie arbeitet in einer Bank."] }
+      ],
+      "sentences": [
+        { "nb": "Unnskyld, hvor er banken?", "de": "Entschuldigung, wo ist die Bank?" },
+        { "nb": "Kirken ligger ved torget.", "de": "Die Kirche liegt am Marktplatz." },
+        { "nb": "Hvor er nærmeste apotek?", "de": "Wo ist die nächste Apotheke?" }
+      ]
+    },
+    {
+      "title": "Freizeit in der Stadt",
+      "words": [
+        { "nb": "kafé", "pos": "subst", "g": "m", "forms": ["kafeen", "kafeer", "kafeene"], "de": "Café", "en": "café", "alt": ["kafe"], "ex": ["Vi møtes på kafeen.", "Wir treffen uns im Café."] },
+        { "nb": "restaurant", "pos": "subst", "g": "m", "forms": ["restauranten", "restauranter", "restaurantene"], "de": "Restaurant", "en": "restaurant", "ex": ["Restauranten har god fisk.", "Das Restaurant hat guten Fisch."] },
+        { "nb": "kino", "pos": "subst", "g": "m", "forms": ["kinoen", "kinoer", "kinoene"], "de": "Kino", "en": "cinema", "ex": ["Vi går på kino på lørdag.", "Wir gehen am Samstag ins Kino."] },
+        { "nb": "bibliotek", "pos": "subst", "g": "n", "forms": ["biblioteket", "bibliotek", "bibliotekene"], "de": "Bibliothek", "en": "library", "ex": ["Biblioteket er gratis.", "Die Bibliothek ist kostenlos."] },
+        { "nb": "park", "pos": "subst", "g": "m", "forms": ["parken", "parker", "parkene"], "de": "Park", "en": "park", "ex": ["Barna leker i parken.", "Die Kinder spielen im Park."] },
+        { "nb": "kart", "pos": "subst", "g": "n", "forms": ["kartet", "kart", "kartene"], "de": "Karte, Stadtplan", "en": "map", "note": "Nur Landkarte! Spielkarte, Bankkarte = kort.", "ex": ["Se på kartet!", "Schau auf die Karte!"] },
+        { "nb": "til venstre", "pos": "uttr", "de": "(nach) links", "en": "(to the) left", "ex": ["Ta til venstre ved kirken.", "Bieg an der Kirche links ab."] },
+        { "nb": "til høyre", "pos": "uttr", "de": "(nach) rechts", "en": "(to the) right", "ex": ["Butikken ligger til høyre.", "Der Laden liegt rechts."] }
+      ],
+      "sentences": [
+        { "nb": "Skal vi gå på kino i kveld?", "de": "Wollen wir heute Abend ins Kino gehen?" },
+        { "nb": "Kafeen ligger til venstre for banken.", "de": "Das Café liegt links von der Bank." },
+        { "nb": "Har du et kart over byen?", "de": "Hast du einen Stadtplan?" }
+      ]
+    },
+    {
+      "title": "Wo und wohin?",
+      "words": [
+        { "nb": "på", "pos": "prep", "de": "auf; in, an (Ort)", "en": "on; at", "ex": ["Boka ligger på bordet.", "Das Buch liegt auf dem Tisch."] },
+        { "nb": "til", "pos": "prep", "de": "zu, nach; bis", "en": "to; until", "ex": ["Vi reiser til Bergen.", "Wir reisen nach Bergen."] },
+        { "nb": "ved", "pos": "prep", "de": "an, bei", "en": "by, at", "ex": ["Huset ligger ved sjøen.", "Das Haus liegt am Meer."] },
+        { "nb": "mellom", "pos": "prep", "de": "zwischen", "en": "between", "ex": ["Banken ligger mellom kirken og skolen.", "Die Bank liegt zwischen der Kirche und der Schule."] },
+        { "nb": "rett fram", "pos": "uttr", "de": "geradeaus", "en": "straight ahead", "alt": ["rett frem"], "ex": ["Gå rett fram, så ser du det.", "Geh geradeaus, dann siehst du es."] },
+        { "nb": "ved siden av", "pos": "uttr", "de": "neben", "en": "next to", "ex": ["Apoteket ligger ved siden av banken.", "Die Apotheke liegt neben der Bank."] },
+        { "nb": "langt", "pos": "adv", "de": "weit", "en": "far", "ex": ["Er det langt til sentrum?", "Ist es weit bis ins Zentrum?"] },
+        { "nb": "nær", "pos": "adj", "forms": ["nært", "nære", "nærmere", "nærmest"], "de": "nah", "en": "near, close", "ex": ["Skolen ligger nær huset vårt.", "Die Schule liegt in der Nähe unseres Hauses."] },
+        { "nb": "finne", "pos": "verb", "forms": ["finner", "fant", "funnet"], "de": "finden", "en": "to find", "ex": ["Jeg finner ikke nøklene mine.", "Ich finde meine Schlüssel nicht."] }
+      ],
+      "sentences": [
+        { "nb": "Hvordan kommer jeg til sykehuset?", "de": "Wie komme ich zum Krankenhaus?" },
+        { "nb": "Gå rett fram og så til høyre.", "de": "Geh geradeaus und dann nach rechts." },
+        { "nb": "Er det langt? Nei, det er ikke langt.", "de": "Ist es weit? Nein, es ist nicht weit." },
+        { "nb": "Jeg finner ikke veien.", "de": "Ich finde den Weg nicht." }
+      ]
+    }
+  ]
+}

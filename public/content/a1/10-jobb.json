@@ -1,0 +1,96 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "nr": 10,
+  "title": "Jobb",
+  "titleDe": "Arbeit und Berufe",
+  "intro": "Über Arbeit und Berufe sprechen – und wohin das „ikke“ im Satz gehört.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Wo steht „ikke“ (nicht)?",
+      "md": [
+        "Im Hauptsatz steht [[ikke]] **direkt nach dem Verb** – bzw. nach dem Subjekt, wenn das Subjekt hinter dem Verb steht:",
+        "| Satz | Deutsch |",
+        "|---|---|",
+        "| [[Jeg jobber ikke i dag.]] | Ich arbeite heute nicht. |",
+        "| [[I dag jobber jeg ikke.]] | Heute arbeite ich nicht. |",
+        "| [[Hun er ikke lærer.]] | Sie ist keine Lehrerin. |",
+        "| [[Jeg har ikke tid.]] | Ich habe keine Zeit. |",
+        "- Im Deutschen wandert „nicht“ oft ans Ende – im Norwegischen bleibt [[ikke]] früh im Satz.",
+        "- Englisch braucht *do*: *I don't work.* – Norwegisch nicht: [[Jeg jobber ikke.]]",
+        "- „kein“ ist meist einfach [[ikke]] + Nomen ohne Artikel: [[Jeg har ikke bil.]]"
+      ]
+    },
+    {
+      "title": "Berufe ohne Artikel",
+      "md": [
+        "Wie im Deutschen – anders als im Englischen – steht der Beruf **ohne Artikel**:",
+        "- [[Jeg er økonom.]] – Ich bin Ökonom. (*I am **an** economist.*)",
+        "- [[Hun er lege.]] – Sie ist Ärztin.",
+        "- Fragen: [[Hva jobber du med?]] – Was machst du beruflich?",
+        "- Antworten: [[Jeg jobber som økonom i en bank.]] · [[Jeg jobber med renter og obligasjoner.]]",
+        "> Berufsbezeichnungen sind meist für Männer und Frauen gleich: [[en lærer]], [[en lege]], [[en sykepleier]]."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Am Arbeitsplatz",
+      "words": [
+        { "nb": "jobb", "pos": "subst", "g": "m", "forms": ["jobben", "jobber", "jobbene"], "de": "Job, Arbeit", "en": "job", "note": "„på jobb“ = bei der Arbeit.", "ex": ["Jeg går på jobb klokka åtte.", "Ich gehe um acht zur Arbeit."] },
+        { "nb": "arbeid", "pos": "subst", "g": "n", "forms": ["arbeidet", "arbeid", "arbeidene"], "de": "Arbeit", "en": "work", "ex": ["Arbeidet er interessant.", "Die Arbeit ist interessant."] },
+        { "nb": "kontor", "pos": "subst", "g": "n", "forms": ["kontoret", "kontorer", "kontorene"], "de": "Büro", "en": "office", "ex": ["Hun sitter på kontoret.", "Sie sitzt im Büro."] },
+        { "nb": "kollega", "pos": "subst", "g": "m", "forms": ["kollegaen", "kollegaer", "kollegaene"], "de": "Kollege, Kollegin", "en": "colleague", "ex": ["Kollegaene mine er hyggelige.", "Meine Kollegen sind nett."] },
+        { "nb": "sjef", "pos": "subst", "g": "m", "forms": ["sjefen", "sjefer", "sjefene"], "de": "Chef(in)", "en": "boss", "ex": ["Sjefen er på ferie.", "Die Chefin ist im Urlaub."] },
+        { "nb": "firma", "pos": "subst", "g": "n", "forms": ["firmaet", "firmaer", "firmaene"], "de": "Firma", "en": "company", "ex": ["Firmaet har femti ansatte.", "Die Firma hat fünfzig Angestellte."] },
+        { "nb": "møte", "pos": "subst", "g": "n", "forms": ["møtet", "møter", "møtene"], "de": "Besprechung, Treffen", "en": "meeting", "ex": ["Vi har et møte i morgen.", "Wir haben morgen eine Besprechung."] },
+        { "nb": "lønn", "pos": "subst", "g": "m", "forms": ["lønnen", "lønner", "lønnene"], "de": "Lohn, Gehalt", "en": "salary, wage", "note": "Auch feminin: lønna. Ein anderes Wort „lønn“ (m) heißt Ahorn.", "ex": ["Lønnen er god.", "Das Gehalt ist gut."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har en ny jobb.", "de": "Ich habe eine neue Stelle." },
+        { "nb": "Sjefen min er hyggelig.", "de": "Meine Chefin ist nett." },
+        { "nb": "Møtet begynner klokka ni.", "de": "Die Besprechung beginnt um neun." }
+      ]
+    },
+    {
+      "title": "Berufe",
+      "words": [
+        { "nb": "lærer", "pos": "subst", "g": "m", "forms": ["læreren", "lærere", "lærerne"], "de": "Lehrer(in)", "en": "teacher", "ex": ["Læreren heter Ingrid.", "Die Lehrerin heißt Ingrid."] },
+        { "nb": "lege", "pos": "subst", "g": "m", "forms": ["legen", "leger", "legene"], "de": "Arzt, Ärztin", "en": "doctor", "ex": ["Jeg må gå til legen.", "Ich muss zum Arzt gehen."] },
+        { "nb": "sykepleier", "pos": "subst", "g": "m", "forms": ["sykepleieren", "sykepleiere", "sykepleierne"], "de": "Krankenpfleger(in)", "en": "nurse", "ex": ["Mora mi er sykepleier.", "Meine Mutter ist Krankenschwester."] },
+        { "nb": "ingeniør", "pos": "subst", "g": "m", "forms": ["ingeniøren", "ingeniører", "ingeniørene"], "de": "Ingenieur(in)", "en": "engineer", "ex": ["Han er ingeniør i et oljeselskap.", "Er ist Ingenieur bei einer Ölfirma."] },
+        { "nb": "bonde", "pos": "subst", "g": "m", "forms": ["bonden", "bønder", "bøndene"], "de": "Bauer, Bäuerin", "en": "farmer", "ex": ["Bøndene på Vestlandet har mange sauer.", "Die Bauern in Westnorwegen haben viele Schafe."] },
+        { "nb": "snekker", "pos": "subst", "g": "m", "forms": ["snekkeren", "snekkere", "snekkerne"], "de": "Tischler, Zimmermann", "en": "carpenter", "ex": ["Snekkeren bygger et nytt hus.", "Der Zimmermann baut ein neues Haus."] },
+        { "nb": "økonom", "pos": "subst", "g": "m", "forms": ["økonomen", "økonomer", "økonomene"], "de": "Ökonom(in), Wirtschaftswissenschaftler(in)", "en": "economist", "ex": ["Jeg er økonom og jobber i en bank.", "Ich bin Ökonom und arbeite in einer Bank."] },
+        { "nb": "student", "pos": "subst", "g": "m", "forms": ["studenten", "studenter", "studentene"], "de": "Student(in)", "en": "student", "ex": ["Hun er student i Bergen.", "Sie studiert in Bergen."] }
+      ],
+      "sentences": [
+        { "nb": "Hva jobber du med?", "de": "Was machst du beruflich?" },
+        { "nb": "Jeg er ingeniør.", "de": "Ich bin Ingenieur." },
+        { "nb": "Hun jobber som lege på sykehuset.", "de": "Sie arbeitet als Ärztin im Krankenhaus." },
+        { "nb": "Faren min er ikke bonde.", "de": "Mein Vater ist kein Bauer." }
+      ]
+    },
+    {
+      "title": "Arbeiten und suchen",
+      "words": [
+        { "nb": "arbeide", "pos": "verb", "forms": ["arbeider", "arbeidet", "arbeidet"], "de": "arbeiten", "en": "to work", "note": "Etwas formeller als „jobbe“.", "ex": ["Vi arbeider sammen.", "Wir arbeiten zusammen."] },
+        { "nb": "begynne", "pos": "verb", "forms": ["begynner", "begynte", "begynt"], "de": "beginnen, anfangen", "en": "to begin", "ex": ["Kurset begynner på mandag.", "Der Kurs beginnt am Montag."] },
+        { "nb": "slutte", "pos": "verb", "forms": ["slutter", "sluttet", "sluttet"], "de": "aufhören; kündigen", "en": "to stop; to quit", "ex": ["Jeg slutter klokka fire.", "Ich höre um vier auf."] },
+        { "nb": "trenge", "pos": "verb", "forms": ["trenger", "trengte", "trengt"], "de": "brauchen", "en": "to need", "ex": ["Trenger du hjelp?", "Brauchst du Hilfe?"] },
+        { "nb": "travel", "pos": "adj", "forms": ["travelt", "travle"], "de": "beschäftigt, hektisch", "en": "busy", "ex": ["Jeg har en travel uke.", "Ich habe eine stressige Woche."] },
+        { "nb": "ledig", "pos": "adj", "forms": ["ledig", "ledige"], "de": "frei, unbesetzt; arbeitslos", "en": "vacant; unemployed", "ex": ["Er denne plassen ledig?", "Ist dieser Platz frei?"] },
+        { "nb": "fri", "pos": "adj", "forms": ["fritt", "frie"], "de": "frei", "en": "free, off", "note": "„ha fri“ = frei haben.", "ex": ["Jeg er fri på fredag.", "Am Freitag habe ich frei."] },
+        { "nb": "erfaring", "pos": "subst", "g": "m", "forms": ["erfaringen", "erfaringer", "erfaringene"], "de": "Erfahrung", "en": "experience", "ex": ["Hun har lang erfaring fra bank.", "Sie hat lange Erfahrung im Bankwesen."] },
+        { "nb": "søke", "pos": "verb", "forms": ["søker", "søkte", "søkt"], "de": "suchen; sich bewerben", "en": "to search; to apply", "note": "„søke på en jobb“ = sich auf eine Stelle bewerben.", "ex": ["Jeg søker på en jobb i Bergen.", "Ich bewerbe mich auf eine Stelle in Bergen."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg jobber ikke i dag.", "de": "Ich arbeite heute nicht." },
+        { "nb": "I dag har jeg ikke tid.", "de": "Heute habe ich keine Zeit." },
+        { "nb": "Har du erfaring fra bank?", "de": "Hast du Erfahrung im Bankwesen?" },
+        { "nb": "Vi trenger en ny kollega.", "de": "Wir brauchen einen neuen Kollegen." }
+      ]
+    }
+  ]
+}

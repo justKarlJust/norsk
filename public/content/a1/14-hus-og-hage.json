@@ -1,0 +1,95 @@
+{
+  "id": "a1-14",
+  "level": "A1",
+  "nr": 14,
+  "title": "Hus og hage",
+  "titleDe": "Haus, Garten, Hausarbeit",
+  "intro": "Garten und Hausarbeit, Aufforderungen geben – und der Infinitiv mit „å“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Imperativ: Mach das!",
+      "md": [
+        "Der Imperativ ist der **Infinitiv ohne -e** – für eine oder mehrere Personen:",
+        "| Infinitiv | Imperativ | Deutsch |",
+        "|---|---|---|",
+        "| [[vaske]] | [[Vask!]] | Wasch! / Wascht! |",
+        "| [[rydde]] | [[Rydd!]] | Räum auf! |",
+        "| [[hjelpe]] | [[Hjelp!]] | Hilf! |",
+        "| [[gå]] | [[Gå!]] | Geh! (endet nicht auf -e → bleibt gleich) |",
+        "- Verneinung davor: [[Ikke glem nøklene!]] – Vergiss die Schlüssel nicht!",
+        "- Höflich: [[Kan du være så snill å hjelpe meg?]] oder kurz [[Hjelp meg, er du snill.]]",
+        "> Ein Wort für „bitte“ gibt es nicht – die Höflichkeit steckt in der Frage mit [[kan du]] und in [[er du snill]] (wörtlich: bist du lieb)."
+      ]
+    },
+    {
+      "title": "Infinitiv mit „å“",
+      "md": [
+        "Nach den meisten Verben steht der Infinitiv mit [[å]] – wie deutsch *zu* / englisch *to*:",
+        "- [[Jeg liker å jobbe i hagen.]] – Ich arbeite gern im Garten. (*I like to work …*)",
+        "- [[Hun prøver å lære norsk.]] – Sie versucht, Norwegisch zu lernen.",
+        "- [[Husk å vanne blomstene!]] – Denk daran, die Blumen zu gießen!",
+        "- **Aber nicht** nach Modalverben: [[Jeg kan male.]] (nicht: ~~kan å male~~)",
+        "> [[å]] und [[og]] (und) werden beide „å“ ausgesprochen – im Schreiben aufpassen!"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Rund ums Haus",
+      "words": [
+        { "nb": "hage", "pos": "subst", "g": "m", "forms": ["hagen", "hager", "hagene"], "de": "Garten", "en": "garden", "ex": ["Vi har en stor hage med epletrær.", "Wir haben einen großen Garten mit Apfelbäumen."] },
+        { "nb": "plen", "pos": "subst", "g": "m", "forms": ["plenen", "plener", "plenene"], "de": "Rasen", "en": "lawn", "ex": ["Barna leker på plenen.", "Die Kinder spielen auf dem Rasen."] },
+        { "nb": "busk", "pos": "subst", "g": "m", "forms": ["busken", "busker", "buskene"], "de": "Busch, Strauch", "en": "bush", "ex": ["Fuglen sitter i busken.", "Der Vogel sitzt im Busch."] },
+        { "nb": "gjerde", "pos": "subst", "g": "n", "forms": ["gjerdet", "gjerder", "gjerdene"], "de": "Zaun", "en": "fence", "ex": ["Gjerdet er gammelt.", "Der Zaun ist alt."] },
+        { "nb": "garasje", "pos": "subst", "g": "m", "forms": ["garasjen", "garasjer", "garasjene"], "de": "Garage", "en": "garage", "ex": ["Bilen står i garasjen.", "Das Auto steht in der Garage."] },
+        { "nb": "terrasse", "pos": "subst", "g": "m", "forms": ["terrassen", "terrasser", "terrassene"], "de": "Terrasse", "en": "patio, terrace", "ex": ["Om sommeren spiser vi på terrassen.", "Im Sommer essen wir auf der Terrasse."] },
+        { "nb": "hytte", "pos": "subst", "g": "f", "forms": ["hytta", "hytter", "hyttene"], "de": "Hütte, Ferienhaus", "en": "cabin", "note": "Die „hytte“ ist für viele Norweger ein zweites Zuhause.", "ex": ["Vi har ei hytte på fjellet.", "Wir haben eine Hütte in den Bergen."] },
+        { "nb": "jord", "pos": "subst", "g": "f", "forms": ["jorda", "-", "-"], "de": "Erde, Boden", "en": "soil, earth", "note": "„Jorda“ ist auch der Planet Erde.", "ex": ["Jorda er våt etter regnet.", "Die Erde ist nass nach dem Regen."] }
+      ],
+      "sentences": [
+        { "nb": "Vi har en liten hage bak huset.", "de": "Wir haben einen kleinen Garten hinter dem Haus." },
+        { "nb": "Hytta ligger ved en innsjø.", "de": "Die Hütte liegt an einem See." },
+        { "nb": "Bilen står ikke i garasjen.", "de": "Das Auto steht nicht in der Garage." }
+      ]
+    },
+    {
+      "title": "Hausarbeit und Gartenarbeit",
+      "words": [
+        { "nb": "vaske", "pos": "verb", "forms": ["vasker", "vasket", "vasket"], "de": "waschen; putzen", "en": "to wash; to clean", "ex": ["Jeg vasker bilen på lørdag.", "Ich wasche am Samstag das Auto."] },
+        { "nb": "rydde", "pos": "verb", "forms": ["rydder", "ryddet", "ryddet"], "de": "aufräumen", "en": "to tidy", "ex": ["Vi rydder huset før jul.", "Vor Weihnachten räumen wir das Haus auf."] },
+        { "nb": "lage", "pos": "verb", "forms": ["lager", "laget", "laget"], "de": "machen, herstellen", "en": "to make", "note": "„lage mat“ = kochen.", "ex": ["Jeg lager middag i kveld.", "Ich koche heute Abend."] },
+        { "nb": "plante", "pos": "verb", "forms": ["planter", "plantet", "plantet"], "de": "pflanzen", "en": "to plant", "ex": ["Vi planter poteter i hagen.", "Wir pflanzen Kartoffeln im Garten."] },
+        { "nb": "klippe", "pos": "verb", "forms": ["klipper", "klipte", "klipt"], "de": "schneiden, mähen", "en": "to cut, to mow", "ex": ["Han klipper plenen hver uke.", "Er mäht jede Woche den Rasen."] },
+        { "nb": "vanne", "pos": "verb", "forms": ["vanner", "vannet", "vannet"], "de": "gießen", "en": "to water", "ex": ["Husk å vanne blomstene!", "Denk daran, die Blumen zu gießen!"] },
+        { "nb": "male", "pos": "verb", "forms": ["maler", "malte", "malt"], "de": "streichen; malen", "en": "to paint", "ex": ["Vi maler huset rødt.", "Wir streichen das Haus rot."] },
+        { "nb": "hjelpe", "pos": "verb", "forms": ["hjelper", "hjalp", "hjulpet"], "de": "helfen", "en": "to help", "ex": ["Kan du hjelpe meg i hagen?", "Kannst du mir im Garten helfen?"] }
+      ],
+      "sentences": [
+        { "nb": "Vask hendene!", "de": "Wasch dir die Hände!" },
+        { "nb": "Hjelp meg, er du snill.", "de": "Hilf mir bitte." },
+        { "nb": "Kan du være så snill å klippe plenen?", "de": "Kannst du bitte den Rasen mähen?" }
+      ]
+    },
+    {
+      "title": "Gern, zusammen, allein",
+      "words": [
+        { "nb": "like", "pos": "verb", "forms": ["liker", "likte", "likt"], "de": "mögen, gern haben", "en": "to like", "note": "„liker å …“ = etwas gern tun.", "ex": ["Jeg liker å jobbe i hagen.", "Ich arbeite gern im Garten."] },
+        { "nb": "glemme", "pos": "verb", "forms": ["glemmer", "glemte", "glemt"], "de": "vergessen", "en": "to forget", "ex": ["Jeg glemte nøklene mine.", "Ich habe meine Schlüssel vergessen."] },
+        { "nb": "huske", "pos": "verb", "forms": ["husker", "husket", "husket"], "de": "sich erinnern; an etwas denken", "en": "to remember", "ex": ["Husker du navnet hans?", "Erinnerst du dich an seinen Namen?"] },
+        { "nb": "prøve", "pos": "verb", "forms": ["prøver", "prøvde", "prøvd"], "de": "versuchen, probieren", "en": "to try", "ex": ["Jeg prøver å lære norsk.", "Ich versuche, Norwegisch zu lernen."] },
+        { "nb": "skitten", "pos": "adj", "forms": ["skittent", "skitne"], "de": "schmutzig", "en": "dirty", "ex": ["Hendene mine er skitne.", "Meine Hände sind schmutzig."] },
+        { "nb": "ren", "pos": "adj", "forms": ["rent", "rene"], "de": "sauber, rein", "en": "clean", "ex": ["Er glassene rene?", "Sind die Gläser sauber?"] },
+        { "nb": "ferdig", "pos": "adj", "forms": ["ferdig", "ferdige"], "de": "fertig", "en": "finished, done", "ex": ["Er du ferdig?", "Bist du fertig?"] },
+        { "nb": "sammen", "pos": "adv", "de": "zusammen", "en": "together", "ex": ["Vi jobber sammen i hagen.", "Wir arbeiten zusammen im Garten."] },
+        { "nb": "alene", "pos": "adv", "de": "allein", "en": "alone", "ex": ["Hun bor alene.", "Sie wohnt allein."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg liker å lage mat.", "de": "Ich koche gern." },
+        { "nb": "Ikke glem å vanne blomstene!", "de": "Vergiss nicht, die Blumen zu gießen!" },
+        { "nb": "Vi er ferdige i hagen.", "de": "Wir sind im Garten fertig." },
+        { "nb": "Barna er skitne, men glade.", "de": "Die Kinder sind schmutzig, aber froh." }
+      ]
+    }
+  ]
+}

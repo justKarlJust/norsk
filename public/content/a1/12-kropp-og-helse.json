@@ -1,0 +1,97 @@
+{
+  "id": "a1-12",
+  "level": "A1",
+  "nr": 12,
+  "title": "Kropp og helse",
+  "titleDe": "Körper und Gesundheit",
+  "intro": "Körperteile, sagen was weh tut, beim Arzt – und die Possessivpronomen mein, dein, sein.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Possessivpronomen: min, mi, mitt, mine",
+      "md": [
+        "Das Possessivpronomen steht meist **nach** dem Nomen, das dann **bestimmt** ist:",
+        "| | maskulin | feminin | neutrum | Plural |",
+        "|---|---|---|---|---|",
+        "| mein | [[foten min]] | [[hånda mi]] | [[hodet mitt]] | [[tennene mine]] |",
+        "| dein | [[foten din]] | [[hånda di]] | [[hodet ditt]] | [[tennene dine]] |",
+        "| unser | [[huset vårt]] | | | [[barna våre]] |",
+        "- Unveränderlich: [[hans]] (sein), [[hennes]] (ihr), [[deres]] (euer / ihr).",
+        "- Vorangestellt geht auch, dann ohne Endung und mit Betonung: [[min bil]] – *mein* Auto.",
+        "## sin, si, sitt, sine",
+        "Gehört etwas dem **Subjekt desselben Satzes**, nimmt man [[sin]]:",
+        "- [[Ola tar bilen sin.]] – Ola nimmt sein (eigenes) Auto.",
+        "- [[Ola tar bilen hans.]] – Ola nimmt sein Auto (das eines anderen Mannes).",
+        "> Das Deutsche unterscheidet das nicht – „sein“ ist mehrdeutig. Im Norwegischen ist es eindeutig."
+      ]
+    },
+    {
+      "title": "Beim Arzt",
+      "md": [
+        "- [[Jeg har vondt i hodet.]] – Ich habe Kopfschmerzen. (wörtlich: Ich habe Weh im Kopf.)",
+        "- [[Det gjør vondt her.]] – Es tut hier weh.",
+        "- [[Jeg vil bestille time hos legen.]] – Ich möchte einen Termin beim Arzt.",
+        "- [[time]] heißt hier **Termin**, nicht Stunde!",
+        "> In Norwegen hat jeder einen festen Hausarzt, den [[fastlege]]. Abends und am Wochenende hilft die [[legevakt]] (Tel. 116 117), im Notfall die 113."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kopf und Hände",
+      "words": [
+        { "nb": "kropp", "pos": "subst", "g": "m", "forms": ["kroppen", "kropper", "kroppene"], "de": "Körper", "en": "body", "ex": ["Trening er bra for kroppen.", "Training ist gut für den Körper."] },
+        { "nb": "hode", "pos": "subst", "g": "n", "forms": ["hodet", "hoder", "hodene"], "de": "Kopf", "en": "head", "ex": ["Jeg har vondt i hodet.", "Ich habe Kopfschmerzen."] },
+        { "nb": "øye", "pos": "subst", "g": "n", "forms": ["øyet", "øyne", "øynene"], "de": "Auge", "en": "eye", "ex": ["Hun har blå øyne.", "Sie hat blaue Augen."] },
+        { "nb": "øre", "pos": "subst", "g": "n", "forms": ["øret", "ører", "ørene"], "de": "Ohr", "en": "ear", "ex": ["Barnet har vondt i øret.", "Das Kind hat Ohrenschmerzen."] },
+        { "nb": "nese", "pos": "subst", "g": "f", "forms": ["nesa", "neser", "nesene"], "de": "Nase", "en": "nose", "ex": ["Nesa mi renner.", "Meine Nase läuft."] },
+        { "nb": "munn", "pos": "subst", "g": "m", "forms": ["munnen", "munner", "munnene"], "de": "Mund", "en": "mouth", "ex": ["Ikke snakk med mat i munnen!", "Sprich nicht mit vollem Mund!"] },
+        { "nb": "hals", "pos": "subst", "g": "m", "forms": ["halsen", "halser", "halsene"], "de": "Hals", "en": "neck; throat", "ex": ["Jeg har vondt i halsen.", "Ich habe Halsschmerzen."] },
+        { "nb": "hånd", "pos": "subst", "g": "f", "forms": ["hånda", "hender", "hendene"], "de": "Hand", "en": "hand", "ex": ["Vask hendene før maten!", "Wasch dir vor dem Essen die Hände!"] }
+      ],
+      "sentences": [
+        { "nb": "Vask hendene dine!", "de": "Wasch dir die Hände!" },
+        { "nb": "Øynene mine er trøtte.", "de": "Meine Augen sind müde." },
+        { "nb": "Har du vondt i hodet?", "de": "Hast du Kopfschmerzen?" }
+      ]
+    },
+    {
+      "title": "Arme und Beine",
+      "words": [
+        { "nb": "arm", "pos": "subst", "g": "m", "forms": ["armen", "armer", "armene"], "de": "Arm", "en": "arm", "ex": ["Han har brukket armen.", "Er hat sich den Arm gebrochen."] },
+        { "nb": "bein", "pos": "subst", "g": "n", "forms": ["beinet", "bein", "beina"], "de": "Bein; Knochen", "en": "leg; bone", "ex": ["Jeg har vondt i beina etter løpeturen.", "Mir tun nach dem Laufen die Beine weh."] },
+        { "nb": "fot", "pos": "subst", "g": "m", "forms": ["foten", "føtter", "føttene"], "de": "Fuß", "en": "foot", "ex": ["Føttene mine er kalde.", "Meine Füße sind kalt."] },
+        { "nb": "rygg", "pos": "subst", "g": "m", "forms": ["ryggen", "rygger", "ryggene"], "de": "Rücken", "en": "back", "ex": ["Jeg har vondt i ryggen.", "Ich habe Rückenschmerzen."] },
+        { "nb": "mage", "pos": "subst", "g": "m", "forms": ["magen", "mager", "magene"], "de": "Bauch, Magen", "en": "stomach", "ex": ["Babyen sover på magen.", "Das Baby schläft auf dem Bauch."] },
+        { "nb": "tann", "pos": "subst", "g": "f", "forms": ["tanna", "tenner", "tennene"], "de": "Zahn", "en": "tooth", "ex": ["Husk å pusse tennene!", "Denk ans Zähneputzen!"] },
+        { "nb": "hjerte", "pos": "subst", "g": "n", "forms": ["hjertet", "hjerter", "hjertene"], "de": "Herz", "en": "heart", "ex": ["Hjertet slår fort etter trening.", "Nach dem Training schlägt das Herz schnell."] },
+        { "nb": "kne", "pos": "subst", "g": "n", "forms": ["kneet", "knær", "knærne"], "de": "Knie", "en": "knee", "ex": ["Hun har vondt i kneet.", "Ihr tut das Knie weh."] }
+      ],
+      "sentences": [
+        { "nb": "Kneet mitt gjør vondt.", "de": "Mein Knie tut weh." },
+        { "nb": "Han har vondt i magen.", "de": "Er hat Bauchschmerzen." },
+        { "nb": "Tennene hans er hvite.", "de": "Seine Zähne sind weiß." }
+      ]
+    },
+    {
+      "title": "Krank und gesund",
+      "words": [
+        { "nb": "syk", "pos": "adj", "forms": ["sykt", "syke"], "de": "krank", "en": "ill, sick", "ex": ["Jeg er syk i dag.", "Ich bin heute krank."] },
+        { "nb": "vondt", "pos": "adv", "de": "weh, schmerzhaft", "en": "painful, sore", "note": "„ha vondt i …“ = Schmerzen haben in …; „det gjør vondt“ = es tut weh.", "ex": ["Det gjør vondt!", "Das tut weh!"] },
+        { "nb": "forkjølet", "pos": "adj", "forms": ["forkjølet", "forkjølede"], "de": "erkältet", "en": "having a cold", "ex": ["Jeg er forkjølet.", "Ich bin erkältet."] },
+        { "nb": "medisin", "pos": "subst", "g": "m", "forms": ["medisinen", "medisiner", "medisinene"], "de": "Medikament; Medizin", "en": "medicine", "ex": ["Ta medisinen to ganger om dagen.", "Nimm das Medikament zweimal am Tag."] },
+        { "nb": "helse", "pos": "subst", "g": "f", "forms": ["helsa", "-", "-"], "de": "Gesundheit", "en": "health", "ex": ["Helsa er det viktigste.", "Die Gesundheit ist das Wichtigste."] },
+        { "nb": "føle", "pos": "verb", "forms": ["føler", "følte", "følt"], "de": "fühlen", "en": "to feel", "note": "„føle seg“ = sich fühlen.", "ex": ["Hvordan føler du deg?", "Wie fühlst du dich?"] },
+        { "nb": "hjelp", "pos": "subst", "g": "m", "forms": ["hjelpen", "-", "-"], "de": "Hilfe", "en": "help", "ex": ["Vi trenger hjelp!", "Wir brauchen Hilfe!"] },
+        { "nb": "legevakt", "pos": "subst", "g": "m", "forms": ["legevakten", "legevakter", "legevaktene"], "de": "ärztlicher Notdienst", "en": "emergency clinic", "ex": ["Om natta må du ringe legevakten.", "Nachts musst du den ärztlichen Notdienst anrufen."] },
+        { "nb": "resept", "pos": "subst", "g": "m", "forms": ["resepten", "resepter", "reseptene"], "de": "Rezept (vom Arzt)", "en": "prescription", "note": "Kochrezept = oppskrift.", "ex": ["Legen gir meg en resept.", "Die Ärztin gibt mir ein Rezept."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg vil bestille time hos legen.", "de": "Ich möchte einen Termin beim Arzt vereinbaren." },
+        { "nb": "Jeg føler meg ikke bra.", "de": "Ich fühle mich nicht gut." },
+        { "nb": "Han er syk og blir hjemme.", "de": "Er ist krank und bleibt zu Hause." },
+        { "nb": "Hun hjelper søsteren sin.", "de": "Sie hilft ihrer (eigenen) Schwester." }
+      ]
+    }
+  ]
+}

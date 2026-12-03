@@ -1,0 +1,97 @@
+{
+  "id": "a1-13",
+  "level": "A1",
+  "nr": 13,
+  "title": "Naturen",
+  "titleDe": "Natur: Wald, Berge, Fjord",
+  "intro": "Wald, Berge und Fjorde – und wie sich Adjektive nach dem Nomen richten.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Adjektive: -t und -e",
+      "md": [
+        "Das Adjektiv richtet sich nach Genus und Zahl – **auch nach** [[er]] (anders als im Deutschen!):",
+        "| | en / ei | et | Plural |",
+        "|---|---|---|---|",
+        "| vor dem Nomen | [[en stor skog]] | [[et stort fjell]] | [[store fjell]] |",
+        "| nach „er“ | [[Skogen er stor.]] | [[Fjellet er stort.]] | [[Fjellene er store.]] |",
+        "- Deutsch: *Der Berg ist hoch – die Berge sind hoch* (keine Endung). Norwegisch: [[Fjellet er høyt.]] – [[Fjellene er høye.]]",
+        "## Ausnahmen",
+        "- Auf **-ig** und **-sk**: kein -t: [[et vanlig hus]], [[et norsk fjell]]",
+        "- Doppelkonsonant wird vor -t einfach: [[grønn]] → [[grønt]]",
+        "- Auf Vokal: [[blå]] → [[blått]], Plural [[blå]]",
+        "- Auf **-en/-el/-er**: Plural verkürzt: [[vakker]] → [[vakre]], [[sulten]] → [[sultne]]",
+        "- Unregelmäßig: [[liten]] – [[lita]] – [[lite]] – [[små]]"
+      ]
+    },
+    {
+      "title": "Allemannsretten – Jedermannsrecht",
+      "md": [
+        "In Norwegen darf jeder frei durch die Natur wandern, zelten und Beeren sammeln – auch auf privatem Grund (nicht direkt beim Haus).",
+        "- [[gå på tur]] – wandern gehen",
+        "- [[gå på fjellet]] – in die Berge gehen",
+        "- [[plukke bær]] – Beeren pflücken",
+        "- [[telte]] – zelten",
+        "> Die Regel: [[Ikke legg igjen spor!]] – Hinterlasse keine Spuren."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Landschaft",
+      "words": [
+        { "nb": "natur", "pos": "subst", "g": "m", "forms": ["naturen", "-", "-"], "de": "Natur", "en": "nature", "ex": ["Naturen i Norge er fantastisk.", "Die Natur in Norwegen ist fantastisch."] },
+        { "nb": "skog", "pos": "subst", "g": "m", "forms": ["skogen", "skoger", "skogene"], "de": "Wald", "en": "forest, woods", "ex": ["Vi går på tur i skogen.", "Wir wandern im Wald."] },
+        { "id": "tre-subst", "nb": "tre", "pos": "subst", "g": "n", "forms": ["treet", "trær", "trærne"], "de": "Baum; Holz", "en": "tree; wood", "note": "Gleich geschrieben: tre = drei.", "ex": ["Det står et stort tre i hagen.", "Im Garten steht ein großer Baum."] },
+        { "nb": "fjell", "pos": "subst", "g": "n", "forms": ["fjellet", "fjell", "fjellene"], "de": "Berg; Gebirge", "en": "mountain", "ex": ["Vi går på fjellet i helga.", "Am Wochenende gehen wir in die Berge."] },
+        { "nb": "fjord", "pos": "subst", "g": "m", "forms": ["fjorden", "fjorder", "fjordene"], "de": "Fjord", "en": "fjord", "ex": ["Fjorden er dyp og stille.", "Der Fjord ist tief und ruhig."] },
+        { "nb": "elv", "pos": "subst", "g": "f", "forms": ["elva", "elver", "elvene"], "de": "Fluss", "en": "river", "ex": ["Elva renner ut i fjorden.", "Der Fluss mündet in den Fjord."] },
+        { "nb": "innsjø", "pos": "subst", "g": "m", "forms": ["innsjøen", "innsjøer", "innsjøene"], "de": "(Binnen-)See", "en": "lake", "ex": ["Vi bader i en innsjø.", "Wir baden in einem See."] },
+        { "nb": "hav", "pos": "subst", "g": "n", "forms": ["havet", "hav", "havene"], "de": "Meer, Ozean", "en": "sea, ocean", "ex": ["Huset har utsikt over havet.", "Das Haus hat Meerblick."] }
+      ],
+      "sentences": [
+        { "nb": "Vi bor ved en stor fjord.", "de": "Wir wohnen an einem großen Fjord." },
+        { "nb": "Det er mange fjell på Vestlandet.", "de": "In Westnorwegen gibt es viele Berge." },
+        { "nb": "Elva er kald om våren.", "de": "Der Fluss ist im Frühling kalt." }
+      ]
+    },
+    {
+      "title": "Pflanzen und Tiere",
+      "words": [
+        { "nb": "blomst", "pos": "subst", "g": "m", "forms": ["blomsten", "blomster", "blomstene"], "de": "Blume, Blüte", "en": "flower", "ex": ["Hun plukker blomster i hagen.", "Sie pflückt Blumen im Garten."] },
+        { "nb": "gress", "pos": "subst", "g": "n", "forms": ["gresset", "-", "-"], "de": "Gras", "en": "grass", "ex": ["Barna leker i gresset.", "Die Kinder spielen im Gras."] },
+        { "nb": "stein", "pos": "subst", "g": "m", "forms": ["steinen", "steiner", "steinene"], "de": "Stein", "en": "stone, rock", "ex": ["Pass på steinene!", "Pass auf die Steine auf!"] },
+        { "nb": "dyr", "pos": "subst", "g": "n", "forms": ["dyret", "dyr", "dyrene"], "de": "Tier", "en": "animal", "note": "Gleich geschrieben: dyr (Adjektiv) = teuer.", "ex": ["Hvilke dyr lever i skogen?", "Welche Tiere leben im Wald?"] },
+        { "nb": "fugl", "pos": "subst", "g": "m", "forms": ["fuglen", "fugler", "fuglene"], "de": "Vogel", "en": "bird", "ex": ["Fuglene synger om morgenen.", "Die Vögel singen am Morgen."] },
+        { "nb": "elg", "pos": "subst", "g": "m", "forms": ["elgen", "elger", "elgene"], "de": "Elch", "en": "moose, elk", "ex": ["Vi så en elg i skogen i går.", "Wir haben gestern einen Elch im Wald gesehen."] },
+        { "nb": "sopp", "pos": "subst", "g": "m", "forms": ["soppen", "sopper", "soppene"], "de": "Pilz", "en": "mushroom", "ex": ["Om høsten plukker vi sopp.", "Im Herbst sammeln wir Pilze."] },
+        { "nb": "bær", "pos": "subst", "g": "n", "forms": ["bæret", "bær", "bærene"], "de": "Beere", "en": "berry", "note": "blåbær = Heidelbeere, tyttebær = Preiselbeere, multe = Moltebeere.", "ex": ["Vi plukker bær i skogen.", "Wir pflücken Beeren im Wald."] }
+      ],
+      "sentences": [
+        { "nb": "Det er mange dyr i skogen.", "de": "Im Wald gibt es viele Tiere." },
+        { "nb": "Elgen er et stort dyr.", "de": "Der Elch ist ein großes Tier." },
+        { "nb": "Blomstene er vakre.", "de": "Die Blumen sind schön." }
+      ]
+    },
+    {
+      "title": "Wie ist es draußen?",
+      "words": [
+        { "nb": "grønn", "pos": "adj", "forms": ["grønt", "grønne"], "de": "grün", "en": "green", "ex": ["Gresset er grønt.", "Das Gras ist grün."] },
+        { "nb": "blå", "pos": "adj", "forms": ["blått", "blå"], "de": "blau", "en": "blue", "ex": ["Himmelen er blå i dag.", "Der Himmel ist heute blau."] },
+        { "nb": "høy", "pos": "adj", "forms": ["høyt", "høye", "høyere", "høyest"], "de": "hoch; groß (Person); laut", "en": "high, tall; loud", "ex": ["Fjellet er høyt.", "Der Berg ist hoch."] },
+        { "nb": "lang", "pos": "adj", "forms": ["langt", "lange", "lengre", "lengst"], "de": "lang", "en": "long", "ex": ["Det er en lang tur.", "Es ist eine lange Tour."] },
+        { "nb": "vakker", "pos": "adj", "forms": ["vakkert", "vakre"], "de": "schön", "en": "beautiful", "ex": ["For en vakker dag!", "Was für ein schöner Tag!"] },
+        { "nb": "stille", "pos": "adj", "forms": ["stille", "stille"], "de": "still, ruhig", "en": "quiet, calm", "ex": ["Det er så stille i skogen.", "Es ist so still im Wald."] },
+        { "nb": "våt", "pos": "adj", "forms": ["vått", "våte"], "de": "nass", "en": "wet", "ex": ["Gresset er vått etter regnet.", "Das Gras ist nass nach dem Regen."] },
+        { "nb": "tørr", "pos": "adj", "forms": ["tørt", "tørre"], "de": "trocken", "en": "dry", "ex": ["Veden må være tørr.", "Das Brennholz muss trocken sein."] },
+        { "nb": "mørk", "pos": "adj", "forms": ["mørkt", "mørke"], "de": "dunkel", "en": "dark", "ex": ["Om vinteren er det mørkt tidlig.", "Im Winter ist es früh dunkel."] }
+      ],
+      "sentences": [
+        { "nb": "Fjellet er høyt, og fjorden er dyp.", "de": "Der Berg ist hoch, und der Fjord ist tief." },
+        { "nb": "Trærne er høye og grønne.", "de": "Die Bäume sind hoch und grün." },
+        { "nb": "Steinene er våte – pass på!", "de": "Die Steine sind nass – pass auf!" },
+        { "nb": "Det er et vakkert fjell.", "de": "Das ist ein schöner Berg." }
+      ]
+    }
+  ]
+}
