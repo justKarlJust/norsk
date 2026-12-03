@@ -1,0 +1,101 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "nr": 2,
+  "title": "Hvor kommer du fra?",
+  "titleDe": "Herkunft, Wohnort, Sprachen",
+  "intro": "Sagen, woher du kommst und welche Sprachen du sprichst – und die ersten Fragen stellen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Präsens: eine Form für alle",
+      "md": [
+        "Das Präsens bildet man fast immer mit **Infinitiv + -r**. Die Form ist für alle Personen gleich:",
+        "| Infinitiv | Präsens | Deutsch |",
+        "|---|---|---|",
+        "| [[snakke]] | [[jeg snakker]], [[du snakker]], [[vi snakker]] | ich spreche, du sprichst, wir sprechen |",
+        "| [[bo]] | [[hun bor]] | sie wohnt |",
+        "| [[komme]] | [[de kommer]] | sie kommen |",
+        "| [[forstå]] | [[jeg forstår]] | ich verstehe |",
+        "> Ausnahmen gibt es wenige: [[være]] → [[er]], [[gjøre]] → [[gjør]], [[si]] → [[sier]], [[spørre]] → [[spør]]."
+      ]
+    },
+    {
+      "title": "Fragen stellen",
+      "md": [
+        "**Ja/Nein-Fragen:** Das Verb kommt nach vorn – genau wie im Deutschen. Ein Hilfsverb wie englisch *do* gibt es nicht.",
+        "- [[Snakker du norsk?]] – Sprichst du Norwegisch? (EN: *Do you speak …?*)",
+        "- [[Bor dere i Bergen?]] – Wohnt ihr in Bergen?",
+        "**W-Fragen** beginnen mit einem Fragewort (meist mit *hv-*), dann folgt das Verb, dann das Subjekt:",
+        "| Fragewort | Deutsch | Beispiel |",
+        "|---|---|---|",
+        "| [[hva]] | was | [[Hva heter du?]] |",
+        "| [[hvem]] | wer | [[Hvem er det?]] |",
+        "| [[hvor]] | wo | [[Hvor bor du?]] |",
+        "| [[hvordan]] | wie | [[Hvordan går det?]] |",
+        "| [[hvorfor]] | warum | [[Hvorfor lærer du norsk?]] |",
+        "| [[når]] | wann | [[Når kommer du?]] |",
+        "| [[hvilken]] | welche(r) | [[Hvilket språk snakker du?]] |",
+        "> „Woher?“ heißt [[hvor … fra]] – die Präposition steht am Satzende: [[Hvor kommer du fra?]] (wie englisch *Where are you from?*)"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Woher kommst du?",
+      "words": [
+        { "nb": "hvor", "pos": "adv", "de": "wo", "en": "where", "note": "„Hvor … fra?“ = woher? „Hvor gammel?“ = wie alt?", "ex": ["Hvor bor du?", "Wo wohnst du?"] },
+        { "nb": "fra", "pos": "prep", "de": "von, aus", "en": "from", "ex": ["Jeg kommer fra Tyskland.", "Ich komme aus Deutschland."] },
+        { "nb": "komme", "pos": "verb", "forms": ["kommer", "kom", "kommet"], "de": "kommen", "en": "to come", "ex": ["Når kommer bussen?", "Wann kommt der Bus?"] },
+        { "nb": "bo", "pos": "verb", "forms": ["bor", "bodde", "bodd"], "de": "wohnen", "en": "to live", "ex": ["Vi bor i et lite hus.", "Wir wohnen in einem kleinen Haus."] },
+        { "nb": "i", "pos": "prep", "de": "in", "en": "in", "note": "Bei Ländern und Städten immer „i“: i Norge, i Bergen.", "ex": ["Hun bor i Oslo.", "Sie wohnt in Oslo."] },
+        { "nb": "Norge", "pos": "egn", "de": "Norwegen", "en": "Norway", "ex": ["Norge er et vakkert land.", "Norwegen ist ein schönes Land."] },
+        { "nb": "Tyskland", "pos": "egn", "de": "Deutschland", "en": "Germany", "ex": ["Jeg er fra Tyskland.", "Ich bin aus Deutschland."] },
+        { "nb": "by", "pos": "subst", "g": "m", "forms": ["byen", "byer", "byene"], "de": "Stadt", "en": "town, city", "ex": ["Bergen er en by på Vestlandet.", "Bergen ist eine Stadt in Westnorwegen."] }
+      ],
+      "sentences": [
+        { "nb": "Hvor kommer du fra?", "de": "Woher kommst du?" },
+        { "nb": "Jeg kommer fra Tyskland, men jeg bor i Norge.", "de": "Ich komme aus Deutschland, aber ich wohne in Norwegen." },
+        { "nb": "Bor du i en stor by?", "de": "Wohnst du in einer großen Stadt?" }
+      ]
+    },
+    {
+      "title": "Sprachen",
+      "words": [
+        { "nb": "snakke", "pos": "verb", "forms": ["snakker", "snakket", "snakket"], "de": "sprechen, reden", "en": "to speak, to talk", "ex": ["Snakker du tysk?", "Sprichst du Deutsch?"] },
+        { "nb": "norsk", "pos": "adj", "forms": ["norsk", "norske"], "de": "norwegisch; Norwegisch (Sprache)", "en": "Norwegian", "note": "Sprachen und Nationalitäten schreibt man klein.", "ex": ["Hun lærer norsk på kveldskurs.", "Sie lernt Norwegisch in einem Abendkurs."] },
+        { "nb": "tysk", "pos": "adj", "forms": ["tysk", "tyske"], "de": "deutsch; Deutsch (Sprache)", "en": "German", "ex": ["Han har en tysk bil.", "Er hat ein deutsches Auto."] },
+        { "nb": "engelsk", "pos": "adj", "forms": ["engelsk", "engelske"], "de": "englisch; Englisch (Sprache)", "en": "English", "ex": ["Mange nordmenn snakker godt engelsk.", "Viele Norweger sprechen gut Englisch."] },
+        { "nb": "språk", "pos": "subst", "g": "n", "forms": ["språket", "språk", "språkene"], "de": "Sprache", "en": "language", "ex": ["Norsk er et nordisk språk.", "Norwegisch ist eine nordische Sprache."] },
+        { "nb": "litt", "pos": "adv", "de": "ein bisschen", "en": "a little", "ex": ["Jeg forstår litt norsk.", "Ich verstehe ein bisschen Norwegisch."] },
+        { "nb": "forstå", "pos": "verb", "forms": ["forstår", "forsto", "forstått"], "de": "verstehen", "en": "to understand", "ex": ["Jeg forstår ikke.", "Ich verstehe nicht."] },
+        { "nb": "lære", "pos": "verb", "forms": ["lærer", "lærte", "lært"], "de": "lernen; lehren", "en": "to learn; to teach", "note": "„lære“ heißt lernen und lehren – der Lehrer ist „en lærer“.", "ex": ["Vi lærer norsk sammen.", "Wir lernen zusammen Norwegisch."] }
+      ],
+      "sentences": [
+        { "nb": "Snakker du norsk?", "de": "Sprichst du Norwegisch?" },
+        { "nb": "Jeg snakker litt norsk.", "de": "Ich spreche ein bisschen Norwegisch." },
+        { "nb": "Kan du snakke litt saktere?", "de": "Kannst du etwas langsamer sprechen?" }
+      ]
+    },
+    {
+      "title": "Fragen",
+      "words": [
+        { "nb": "hvem", "pos": "pron", "de": "wer", "en": "who", "ex": ["Hvem er det?", "Wer ist das?"] },
+        { "nb": "hvorfor", "pos": "adv", "de": "warum", "en": "why", "ex": ["Hvorfor lærer du norsk?", "Warum lernst du Norwegisch?"] },
+        { "nb": "når", "pos": "adv", "de": "wann", "en": "when", "note": "Auch Subjunktion: „wenn“ (zeitlich).", "ex": ["Når begynner kurset?", "Wann beginnt der Kurs?"] },
+        { "nb": "hvilken", "pos": "det", "de": "welcher, welche, welches", "en": "which", "note": "hvilken (m/f), hvilket (n), hvilke (Plural).", "ex": ["Hvilket språk snakker dere hjemme?", "Welche Sprache sprecht ihr zu Hause?"] },
+        { "nb": "land", "pos": "subst", "g": "n", "forms": ["landet", "land", "landene"], "de": "Land", "en": "country", "note": "„på landet“ = auf dem Land.", "ex": ["Hvilket land kommer du fra?", "Aus welchem Land kommst du?"] },
+        { "nb": "nå", "pos": "adv", "de": "jetzt", "en": "now", "ex": ["Nå bor jeg i Norge.", "Jetzt wohne ich in Norwegen."] },
+        { "nb": "her", "pos": "adv", "de": "hier", "en": "here", "ex": ["Jeg liker å bo her.", "Ich wohne gern hier."] },
+        { "nb": "ikke", "pos": "adv", "de": "nicht", "en": "not", "note": "Steht im Hauptsatz nach dem Verb – mehr dazu in Lektion 10.", "ex": ["Jeg snakker ikke fransk.", "Ich spreche kein Französisch."] },
+        { "nb": "men", "pos": "konj", "de": "aber", "en": "but", "ex": ["Jeg forstår norsk, men jeg snakker lite.", "Ich verstehe Norwegisch, aber ich spreche wenig."] }
+      ],
+      "sentences": [
+        { "nb": "Hvorfor bor du i Norge?", "de": "Warum wohnst du in Norwegen?" },
+        { "nb": "Hvilket land er du fra?", "de": "Aus welchem Land bist du?" },
+        { "nb": "Nå forstår jeg det.", "de": "Jetzt verstehe ich es." },
+        { "nb": "Når kommer du hjem?", "de": "Wann kommst du nach Hause?" }
+      ]
+    }
+  ]
+}

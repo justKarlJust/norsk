@@ -1,0 +1,96 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "nr": 8,
+  "title": "Uke, år og vær",
+  "titleDe": "Woche, Jahr und Wetter",
+  "intro": "Wochentage, Jahreszeiten und das Wetter – in Bergen ein Dauerthema.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Wochentage, Monate, Zeitangaben",
+      "md": [
+        "Wochentage und Monate schreibt man **klein**:",
+        "- [[mandag]], [[tirsdag]], [[onsdag]], [[torsdag]], [[fredag]], [[lørdag]], [[søndag]]",
+        "- [[januar]], [[februar]], [[mars]], [[april]], [[mai]], [[juni]], [[juli]], [[august]], [[september]], [[oktober]], [[november]], [[desember]]",
+        "| Norwegisch | Deutsch |",
+        "|---|---|",
+        "| [[på mandag]] | (am) Montag – diesen Montag |",
+        "| [[om mandagen]] / [[på mandager]] | montags (regelmäßig) |",
+        "| [[i juli]] | im Juli |",
+        "| [[om sommeren]] | im Sommer (allgemein) |",
+        "| [[i sommer]] | diesen Sommer |",
+        "| [[i helga]] | am (diesem) Wochenende |"
+      ]
+    },
+    {
+      "title": "„det“ als Subjekt – das Wetter",
+      "md": [
+        "Wie *es* im Deutschen und *it* im Englischen braucht das Wetter ein formales Subjekt:",
+        "- [[Det regner.]] – Es regnet. (*It's raining.*)",
+        "- [[Det snør.]] – Es schneit.",
+        "- [[Det blåser.]] – Es ist windig.",
+        "- [[Det er kaldt.]] – Es ist kalt. (*kaldt* mit -t, weil *det* ein Neutrum ist)",
+        "> In Bergen regnet es an gut 200 Tagen im Jahr. Dazu passt der Spruch [[Det finnes ikke dårlig vær, bare dårlige klær.]] – Es gibt kein schlechtes Wetter, nur schlechte Kleidung."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Die Woche",
+      "words": [
+        { "nb": "mandag", "pos": "subst", "g": "m", "forms": ["mandagen", "mandager", "mandagene"], "de": "Montag", "en": "Monday", "ex": ["På mandag begynner jeg i ny jobb.", "Am Montag fange ich in einer neuen Stelle an."] },
+        { "nb": "tirsdag", "pos": "subst", "g": "m", "forms": ["tirsdagen", "tirsdager", "tirsdagene"], "de": "Dienstag", "en": "Tuesday", "ex": ["Vi trener hver tirsdag.", "Wir trainieren jeden Dienstag."] },
+        { "nb": "onsdag", "pos": "subst", "g": "m", "forms": ["onsdagen", "onsdager", "onsdagene"], "de": "Mittwoch", "en": "Wednesday", "ex": ["Møtet er på onsdag.", "Das Meeting ist am Mittwoch."] },
+        { "nb": "torsdag", "pos": "subst", "g": "m", "forms": ["torsdagen", "torsdager", "torsdagene"], "de": "Donnerstag", "en": "Thursday", "ex": ["Butikken er åpen til ni på torsdag.", "Der Laden hat am Donnerstag bis neun geöffnet."] },
+        { "nb": "fredag", "pos": "subst", "g": "m", "forms": ["fredagen", "fredager", "fredagene"], "de": "Freitag", "en": "Friday", "note": "„Fredagstaco“ ist in Norwegen eine echte Tradition.", "ex": ["På fredag spiser vi taco.", "Am Freitag essen wir Tacos."] },
+        { "nb": "lørdag", "pos": "subst", "g": "m", "forms": ["lørdagen", "lørdager", "lørdagene"], "de": "Samstag", "en": "Saturday", "ex": ["På lørdag går vi på tur.", "Am Samstag machen wir einen Ausflug."] },
+        { "nb": "søndag", "pos": "subst", "g": "m", "forms": ["søndagen", "søndager", "søndagene"], "de": "Sonntag", "en": "Sunday", "ex": ["På søndag er butikkene stengt.", "Am Sonntag sind die Läden geschlossen."] },
+        { "nb": "uke", "pos": "subst", "g": "f", "forms": ["uka", "uker", "ukene"], "de": "Woche", "en": "week", "ex": ["Neste uke har jeg ferie.", "Nächste Woche habe ich Urlaub."] },
+        { "nb": "helg", "pos": "subst", "g": "f", "forms": ["helga", "helger", "helgene"], "de": "Wochenende", "en": "weekend", "ex": ["God helg!", "Schönes Wochenende!"] }
+      ],
+      "sentences": [
+        { "nb": "I dag er det mandag.", "de": "Heute ist Montag." },
+        { "nb": "Hva skal du gjøre i helga?", "de": "Was machst du am Wochenende?" },
+        { "nb": "Jeg jobber fra mandag til fredag.", "de": "Ich arbeite von Montag bis Freitag." }
+      ]
+    },
+    {
+      "title": "Das Jahr",
+      "words": [
+        { "nb": "måned", "pos": "subst", "g": "m", "forms": ["måneden", "måneder", "månedene"], "de": "Monat", "en": "month", "ex": ["Hun flytter om en måned.", "Sie zieht in einem Monat um."] },
+        { "nb": "vår", "pos": "subst", "g": "m", "forms": ["våren", "vårer", "vårene"], "de": "Frühling", "en": "spring", "note": "Achtung: „vår“ heißt auch „unser“.", "ex": ["Om våren blir dagene lengre.", "Im Frühling werden die Tage länger."] },
+        { "nb": "sommer", "pos": "subst", "g": "m", "forms": ["sommeren", "somrer", "somrene"], "de": "Sommer", "en": "summer", "ex": ["Om sommeren er det lyst hele natta.", "Im Sommer ist es die ganze Nacht hell."] },
+        { "nb": "høst", "pos": "subst", "g": "m", "forms": ["høsten", "høster", "høstene"], "de": "Herbst", "en": "autumn", "ex": ["Om høsten plukker vi epler.", "Im Herbst pflücken wir Äpfel."] },
+        { "nb": "vinter", "pos": "subst", "g": "m", "forms": ["vinteren", "vintrer", "vintrene"], "de": "Winter", "en": "winter", "ex": ["Vinteren er lang i Norge.", "Der Winter ist lang in Norwegen."] },
+        { "nb": "jul", "pos": "subst", "g": "f", "forms": ["jula", "-", "-"], "de": "Weihnachten", "en": "Christmas", "note": "„God jul!“ = Frohe Weihnachten! Gefeiert wird am 24. Dezember (julaften).", "ex": ["Vi feirer jul hos foreldrene mine.", "Wir feiern Weihnachten bei meinen Eltern."] },
+        { "nb": "ferie", "pos": "subst", "g": "m", "forms": ["ferien", "ferier", "feriene"], "de": "Urlaub, Ferien", "en": "holiday, vacation", "ex": ["Vi har ferie i juli.", "Wir haben im Juli Urlaub."] },
+        { "nb": "bursdag", "pos": "subst", "g": "m", "forms": ["bursdagen", "bursdager", "bursdagene"], "de": "Geburtstag", "en": "birthday", "note": "„Gratulerer med dagen!“ = Alles Gute zum Geburtstag!", "ex": ["Når har du bursdag?", "Wann hast du Geburtstag?"] }
+      ],
+      "sentences": [
+        { "nb": "Bursdagen min er i mai.", "de": "Mein Geburtstag ist im Mai." },
+        { "nb": "Om vinteren går vi på ski.", "de": "Im Winter fahren wir Ski." },
+        { "nb": "God jul og godt nytt år!", "de": "Frohe Weihnachten und ein gutes neues Jahr!" }
+      ]
+    },
+    {
+      "title": "Das Wetter",
+      "words": [
+        { "nb": "vær", "pos": "subst", "g": "n", "forms": ["været", "-", "-"], "de": "Wetter", "en": "weather", "ex": ["Hvordan er været i dag?", "Wie ist das Wetter heute?"] },
+        { "nb": "sol", "pos": "subst", "g": "f", "forms": ["sola", "soler", "solene"], "de": "Sonne", "en": "sun", "ex": ["Sola skinner.", "Die Sonne scheint."] },
+        { "nb": "regn", "pos": "subst", "g": "n", "forms": ["regnet", "-", "-"], "de": "Regen", "en": "rain", "ex": ["Det kommer mye regn i Bergen.", "In Bergen fällt viel Regen."] },
+        { "nb": "snø", "pos": "subst", "g": "m", "forms": ["snøen", "-", "-"], "de": "Schnee", "en": "snow", "ex": ["Barna leker i snøen.", "Die Kinder spielen im Schnee."] },
+        { "nb": "vind", "pos": "subst", "g": "m", "forms": ["vinden", "vinder", "vindene"], "de": "Wind", "en": "wind", "ex": ["Vinden er sterk i dag.", "Der Wind ist heute stark."] },
+        { "nb": "regne", "pos": "verb", "forms": ["regner", "regnet", "regnet"], "de": "regnen; rechnen", "en": "to rain; to calculate", "ex": ["Det regner hele dagen.", "Es regnet den ganzen Tag."] },
+        { "nb": "kald", "pos": "adj", "forms": ["kaldt", "kalde", "kaldere", "kaldest"], "de": "kalt", "en": "cold", "ex": ["Det er kaldt ute.", "Draußen ist es kalt."] },
+        { "nb": "varm", "pos": "adj", "forms": ["varmt", "varme", "varmere", "varmest"], "de": "warm, heiß", "en": "warm, hot", "ex": ["Det er varmt i dag.", "Heute ist es warm."] }
+      ],
+      "sentences": [
+        { "nb": "Det regner i Bergen.", "de": "In Bergen regnet es." },
+        { "nb": "Det er kaldt, og det blåser.", "de": "Es ist kalt, und es ist windig." },
+        { "nb": "I morgen blir det sol.", "de": "Morgen scheint die Sonne." },
+        { "nb": "Det finnes ikke dårlig vær, bare dårlige klær.", "de": "Es gibt kein schlechtes Wetter, nur schlechte Kleidung." }
+      ]
+    }
+  ]
+}

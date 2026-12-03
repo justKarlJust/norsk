@@ -1,0 +1,95 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "nr": 7,
+  "title": "En vanlig dag",
+  "titleDe": "Tagesablauf und Uhrzeit",
+  "intro": "Den Tag beschreiben, die Uhrzeit sagen – und die wichtigste Satzbauregel: das Verb an zweiter Stelle.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "V2: Das Verb steht an zweiter Stelle",
+      "md": [
+        "Im Hauptsatz steht das Verb **immer an Position 2** – genau wie im Deutschen:",
+        "| Position 1 | Verb | Subjekt | Rest |",
+        "|---|---|---|---|",
+        "| [[Jeg]] | [[jobber]] | – | [[hjemme i dag]]. |",
+        "| [[I dag]] | [[jobber]] | [[jeg]] | [[hjemme]]. |",
+        "| [[Klokka sju]] | [[står]] | [[jeg]] | [[opp]]. |",
+        "| [[Etterpå]] | [[spiser]] | [[vi]] | [[frokost]]. |",
+        "- Deutsch: *Heute arbeite ich zu Hause.* – dieselbe Logik!",
+        "- Englisch macht das nicht: *Today I work at home.* – Vorsicht vor dieser Falle.",
+        "> Steht etwas anderes als das Subjekt am Satzanfang, tauschen Verb und Subjekt die Plätze (Inversion)."
+      ]
+    },
+    {
+      "title": "Die Uhrzeit",
+      "md": [
+        "- [[Hva er klokka?]] oder [[Hvor mye er klokka?]] – Wie spät ist es?",
+        "- [[Klokka er tre.]] – Es ist drei Uhr.",
+        "- [[kvart over tre]] 3:15 · [[halv fire]] 3:30 · [[kvart på fire]] 3:45",
+        "- [[ti over tre]] 3:10 · [[fem på halv fire]] 3:25 · [[fem over halv fire]] 3:35",
+        "- „um acht Uhr“ = [[klokka åtte]] – ohne Präposition.",
+        "> [[halv fire]] = halb vier = 3:30 – wie im Deutschen, aber anders als im Englischen (*half past three*)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Tageszeiten und Uhr",
+      "words": [
+        { "nb": "dag", "pos": "subst", "g": "m", "forms": ["dagen", "dager", "dagene"], "de": "Tag", "en": "day", "ex": ["Dagen begynner tidlig.", "Der Tag beginnt früh."] },
+        { "nb": "morgen", "pos": "subst", "g": "m", "forms": ["morgenen", "morgener", "morgenene"], "de": "Morgen", "en": "morning", "note": "„i morgen“ = morgen (der nächste Tag), „i morges“ = heute früh.", "ex": ["Om morgenen drikker jeg kaffe.", "Morgens trinke ich Kaffee."] },
+        { "nb": "kveld", "pos": "subst", "g": "m", "forms": ["kvelden", "kvelder", "kveldene"], "de": "Abend", "en": "evening", "note": "„i kveld“ = heute Abend.", "ex": ["Kvelden er rolig.", "Der Abend ist ruhig."] },
+        { "nb": "natt", "pos": "subst", "g": "f", "forms": ["natta", "netter", "nettene"], "de": "Nacht", "en": "night", "ex": ["God natt! Sov godt!", "Gute Nacht! Schlaf gut!"] },
+        { "nb": "klokke", "pos": "subst", "g": "f", "forms": ["klokka", "klokker", "klokkene"], "de": "Uhr", "en": "clock, watch", "note": "„klokka åtte“ = um acht Uhr.", "ex": ["Klokka er halv åtte.", "Es ist halb acht."] },
+        { "nb": "time", "pos": "subst", "g": "m", "forms": ["timen", "timer", "timene"], "de": "Stunde; Termin", "en": "hour; appointment", "note": "Falscher Freund: „time“ heißt nicht Zeit! Zeit = tid.", "ex": ["Filmen varer i to timer.", "Der Film dauert zwei Stunden."] },
+        { "nb": "minutt", "pos": "subst", "g": "n", "forms": ["minuttet", "minutter", "minuttene"], "de": "Minute", "en": "minute", "ex": ["Vent et minutt!", "Warte eine Minute!"] },
+        { "nb": "halv", "pos": "adj", "forms": ["halvt", "halve"], "de": "halb", "en": "half", "ex": ["Vi møtes klokka halv ni.", "Wir treffen uns um halb neun."] }
+      ],
+      "sentences": [
+        { "nb": "Hva er klokka?", "de": "Wie spät ist es?" },
+        { "nb": "Jeg jobber åtte timer hver dag.", "de": "Ich arbeite jeden Tag acht Stunden." },
+        { "nb": "Klokka er kvart over sju.", "de": "Es ist Viertel nach sieben." }
+      ]
+    },
+    {
+      "title": "Was ich mache",
+      "words": [
+        { "nb": "stå", "pos": "verb", "forms": ["står", "sto", "stått"], "de": "stehen", "en": "to stand", "note": "stå opp = aufstehen.", "ex": ["Jeg står opp klokka seks.", "Ich stehe um sechs Uhr auf."] },
+        { "nb": "våkne", "pos": "verb", "forms": ["våkner", "våknet", "våknet"], "de": "aufwachen", "en": "to wake up", "ex": ["Jeg våkner tidlig hver dag.", "Ich wache jeden Tag früh auf."] },
+        { "nb": "sove", "pos": "verb", "forms": ["sover", "sov", "sovet"], "de": "schlafen", "en": "to sleep", "ex": ["Babyen sover nå.", "Das Baby schläft jetzt."] },
+        { "nb": "dusje", "pos": "verb", "forms": ["dusjer", "dusjet", "dusjet"], "de": "duschen", "en": "to shower", "ex": ["Jeg dusjer etter treningen.", "Ich dusche nach dem Training."] },
+        { "nb": "jobbe", "pos": "verb", "forms": ["jobber", "jobbet", "jobbet"], "de": "arbeiten", "en": "to work", "ex": ["Hun jobber på et sykehus.", "Sie arbeitet in einem Krankenhaus."] },
+        { "nb": "gå", "pos": "verb", "forms": ["går", "gikk", "gått"], "de": "gehen; fahren (Verkehrsmittel)", "en": "to go, to walk", "note": "Auch: Der Bus „går“ = fährt.", "ex": ["Jeg går til jobben.", "Ich gehe zu Fuß zur Arbeit."] },
+        { "nb": "hjem", "pos": "adv", "de": "nach Hause", "en": "home (direction)", "ex": ["Vi går hjem etter jobben.", "Wir gehen nach der Arbeit nach Hause."] },
+        { "nb": "hjemme", "pos": "adv", "de": "zu Hause", "en": "at home", "ex": ["I dag jobber jeg hjemme.", "Heute arbeite ich zu Hause."] }
+      ],
+      "sentences": [
+        { "nb": "Etter frokost går jeg på jobb.", "de": "Nach dem Frühstück gehe ich zur Arbeit." },
+        { "nb": "Om kvelden er jeg ofte trøtt.", "de": "Abends bin ich oft müde." },
+        { "nb": "Barna sover, og vi drikker te.", "de": "Die Kinder schlafen, und wir trinken Tee." }
+      ]
+    },
+    {
+      "title": "Heute, morgen, gestern",
+      "words": [
+        { "nb": "i dag", "pos": "uttr", "de": "heute", "en": "today", "ex": ["I dag er det fint vær.", "Heute ist schönes Wetter."] },
+        { "nb": "i morgen", "pos": "uttr", "de": "morgen", "en": "tomorrow", "ex": ["I morgen sover jeg lenge.", "Morgen schlafe ich lange."] },
+        { "nb": "i går", "pos": "uttr", "de": "gestern", "en": "yesterday", "ex": ["I går var jeg på kino.", "Gestern war ich im Kino."] },
+        { "nb": "først", "pos": "adv", "de": "zuerst", "en": "first", "ex": ["Først må jeg ha kaffe.", "Zuerst brauche ich Kaffee."] },
+        { "nb": "så", "pos": "adv", "de": "dann; so", "en": "then; so", "ex": ["Så spiser vi frokost.", "Dann frühstücken wir."] },
+        { "nb": "etterpå", "pos": "adv", "de": "danach, nachher", "en": "afterwards", "ex": ["Etterpå går vi en tur.", "Danach gehen wir spazieren."] },
+        { "nb": "alltid", "pos": "adv", "de": "immer", "en": "always", "ex": ["Hun er alltid blid.", "Sie ist immer fröhlich."] },
+        { "nb": "ofte", "pos": "adv", "de": "oft", "en": "often", "ex": ["Vi spiser ofte fisk.", "Wir essen oft Fisch."] },
+        { "nb": "vanlig", "pos": "adj", "forms": ["vanlig", "vanlige"], "de": "normal, gewöhnlich", "en": "ordinary, usual", "ex": ["Det er en helt vanlig dag.", "Es ist ein ganz normaler Tag."] }
+      ],
+      "sentences": [
+        { "nb": "Først dusjer jeg, så spiser jeg frokost.", "de": "Zuerst dusche ich, dann frühstücke ich." },
+        { "nb": "I morgen jobber jeg ikke.", "de": "Morgen arbeite ich nicht." },
+        { "nb": "Klokka sju kommer jeg hjem.", "de": "Um sieben komme ich nach Hause." },
+        { "nb": "Etterpå leser jeg ei bok.", "de": "Danach lese ich ein Buch." }
+      ]
+    }
+  ]
+}

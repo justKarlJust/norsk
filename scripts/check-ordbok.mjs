@@ -62,13 +62,6 @@ function report(at, w, msg) {
   problems.push(`${at} „${w.nb}“ (${w.pos}${w.g ? ' ' + w.g : ''}): ${msg}`);
 }
 
-function cmp(at, w, label, mine, allowed) {
-  if (!mine || mine === '-') return;
-  const m = mine.replace(/ seg$/, '');
-  if (!allowed.size) return report(at, w, `${label}: keine Form im Wörterbuch (meine: ${mine})`);
-  if (!allowed.has(m)) report(at, w, `${label}: „${mine}“ – ordbokene: ${[...allowed].join(' / ')}`);
-}
-
 const manifest = JSON.parse(readFileSync(join(contentRoot, 'index.json'), 'utf8'));
 for (const lv of manifest.levels) {
   for (const file of lv.lessons) {
@@ -88,54 +81,69 @@ for (const lv of manifest.levels) {
           continue;
         }
         checked++;
-        const f = w.forms ?? [];
-        if (w.pos === 'subst') {
-          const nouns = ps.filter((p) => p.tags[0] === 'NOUN');
-          if (!nouns.length) {
-            notFound.push(`${at} „${w.nb}“ (subst)`);
-            continue;
-          }
-          if (w.plOnly) {
-            cmp(at, w, 'best. Plural', f[2], pick(nouns, (t) => has(t, 'Plur', 'Def')));
-            continue;
-          }
-          const gs = nouns.filter((p) => p.tags.includes(G[w.g]));
-          if (!gs.length) {
-            const found = [...new Set(nouns.flatMap((p) => p.tags.slice(1)))].join('/');
-            report(at, w, `Genus: ordbokene hat ${found}`);
-            continue;
-          }
-          cmp(at, w, 'best. Sg.', f[0], pick(gs, (t) => has(t, 'Sing', 'Def')));
-          cmp(at, w, 'unbest. Pl.', f[1], pick(gs, (t) => has(t, 'Plur', 'Ind')));
-          cmp(at, w, 'best. Pl.', f[2], pick(gs, (t) => has(t, 'Plur', 'Def')));
-        } else if (w.pos === 'verb') {
-          const vs = ps.filter((p) => p.tags[0] === 'VERB');
-          if (!vs.length) {
-            notFound.push(`${at} „${w.nb}“ (verb)`);
-            continue;
-          }
-          cmp(at, w, 'Präsens', f[0], pick(vs, (t) => t.includes('Pres') && !t.includes('Pass')));
-          cmp(at, w, 'Präteritum', f[1], pick(vs, (t) => t.includes('Past')));
-          cmp(at, w, 'Partizip', f[2], pick(vs, (t) => t[0] === '<PerfPart>'));
-        } else {
-          const as = ps.filter((p) => p.tags[0] === 'ADJ');
-          if (!as.length) {
-            // Adjektive aus Partizipien stehen oft beim Verb
-            const vs = ps.filter((p) => p.tags[0] === 'VERB');
-            if (vs.length) {
-              cmp(at, w, 'Neutrum', f[0], pick(vs, (t) => has(t, 'Adj', 'Neuter')));
-              cmp(at, w, 'Plural', f[1], pick(vs, (t) => has(t, 'Adj', 'Plur')));
-            } else notFound.push(`${at} „${w.nb}“ (adj)`);
-            continue;
-          }
-          cmp(at, w, 'Neutrum', f[0], pick(as, (t) => has(t, 'Pos', 'Neuter')));
-          cmp(at, w, 'Plural', f[1], pick(as, (t) => has(t, 'Pos', 'Plur')));
-          if (f[2]) cmp(at, w, 'Komparativ', f[2], pick(as, (t) => t.includes('Cmp')));
-          if (f[3]) cmp(at, w, 'Superlativ', f[3], pick(as, (t) => has(t, 'Sup', 'Ind')));
+        // pro Wörterbuchartikel prüfen (gleich geschriebene Wörter nicht vermischen), bester Treffer zählt
+        const byArticle = new Map();
+        for (const p of ps) byArticle.set(p.id, [...(byArticle.get(p.id) ?? []), p]);
+        let best = null;
+        for (const group of byArticle.values()) {
+          const issues = evaluate(w, group);
+          if (issues === null) continue;
+          if (!best || issues.length < best.length) best = issues;
+          if (!issues.length) break;
         }
+        if (best === null) notFound.push(`${at} „${w.nb}“ (${w.pos})`);
+        else for (const msg of best) report(at, w, msg);
       }
     }
   }
+}
+
+/** Liste der Abweichungen für einen Artikel, oder null wenn die Wortart dort nicht vorkommt */
+function evaluate(w, ps) {
+  const f = w.forms ?? [];
+  const issues = [];
+  const cmp = (label, mine, allowed) => {
+    if (!mine || mine === '-') return;
+    const m = mine.replace(/ seg$/, '');
+    if (!allowed.size) issues.push(`${label}: keine Form im Wörterbuch (meine: ${mine})`);
+    else if (!allowed.has(m)) issues.push(`${label}: „${mine}“ – ordbokene: ${[...allowed].join(' / ')}`);
+  };
+  if (w.pos === 'subst') {
+    const nouns = ps.filter((p) => p.tags[0] === 'NOUN');
+    if (!nouns.length) return null;
+    if (w.plOnly) {
+      cmp('best. Plural', f[2], pick(nouns, (t) => has(t, 'Plur', 'Def')));
+      return issues;
+    }
+    const gs = nouns.filter((p) => p.tags.includes(G[w.g]));
+    if (!gs.length) return [`Genus: ordbokene hat ${[...new Set(nouns.flatMap((p) => p.tags.slice(1)))].join('/')}`];
+    cmp('best. Sg.', f[0], pick(gs, (t) => has(t, 'Sing', 'Def')));
+    cmp('unbest. Pl.', f[1], pick(gs, (t) => has(t, 'Plur', 'Ind')));
+    cmp('best. Pl.', f[2], pick(gs, (t) => has(t, 'Plur', 'Def')));
+    return issues;
+  }
+  if (w.pos === 'verb') {
+    const vs = ps.filter((p) => p.tags[0] === 'VERB');
+    if (!vs.length) return null;
+    cmp('Präsens', f[0], pick(vs, (t) => t.includes('Pres') && !t.includes('Pass')));
+    cmp('Präteritum', f[1], pick(vs, (t) => t.includes('Past')));
+    cmp('Partizip', f[2], pick(vs, (t) => t[0] === '<PerfPart>'));
+    return issues;
+  }
+  const as = ps.filter((p) => p.tags[0] === 'ADJ');
+  if (!as.length) {
+    // Adjektive aus Partizipien stehen oft beim Verb
+    const vs = ps.filter((p) => p.tags[0] === 'VERB');
+    if (!vs.length) return null;
+    cmp('Neutrum', f[0], pick(vs, (t) => has(t, 'Adj', 'Neuter')));
+    cmp('Plural', f[1], pick(vs, (t) => has(t, 'Adj', 'Plur')));
+    return issues;
+  }
+  cmp('Neutrum', f[0], pick(as, (t) => has(t, 'Pos', 'Neuter')));
+  cmp('Plural', f[1], pick(as, (t) => has(t, 'Pos', 'Plur')));
+  if (f[2]) cmp('Komparativ', f[2], pick(as, (t) => t.includes('Cmp')));
+  if (f[3]) cmp('Superlativ', f[3], pick(as, (t) => has(t, 'Sup', 'Ind')));
+  return issues;
 }
 
 console.log(`${checked} Wörter mit ordbokene.no abgeglichen.`);

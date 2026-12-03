@@ -1,0 +1,93 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "nr": 6,
+  "title": "Mat og drikke",
+  "titleDe": "Essen, Trinken, Einkaufen",
+  "intro": "Frühstück, Abendessen und Einkaufen – und wie man im Norwegischen den Plural bildet.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Plural",
+      "md": [
+        "| Genus | Singular | Plural | Plural bestimmt |",
+        "|---|---|---|---|",
+        "| maskulin | [[en ost]] | [[oster]] | [[ostene]] |",
+        "| feminin | [[ei suppe]] | [[supper]] | [[suppene]] |",
+        "| neutrum, mehrsilbig | [[et eple]] | [[epler]] | [[eplene]] |",
+        "| neutrum, einsilbig | [[et egg]] | [[egg]] | [[eggene]] |",
+        "- Grundregel: Plural **-er**, bestimmter Plural **-ene**. Wörter auf -e bekommen nur -r: [[eple]] → [[epler]].",
+        "- **Einsilbige Neutra** haben im unbestimmten Plural **keine Endung**: [[et brød]] – [[to brød]], [[et hus]] – [[mange hus]].",
+        "- Unregelmäßig wie im Deutschen: [[mann]] – [[menn]], [[bror]] – [[brødre]], [[barn]] – [[barn]].",
+        "> Neutra haben im bestimmten Plural auch die Endung -a: [[husa]], [[barna]]. Bei [[barn]] ist [[barna]] die übliche Form."
+      ]
+    },
+    {
+      "title": "Bestellen und Essgewohnheiten",
+      "md": [
+        "- Stoffe wie [[vann]], [[melk]], [[kaffe]], [[mat]] stehen meist ohne Artikel und ohne Plural – wie im Deutschen.",
+        "- Höflich bestellen: [[Jeg vil gjerne ha en kaffe.]] oder [[Kan jeg få en kaffe?]]",
+        "> [[middag]] ist die warme Hauptmahlzeit am Nachmittag oder frühen Abend (ca. 16–18 Uhr) – nicht das Mittagessen! Mittags isst man meist eine *matpakke*: belegte Brote von zu Hause.",
+        "> Nach dem Essen bedankt man sich immer bei dem, der gekocht hat: [[Takk for maten!]]"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Frühstück",
+      "words": [
+        { "nb": "mat", "pos": "subst", "g": "m", "forms": ["maten", "-", "-"], "de": "Essen, Nahrung", "en": "food", "ex": ["Maten er god.", "Das Essen ist gut."] },
+        { "nb": "brød", "pos": "subst", "g": "n", "forms": ["brødet", "brød", "brødene"], "de": "Brot", "en": "bread", "ex": ["Vi kjøper brød hos bakeren.", "Wir kaufen Brot beim Bäcker."] },
+        { "nb": "smør", "pos": "subst", "g": "n", "forms": ["smøret", "-", "-"], "de": "Butter", "en": "butter", "ex": ["Kan du sende smøret?", "Kannst du mir die Butter reichen?"] },
+        { "nb": "ost", "pos": "subst", "g": "m", "forms": ["osten", "oster", "ostene"], "de": "Käse", "en": "cheese", "note": "Typisch norwegisch: brunost – brauner, süßlicher Molkenkäse.", "ex": ["Brunost er en norsk ost.", "Brunost ist ein norwegischer Käse."] },
+        { "nb": "egg", "pos": "subst", "g": "n", "forms": ["egget", "egg", "eggene"], "de": "Ei", "en": "egg", "ex": ["Jeg spiser to egg til frokost.", "Ich esse zwei Eier zum Frühstück."] },
+        { "nb": "melk", "pos": "subst", "g": "f", "forms": ["melka", "-", "-"], "de": "Milch", "en": "milk", "note": "Auch: mjølk.", "ex": ["Melka står i kjøleskapet.", "Die Milch steht im Kühlschrank."] },
+        { "nb": "kaffe", "pos": "subst", "g": "m", "forms": ["kaffen", "-", "-"], "de": "Kaffee", "en": "coffee", "ex": ["Kaffen er varm.", "Der Kaffee ist heiß."] },
+        { "nb": "te", "pos": "subst", "g": "m", "forms": ["teen", "-", "-"], "de": "Tee", "en": "tea", "ex": ["Vil du ha en kopp te?", "Möchtest du eine Tasse Tee?"] },
+        { "nb": "vann", "pos": "subst", "g": "n", "forms": ["vannet", "vann", "vannene"], "de": "Wasser; kleiner See", "en": "water; lake", "ex": ["Kan jeg få et glass vann?", "Kann ich ein Glas Wasser haben?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg spiser brød med ost til frokost.", "de": "Ich esse Brot mit Käse zum Frühstück." },
+        { "nb": "Vil du ha kaffe eller te?", "de": "Möchtest du Kaffee oder Tee?" },
+        { "nb": "Kan jeg få litt mer melk?", "de": "Kann ich noch etwas Milch haben?" }
+      ]
+    },
+    {
+      "title": "Obst, Gemüse, Fisch",
+      "words": [
+        { "nb": "frukt", "pos": "subst", "g": "m", "forms": ["frukten", "frukter", "fruktene"], "de": "Obst, Frucht", "en": "fruit", "ex": ["Barna spiser mye frukt.", "Die Kinder essen viel Obst."] },
+        { "nb": "eple", "pos": "subst", "g": "n", "forms": ["eplet", "epler", "eplene"], "de": "Apfel", "en": "apple", "ex": ["Eplene er røde.", "Die Äpfel sind rot."] },
+        { "nb": "banan", "pos": "subst", "g": "m", "forms": ["bananen", "bananer", "bananene"], "de": "Banane", "en": "banana", "ex": ["Jeg spiser en banan etter treningen.", "Ich esse nach dem Training eine Banane."] },
+        { "nb": "potet", "pos": "subst", "g": "m", "forms": ["poteten", "poteter", "potetene"], "de": "Kartoffel", "en": "potato", "ex": ["Vi spiser fisk og poteter.", "Wir essen Fisch und Kartoffeln."] },
+        { "nb": "fisk", "pos": "subst", "g": "m", "forms": ["fisken", "fisker", "fiskene"], "de": "Fisch", "en": "fish", "ex": ["Fisken er fersk.", "Der Fisch ist frisch."] },
+        { "nb": "kjøtt", "pos": "subst", "g": "n", "forms": ["kjøttet", "-", "-"], "de": "Fleisch", "en": "meat", "ex": ["Han spiser ikke kjøtt.", "Er isst kein Fleisch."] },
+        { "nb": "grønnsak", "pos": "subst", "g": "m", "forms": ["grønnsaken", "grønnsaker", "grønnsakene"], "de": "Gemüse(sorte)", "en": "vegetable", "note": "Meist im Plural: grønnsaker = Gemüse.", "ex": ["Vi kjøper grønnsaker på torget.", "Wir kaufen Gemüse auf dem Markt."] },
+        { "nb": "suppe", "pos": "subst", "g": "f", "forms": ["suppa", "supper", "suppene"], "de": "Suppe", "en": "soup", "ex": ["Suppa er for varm.", "Die Suppe ist zu heiß."] }
+      ],
+      "sentences": [
+        { "nb": "Fisken er god, men potetene er kalde.", "de": "Der Fisch ist gut, aber die Kartoffeln sind kalt." },
+        { "nb": "Bananene koster tjue kroner.", "de": "Die Bananen kosten zwanzig Kronen." },
+        { "nb": "Vi spiser mye grønnsaker.", "de": "Wir essen viel Gemüse." }
+      ]
+    },
+    {
+      "title": "Essen und Trinken",
+      "words": [
+        { "nb": "spise", "pos": "verb", "forms": ["spiser", "spiste", "spist"], "de": "essen", "en": "to eat", "ex": ["Hva spiser du til lunsj?", "Was isst du zu Mittag?"] },
+        { "nb": "drikke", "pos": "verb", "forms": ["drikker", "drakk", "drukket"], "de": "trinken", "en": "to drink", "ex": ["Jeg drikker mye kaffe.", "Ich trinke viel Kaffee."] },
+        { "nb": "kjøpe", "pos": "verb", "forms": ["kjøper", "kjøpte", "kjøpt"], "de": "kaufen", "en": "to buy", "ex": ["Hun kjøper melk i butikken.", "Sie kauft Milch im Laden."] },
+        { "nb": "butikk", "pos": "subst", "g": "m", "forms": ["butikken", "butikker", "butikkene"], "de": "Laden, Geschäft", "en": "shop, store", "ex": ["Butikken stenger klokka ti.", "Der Laden schließt um zehn."] },
+        { "nb": "frokost", "pos": "subst", "g": "m", "forms": ["frokosten", "frokoster", "frokostene"], "de": "Frühstück", "en": "breakfast", "ex": ["Frokosten står på bordet.", "Das Frühstück steht auf dem Tisch."] },
+        { "nb": "middag", "pos": "subst", "g": "m", "forms": ["middagen", "middager", "middagene"], "de": "Abendessen (warme Hauptmahlzeit)", "en": "dinner", "note": "Wird am Nachmittag oder frühen Abend gegessen.", "ex": ["Vi spiser middag klokka fem.", "Wir essen um fünf zu Abend."] },
+        { "nb": "sulten", "pos": "adj", "forms": ["sultent", "sultne"], "de": "hungrig", "en": "hungry", "ex": ["Er du sulten?", "Hast du Hunger?"] },
+        { "nb": "tørst", "pos": "adj", "forms": ["tørst", "tørste"], "de": "durstig", "en": "thirsty", "ex": ["Etter løpeturen er jeg tørst.", "Nach dem Laufen bin ich durstig."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg er sulten. Skal vi spise?", "de": "Ich habe Hunger. Wollen wir essen?" },
+        { "nb": "Takk for maten!", "de": "Danke für das Essen!" },
+        { "nb": "Hva skal vi ha til middag?", "de": "Was gibt es zum Abendessen?" },
+        { "nb": "Jeg vil gjerne ha en kaffe.", "de": "Ich hätte gern einen Kaffee." }
+      ]
+    }
+  ]
+}

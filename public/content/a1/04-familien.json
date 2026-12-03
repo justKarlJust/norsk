@@ -1,0 +1,94 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "nr": 4,
+  "title": "Familien",
+  "titleDe": "Die Familie",
+  "intro": "Über die eigene Familie sprechen – und das wichtigste Grammatikthema für den Anfang: das Genus.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Genus: en – ei – et",
+      "md": [
+        "Norwegische Substantive haben drei Geschlechter. Der unbestimmte Artikel zeigt es:",
+        "| Genus | Artikel | Beispiel | Deutsch |",
+        "|---|---|---|---|",
+        "| maskulin | [[en]] | [[en mann]], [[en gutt]] | ein Mann, ein Junge |",
+        "| feminin | [[ei]] | [[ei jente]], [[ei mor]] | ein Mädchen, eine Mutter |",
+        "| neutrum | [[et]] | [[et barn]], [[et hus]] | ein Kind, ein Haus |",
+        "- Das Genus stimmt **oft nicht** mit dem Deutschen überein: [[ei jente]] (das Mädchen), [[et brev]] (der Brief), [[en bil]] (das Auto).",
+        "- Etwa die Hälfte aller Substantive ist maskulin – im Zweifel ist *en* die beste Wette.",
+        "> **Das Femininum ist optional:** Im Bokmål darf man jedes feminine Wort auch maskulin verwenden: [[en jente]] – [[jenten]]. Die App lehrt die ostnorwegische Form mit *ei*, akzeptiert aber immer auch *en*. In der Stadt Bergen sagt man fast nur *en* – mehr dazu im Bergensk-Modul.",
+        "> Lerne jedes Substantiv **mit Artikel**, so wie im Deutschen „der/die/das“."
+      ]
+    },
+    {
+      "title": "Vorschau: „min“ steht hinter dem Wort",
+      "md": [
+        "„Mein“ steht meist **hinter** dem Substantiv, das dann in der bestimmten Form steht:",
+        "- [[familien min]] – meine Familie",
+        "- [[mora mi]] – meine Mutter",
+        "- [[barnet mitt]] – mein Kind",
+        "- [[barna mine]] – meine Kinder",
+        "Ausführlich in Lektion 12."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Eltern und Kinder",
+      "words": [
+        { "nb": "familie", "pos": "subst", "g": "m", "forms": ["familien", "familier", "familiene"], "de": "Familie", "en": "family", "ex": ["Familien min bor i Tyskland.", "Meine Familie wohnt in Deutschland."] },
+        { "nb": "mor", "pos": "subst", "g": "f", "forms": ["mora", "mødre", "mødrene"], "de": "Mutter", "en": "mother", "ex": ["Mora mi heter Anne.", "Meine Mutter heißt Anne."] },
+        { "nb": "far", "pos": "subst", "g": "m", "forms": ["faren", "fedre", "fedrene"], "de": "Vater", "en": "father", "ex": ["Faren min er snekker.", "Mein Vater ist Tischler."] },
+        { "nb": "forelder", "pos": "subst", "g": "m", "forms": ["forelderen", "foreldre", "foreldrene"], "de": "Elternteil; Plural: Eltern", "en": "parent", "ex": ["Foreldrene mine bor i Hamburg.", "Meine Eltern wohnen in Hamburg."] },
+        { "nb": "barn", "pos": "subst", "g": "n", "forms": ["barnet", "barn", "barna"], "de": "Kind", "en": "child", "ex": ["Barna leker i hagen.", "Die Kinder spielen im Garten."] },
+        { "nb": "sønn", "pos": "subst", "g": "m", "forms": ["sønnen", "sønner", "sønnene"], "de": "Sohn", "en": "son", "ex": ["Sønnen vår er seks år.", "Unser Sohn ist sechs Jahre alt."] },
+        { "nb": "datter", "pos": "subst", "g": "f", "forms": ["dattera", "døtre", "døtrene"], "de": "Tochter", "en": "daughter", "ex": ["Dattera hans studerer i Bergen.", "Seine Tochter studiert in Bergen."] },
+        { "nb": "bror", "pos": "subst", "g": "m", "forms": ["broren", "brødre", "brødrene"], "de": "Bruder", "en": "brother", "ex": ["Broren min heter Erik.", "Mein Bruder heißt Erik."] },
+        { "nb": "søster", "pos": "subst", "g": "f", "forms": ["søstera", "søstre", "søstrene"], "de": "Schwester", "en": "sister", "ex": ["Søstera mi bor i Oslo.", "Meine Schwester wohnt in Oslo."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har en sønn og ei datter.", "de": "Ich habe einen Sohn und eine Tochter." },
+        { "nb": "Har du søsken?", "de": "Hast du Geschwister?" },
+        { "nb": "Faren og mora mi bor i Tyskland.", "de": "Mein Vater und meine Mutter wohnen in Deutschland." }
+      ]
+    },
+    {
+      "title": "Menschen",
+      "words": [
+        { "nb": "mann", "pos": "subst", "g": "m", "forms": ["mannen", "menn", "mennene"], "de": "Mann; Ehemann", "en": "man; husband", "ex": ["Mannen min jobber i en bank.", "Mein Mann arbeitet in einer Bank."] },
+        { "nb": "kone", "pos": "subst", "g": "f", "forms": ["kona", "koner", "konene"], "de": "Ehefrau", "en": "wife", "ex": ["Kona hans er lege.", "Seine Frau ist Ärztin."] },
+        { "nb": "kvinne", "pos": "subst", "g": "f", "forms": ["kvinna", "kvinner", "kvinnene"], "de": "Frau", "en": "woman", "ex": ["Kvinna ved vinduet er søstera mi.", "Die Frau am Fenster ist meine Schwester."] },
+        { "nb": "kjæreste", "pos": "subst", "g": "m", "forms": ["kjæresten", "kjærester", "kjærestene"], "de": "fester Freund, feste Freundin", "en": "boyfriend, girlfriend", "ex": ["Kjæresten min kommer fra Bergen.", "Mein Freund kommt aus Bergen."] },
+        { "nb": "venn", "pos": "subst", "g": "m", "forms": ["vennen", "venner", "vennene"], "de": "Freund", "en": "friend", "note": "Wird für Männer und Frauen benutzt.", "ex": ["Vi er gode venner.", "Wir sind gute Freunde."] },
+        { "nb": "venninne", "pos": "subst", "g": "f", "forms": ["venninna", "venninner", "venninnene"], "de": "Freundin", "en": "(female) friend", "ex": ["Hun går på kino med ei venninne.", "Sie geht mit einer Freundin ins Kino."] },
+        { "nb": "gutt", "pos": "subst", "g": "m", "forms": ["gutten", "gutter", "guttene"], "de": "Junge", "en": "boy", "ex": ["Gutten heter Jonas.", "Der Junge heißt Jonas."] },
+        { "nb": "jente", "pos": "subst", "g": "f", "forms": ["jenta", "jenter", "jentene"], "de": "Mädchen", "en": "girl", "ex": ["Jenta er ti år.", "Das Mädchen ist zehn Jahre alt."] }
+      ],
+      "sentences": [
+        { "nb": "Mannen heter Jonas, og kona heter Lea.", "de": "Der Mann heißt Jonas, und die Frau heißt Lea." },
+        { "nb": "Gutten er ti år, og jenta er sju.", "de": "Der Junge ist zehn, und das Mädchen ist sieben." },
+        { "nb": "Hun er en god venn.", "de": "Sie ist eine gute Freundin." }
+      ]
+    },
+    {
+      "title": "Großeltern und mehr",
+      "words": [
+        { "nb": "bestemor", "pos": "subst", "g": "f", "forms": ["bestemora", "bestemødre", "bestemødrene"], "de": "Großmutter", "en": "grandmother", "note": "Genauer: mormor (Mutter der Mutter), farmor (Mutter des Vaters).", "ex": ["Bestemora mi er åtti år.", "Meine Oma ist achtzig."] },
+        { "nb": "bestefar", "pos": "subst", "g": "m", "forms": ["bestefaren", "bestefedre", "bestefedrene"], "de": "Großvater", "en": "grandfather", "note": "Genauer: morfar, farfar.", "ex": ["Bestefar forteller gode historier.", "Opa erzählt gute Geschichten."] },
+        { "nb": "onkel", "pos": "subst", "g": "m", "forms": ["onkelen", "onkler", "onklene"], "de": "Onkel", "en": "uncle", "ex": ["Onkelen min bor på en gård.", "Mein Onkel wohnt auf einem Bauernhof."] },
+        { "nb": "tante", "pos": "subst", "g": "f", "forms": ["tanta", "tanter", "tantene"], "de": "Tante", "en": "aunt", "ex": ["Tanta mi har tre barn.", "Meine Tante hat drei Kinder."] },
+        { "nb": "ha", "pos": "verb", "forms": ["har", "hadde", "hatt"], "de": "haben", "en": "to have", "ex": ["Vi har to barn og en hund.", "Wir haben zwei Kinder und einen Hund."] },
+        { "nb": "gift", "pos": "adj", "forms": ["gift", "gifte"], "de": "verheiratet", "en": "married", "note": "Achtung: „en gift“ (Substantiv) heißt Gift!", "ex": ["Er du gift?", "Bist du verheiratet?"] },
+        { "nb": "ung", "pos": "adj", "forms": ["ungt", "unge", "yngre", "yngst"], "de": "jung", "en": "young", "ex": ["Foreldrene mine er ganske unge.", "Meine Eltern sind ziemlich jung."] },
+        { "nb": "voksen", "pos": "adj", "forms": ["voksent", "voksne"], "de": "erwachsen", "en": "adult, grown-up", "note": "Auch Substantiv: en voksen – ein Erwachsener.", "ex": ["Barna er voksne nå.", "Die Kinder sind jetzt erwachsen."] }
+      ],
+      "sentences": [
+        { "nb": "Bestemor og bestefar bor på landet.", "de": "Oma und Opa wohnen auf dem Land." },
+        { "nb": "Er dere gift?", "de": "Seid ihr verheiratet?" },
+        { "nb": "Onkel Per er yngre enn faren min.", "de": "Onkel Per ist jünger als mein Vater." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "nr": 3,
+  "title": "Tall",
+  "titleDe": "Zahlen, Alter, Preise",
+  "intro": "Zahlen von 0 bis 100, nach dem Alter fragen, Preise und Telefonnummern verstehen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Zahlen",
+      "md": [
+        "| Zahl | Norwegisch | Zahl | Norwegisch |",
+        "|---|---|---|---|",
+        "| 1 | [[en]] | 11 | [[elleve]] |",
+        "| 2 | [[to]] | 12 | [[tolv]] |",
+        "| 3 | [[tre]] | 13 | [[tretten]] |",
+        "| 4 | [[fire]] | 14 | [[fjorten]] |",
+        "| 5 | [[fem]] | 15 | [[femten]] |",
+        "| 6 | [[seks]] | 16 | [[seksten]] |",
+        "| 7 | [[sju]] | 17 | [[sytten]] |",
+        "| 8 | [[åtte]] | 18 | [[atten]] |",
+        "| 9 | [[ni]] | 19 | [[nitten]] |",
+        "| 10 | [[ti]] | 20 | [[tjue]] |",
+        "**Zehner:** [[tjue]] 20 · [[tretti]] 30 · [[førti]] 40 · [[femti]] 50 · [[seksti]] 60 · [[sytti]] 70 · [[åtti]] 80 · [[nitti]] 90 · [[hundre]] 100",
+        "**21–99:** Heute zählt man wie im Englischen – erst die Zehner: [[tjueen]] (20+1), [[trettifem]] (35), [[førtito]] (42). Die ältere Form wie im Deutschen ([[en og tjue]], „einundzwanzig“) hört man vor allem bei Älteren.",
+        "> [[sju]] und [[syv]] sind beide richtig (7). [[tjue]] spricht man etwa „kjü-e“."
+      ]
+    },
+    {
+      "title": "Alter, Preise, Telefonnummern",
+      "md": [
+        "- [[Hvor gammel er du?]] – [[Jeg er førti år.]] (*gammel* lässt man in der Antwort meist weg)",
+        "- [[Hva koster det?]] – [[Det koster femti kroner.]]",
+        "- Telefonnummern haben 8 Ziffern und werden meist paarweise gesprochen: 92 45 17 30 → [[nittito førtifem sytten tretti]]",
+        "> [[år]] hat keine Pluralendung: [[ett år]], [[to år]]. Vor einem Neutrum heißt die Zahl 1 *ett*: [[ett år]] (ein Jahr) – aber [[et år]] = irgendein Jahr."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "0 bis 8",
+      "words": [
+        { "nb": "null", "pos": "num", "de": "null", "en": "zero", "ex": ["Det er null grader ute.", "Draußen sind null Grad."] },
+        { "id": "en-tall", "nb": "en", "pos": "num", "de": "eins", "en": "one", "note": "Vor Neutrum: ett (ett år). Betont auch „én“.", "ex": ["Jeg har en bror og to søstre.", "Ich habe einen Bruder und zwei Schwestern."] },
+        { "nb": "to", "pos": "num", "de": "zwei", "en": "two", "ex": ["Vi har to barn.", "Wir haben zwei Kinder."] },
+        { "nb": "tre", "pos": "num", "de": "drei", "en": "three", "note": "Achtung: „et tre“ = ein Baum.", "ex": ["Hun snakker tre språk.", "Sie spricht drei Sprachen."] },
+        { "nb": "fire", "pos": "num", "de": "vier", "en": "four", "ex": ["Huset har fire rom.", "Das Haus hat vier Zimmer."] },
+        { "nb": "fem", "pos": "num", "de": "fünf", "en": "five", "ex": ["Jeg trener fem dager i uka.", "Ich trainiere fünf Tage pro Woche."] },
+        { "nb": "seks", "pos": "num", "de": "sechs", "en": "six", "ex": ["Klokka er seks.", "Es ist sechs Uhr."] },
+        { "nb": "sju", "pos": "num", "de": "sieben", "en": "seven", "alt": ["syv"], "note": "Auch „syv“. Aussprache etwa „schü“.", "ex": ["Uka har sju dager.", "Die Woche hat sieben Tage."] },
+        { "nb": "åtte", "pos": "num", "de": "acht", "en": "eight", "ex": ["Jeg jobber åtte timer.", "Ich arbeite acht Stunden."] }
+      ],
+      "sentences": [
+        { "nb": "Tre pluss fire er sju.", "de": "Drei plus vier ist sieben." },
+        { "nb": "Jeg har to brødre og en søster.", "de": "Ich habe zwei Brüder und eine Schwester." },
+        { "nb": "Hun er fem år gammel.", "de": "Sie ist fünf Jahre alt." }
+      ]
+    },
+    {
+      "title": "9 bis 100",
+      "words": [
+        { "nb": "ni", "pos": "num", "de": "neun", "en": "nine", "ex": ["Butikken åpner klokka ni.", "Der Laden öffnet um neun."] },
+        { "nb": "ti", "pos": "num", "de": "zehn", "en": "ten", "ex": ["Bussen kommer om ti minutter.", "Der Bus kommt in zehn Minuten."] },
+        { "nb": "elleve", "pos": "num", "de": "elf", "en": "eleven", "ex": ["Gutten er elleve år.", "Der Junge ist elf Jahre alt."] },
+        { "nb": "tolv", "pos": "num", "de": "zwölf", "en": "twelve", "ex": ["Et år har tolv måneder.", "Ein Jahr hat zwölf Monate."] },
+        { "nb": "tretten", "pos": "num", "de": "dreizehn", "en": "thirteen", "ex": ["Hun fyller tretten i dag.", "Sie wird heute dreizehn."] },
+        { "nb": "tjue", "pos": "num", "de": "zwanzig", "en": "twenty", "note": "Aussprache etwa „kjü-e“. 21 = tjueen.", "ex": ["Det koster tjue kroner.", "Das kostet zwanzig Kronen."] },
+        { "nb": "tretti", "pos": "num", "de": "dreißig", "en": "thirty", "ex": ["Jeg er tretti år.", "Ich bin dreißig Jahre alt."] },
+        { "nb": "hundre", "pos": "num", "de": "hundert", "en": "hundred", "ex": ["Det er hundre meter til butikken.", "Es sind hundert Meter bis zum Laden."] }
+      ],
+      "sentences": [
+        { "nb": "Det koster hundre kroner.", "de": "Das kostet hundert Kronen." },
+        { "nb": "Tolv og tretten er tjuefem.", "de": "Zwölf und dreizehn ist fünfundzwanzig." },
+        { "nb": "Bestemor er åttifire år.", "de": "Oma ist vierundachtzig." }
+      ]
+    },
+    {
+      "title": "Wie alt? Wie viel?",
+      "words": [
+        { "nb": "tall", "pos": "subst", "g": "n", "forms": ["tallet", "tall", "tallene"], "de": "Zahl", "en": "number", "ex": ["Sju er et fint tall.", "Sieben ist eine schöne Zahl."] },
+        { "nb": "år", "pos": "subst", "g": "n", "forms": ["året", "år", "årene"], "de": "Jahr", "en": "year", "ex": ["Vi har bodd her i tre år.", "Wir wohnen seit drei Jahren hier."] },
+        { "nb": "gammel", "pos": "adj", "forms": ["gammelt", "gamle", "eldre", "eldst"], "de": "alt", "en": "old", "ex": ["Huset er over hundre år gammelt.", "Das Haus ist über hundert Jahre alt."] },
+        { "nb": "telefon", "pos": "subst", "g": "m", "forms": ["telefonen", "telefoner", "telefonene"], "de": "Telefon", "en": "phone", "ex": ["Telefonen ringer.", "Das Telefon klingelt."] },
+        { "nb": "nummer", "pos": "subst", "g": "n", "forms": ["nummeret", "numre", "numrene"], "de": "Nummer", "en": "number", "ex": ["Hva er nummeret ditt?", "Wie ist deine Nummer?"] },
+        { "nb": "mange", "pos": "det", "de": "viele", "en": "many", "ex": ["Mange snakker engelsk i Norge.", "In Norwegen sprechen viele Englisch."] },
+        { "nb": "hvor mange", "pos": "uttr", "de": "wie viele", "en": "how many", "ex": ["Hvor mange barn har du?", "Wie viele Kinder hast du?"] },
+        { "nb": "koste", "pos": "verb", "forms": ["koster", "kostet", "kostet"], "de": "kosten", "en": "to cost", "ex": ["Hva koster billetten?", "Was kostet die Fahrkarte?"] }
+      ],
+      "sentences": [
+        { "nb": "Hvor gammel er du?", "de": "Wie alt bist du?" },
+        { "nb": "Telefonnummeret mitt er nittito førtifem sytten tretti.", "de": "Meine Telefonnummer ist 92 45 17 30." },
+        { "nb": "Hvor mange språk snakker du?", "de": "Wie viele Sprachen sprichst du?" },
+        { "nb": "Hva koster det?", "de": "Was kostet das?" }
+      ]
+    }
+  ]
+}

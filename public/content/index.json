@@ -6,11 +6,33 @@
       "title": "Einstieg",
       "desc": "Begrüßen, Familie, Wohnen, Alltag, erste Behördengänge – ca. 500 Wörter",
       "lessons": [
-        "a1/01-hei.json"
+        "a1/01-hei.json",
+        "a1/02-hvor-kommer-du-fra.json",
+        "a1/03-tall.json",
+        "a1/04-familien.json",
+        "a1/05-huset.json",
+        "a1/06-mat-og-drikke.json",
+        "a1/07-en-vanlig-dag.json",
+        "a1/08-uke-aar-og-vaer.json"
       ]
     },
-    { "id": "A2", "title": "Grundlagen", "desc": "Alltag sicher meistern, ab hier auch Bergensk", "lessons": [] },
-    { "id": "B1", "title": "Selbstständig", "desc": "inkl. Fachwortschatz Bank & Finanzen", "lessons": [] },
-    { "id": "B2", "title": "Beruf", "desc": "Arbeiten auf Norwegisch, Fixed Income & Treasury", "lessons": [] }
+    {
+      "id": "A2",
+      "title": "Grundlagen",
+      "desc": "Alltag sicher meistern, ab hier auch Bergensk",
+      "lessons": []
+    },
+    {
+      "id": "B1",
+      "title": "Selbstständig",
+      "desc": "inkl. Fachwortschatz Bank & Finanzen",
+      "lessons": []
+    },
+    {
+      "id": "B2",
+      "title": "Beruf",
+      "desc": "Arbeiten auf Norwegisch, Fixed Income & Treasury",
+      "lessons": []
+    }
   ]
 }

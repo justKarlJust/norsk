@@ -1,0 +1,94 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "nr": 5,
+  "title": "Huset",
+  "titleDe": "Haus und Wohnung",
+  "intro": "Räume, Möbel und Teile des Hauses – und die bestimmte Form, die im Norwegischen hinten am Wort hängt.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Die bestimmte Form: der Artikel hängt hinten",
+      "md": [
+        "Der bestimmte Artikel („der/die/das“) wird im Norwegischen **ans Wort angehängt**:",
+        "| Genus | unbestimmt | bestimmt | Deutsch |",
+        "|---|---|---|---|",
+        "| maskulin | [[en stol]] | [[stolen]] | der Stuhl |",
+        "| feminin | [[ei dør]] | [[døra]] | die Tür |",
+        "| neutrum | [[et hus]] | [[huset]] | das Haus |",
+        "- Maskulin auf -e: nur **-n** → [[etasje]] → [[etasjen]]",
+        "- Feminin auf -e: das -e wird zu **-a** → [[stue]] → [[stua]]",
+        "- Neutrum auf -e: nur **-t** → [[eple]] → [[eplet]]",
+        "> Feminin geht immer auch mit -en: [[døren]], [[stuen]] – beides ist korrektes Bokmål.",
+        "> Aussprache: Das -t der Neutra ist stumm – [[huset]] klingt wie „hüse“."
+      ]
+    },
+    {
+      "title": "„Det er …“ = es gibt",
+      "md": [
+        "Für „es gibt“ sagt man meist [[det er]]:",
+        "- [[Det er et bad i første etasje.]] – Im Erdgeschoss gibt es ein Bad.",
+        "- [[Det er tre soverom i huset.]] – Im Haus gibt es drei Schlafzimmer.",
+        "> Stockwerke zählen anders: [[første etasje]] = Erdgeschoss, [[andre etasje]] = 1. Stock (wie im amerikanischen Englisch)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Räume",
+      "words": [
+        { "nb": "hus", "pos": "subst", "g": "n", "forms": ["huset", "hus", "husene"], "de": "Haus", "en": "house", "ex": ["Huset er rødt.", "Das Haus ist rot."] },
+        { "nb": "leilighet", "pos": "subst", "g": "m", "forms": ["leiligheten", "leiligheter", "leilighetene"], "de": "Wohnung", "en": "apartment, flat", "ex": ["Vi leier en leilighet i sentrum.", "Wir mieten eine Wohnung im Zentrum."] },
+        { "nb": "rom", "pos": "subst", "g": "n", "forms": ["rommet", "rom", "rommene"], "de": "Zimmer, Raum", "en": "room", "ex": ["Rommet er lyst og fint.", "Das Zimmer ist hell und schön."] },
+        { "nb": "kjøkken", "pos": "subst", "g": "n", "forms": ["kjøkkenet", "kjøkken", "kjøkkenene"], "de": "Küche", "en": "kitchen", "note": "„på kjøkkenet“ – in der Küche.", "ex": ["Vi spiser frokost på kjøkkenet.", "Wir frühstücken in der Küche."] },
+        { "nb": "stue", "pos": "subst", "g": "f", "forms": ["stua", "stuer", "stuene"], "de": "Wohnzimmer", "en": "living room", "ex": ["Vi ser på TV i stua.", "Wir sehen im Wohnzimmer fern."] },
+        { "nb": "soverom", "pos": "subst", "g": "n", "forms": ["soverommet", "soverom", "soverommene"], "de": "Schlafzimmer", "en": "bedroom", "ex": ["Leiligheten har to soverom.", "Die Wohnung hat zwei Schlafzimmer."] },
+        { "nb": "bad", "pos": "subst", "g": "n", "forms": ["badet", "bad", "badene"], "de": "Bad, Badezimmer", "en": "bathroom", "ex": ["Badet er i andre etasje.", "Das Bad ist im ersten Stock."] },
+        { "nb": "toalett", "pos": "subst", "g": "n", "forms": ["toalettet", "toaletter", "toalettene"], "de": "Toilette", "en": "toilet", "note": "Umgangssprachlich: do.", "ex": ["Hvor er toalettet?", "Wo ist die Toilette?"] }
+      ],
+      "sentences": [
+        { "nb": "Huset har fire rom og et stort kjøkken.", "de": "Das Haus hat vier Zimmer und eine große Küche." },
+        { "nb": "Hvor er badet?", "de": "Wo ist das Bad?" },
+        { "nb": "Det er tre soverom i leiligheten.", "de": "Die Wohnung hat drei Schlafzimmer." }
+      ]
+    },
+    {
+      "title": "Tür, Fenster, Treppe",
+      "words": [
+        { "nb": "dør", "pos": "subst", "g": "f", "forms": ["døra", "dører", "dørene"], "de": "Tür", "en": "door", "ex": ["Kan du lukke døra?", "Kannst du die Tür schließen?"] },
+        { "nb": "vindu", "pos": "subst", "g": "n", "forms": ["vinduet", "vinduer", "vinduene"], "de": "Fenster", "en": "window", "ex": ["Vinduet er åpent.", "Das Fenster ist offen."] },
+        { "nb": "vegg", "pos": "subst", "g": "m", "forms": ["veggen", "vegger", "veggene"], "de": "Wand", "en": "wall", "ex": ["Bildet henger på veggen.", "Das Bild hängt an der Wand."] },
+        { "nb": "tak", "pos": "subst", "g": "n", "forms": ["taket", "tak", "takene"], "de": "Dach; Zimmerdecke", "en": "roof; ceiling", "ex": ["Taket er gammelt.", "Das Dach ist alt."] },
+        { "nb": "gulv", "pos": "subst", "g": "n", "forms": ["gulvet", "gulv", "gulvene"], "de": "Fußboden", "en": "floor", "ex": ["Katten ligger på gulvet.", "Die Katze liegt auf dem Boden."] },
+        { "nb": "trapp", "pos": "subst", "g": "f", "forms": ["trappa", "trapper", "trappene"], "de": "Treppe", "en": "stairs", "ex": ["Trappa er bratt.", "Die Treppe ist steil."] },
+        { "nb": "etasje", "pos": "subst", "g": "m", "forms": ["etasjen", "etasjer", "etasjene"], "de": "Stockwerk, Etage", "en": "floor, storey", "note": "første etasje = Erdgeschoss, andre etasje = 1. Stock.", "ex": ["Vi bor i tredje etasje.", "Wir wohnen im zweiten Stock."] },
+        { "nb": "nøkkel", "pos": "subst", "g": "m", "forms": ["nøkkelen", "nøkler", "nøklene"], "de": "Schlüssel", "en": "key", "ex": ["Jeg finner ikke nøkkelen.", "Ich finde den Schlüssel nicht."] }
+      ],
+      "sentences": [
+        { "nb": "Døra er åpen.", "de": "Die Tür ist offen." },
+        { "nb": "Har du nøkkelen?", "de": "Hast du den Schlüssel?" },
+        { "nb": "Badet er i første etasje.", "de": "Das Bad ist im Erdgeschoss." }
+      ]
+    },
+    {
+      "title": "Möbel",
+      "words": [
+        { "nb": "bord", "pos": "subst", "g": "n", "forms": ["bordet", "bord", "bordene"], "de": "Tisch", "en": "table", "ex": ["Maten står på bordet.", "Das Essen steht auf dem Tisch."] },
+        { "nb": "stol", "pos": "subst", "g": "m", "forms": ["stolen", "stoler", "stolene"], "de": "Stuhl", "en": "chair", "ex": ["Stolen er ny.", "Der Stuhl ist neu."] },
+        { "nb": "seng", "pos": "subst", "g": "f", "forms": ["senga", "senger", "sengene"], "de": "Bett", "en": "bed", "ex": ["Senga er for kort.", "Das Bett ist zu kurz."] },
+        { "nb": "sofa", "pos": "subst", "g": "m", "forms": ["sofaen", "sofaer", "sofaene"], "de": "Sofa", "en": "sofa", "ex": ["Vi sitter i sofaen.", "Wir sitzen auf dem Sofa."] },
+        { "nb": "skap", "pos": "subst", "g": "n", "forms": ["skapet", "skap", "skapene"], "de": "Schrank", "en": "cupboard, wardrobe", "ex": ["Glassene står i skapet.", "Die Gläser stehen im Schrank."] },
+        { "nb": "lampe", "pos": "subst", "g": "f", "forms": ["lampa", "lamper", "lampene"], "de": "Lampe", "en": "lamp", "ex": ["Lampa er på.", "Die Lampe ist an."] },
+        { "nb": "stor", "pos": "adj", "forms": ["stort", "store", "større", "størst"], "de": "groß", "en": "big, large", "ex": ["Kjøkkenet er stort.", "Die Küche ist groß."] },
+        { "nb": "liten", "pos": "adj", "forms": ["lite", "små", "mindre", "minst"], "de": "klein", "en": "small", "note": "Feminin: lita (ei lita hytte). Bestimmt: den lille, de små.", "ex": ["Vi har et lite hus.", "Wir haben ein kleines Haus."] },
+        { "nb": "ny", "pos": "adj", "forms": ["nytt", "nye", "nyere", "nyest"], "de": "neu", "en": "new", "ex": ["Vi har kjøpt et nytt bord.", "Wir haben einen neuen Tisch gekauft."] }
+      ],
+      "sentences": [
+        { "nb": "Senga er ny, men stolen er gammel.", "de": "Das Bett ist neu, aber der Stuhl ist alt." },
+        { "nb": "Lampa står på bordet.", "de": "Die Lampe steht auf dem Tisch." },
+        { "nb": "Huset er lite, men fint.", "de": "Das Haus ist klein, aber schön." },
+        { "nb": "Vi trenger en ny sofa.", "de": "Wir brauchen ein neues Sofa." }
+      ]
+    }
+  ]
+}
