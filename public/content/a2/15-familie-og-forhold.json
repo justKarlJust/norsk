@@ -1,0 +1,112 @@
+{
+  "id": "a2-15",
+  "level": "A2",
+  "nr": 15,
+  "title": "Familie og forhold",
+  "titleDe": "Verwandtschaft und Beziehungen",
+  "intro": "Schwiegermutter, Hochzeit, Elternzeit – und wie man Besitz ausdrückt: Karis Auto, das Auto von Kari.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Besitz: Karis bil – bilen til Kari",
+      "md": [
+        "- Genitiv mit **-s, ohne Apostroph**: [[Karis bil]], [[Norges hovedstad]]. Endet der Name auf -s: [[Thomas' mor]].",
+        "- Gesprochen meist mit [[til]]: [[bilen til Kari]], [[moren til Thomas]].",
+        "- Bei Teilen von Dingen oft [[på]]: [[taket på huset]] (das Dach des Hauses), [[navnet på gata]].",
+        "- Nach dem Genitiv steht das Nomen **unbestimmt**: [[Karis bil]] – nicht *Karis bilen*.",
+        "> Wie im Deutschen „Karis Auto“ – nur ohne Apostroph. Das „dem Kari sein Auto“ der Bergenser ([[Kari sin bil]]) kennst du aus dem Bergensk-Modul."
+      ]
+    },
+    {
+      "title": "Mormor oder farmor?",
+      "md": [
+        "Norwegisch sagt genau, von welcher Seite jemand ist:",
+        "| | Mutters Seite | Vaters Seite |",
+        "|---|---|---|",
+        "| Großmutter | [[mormor]] | [[farmor]] |",
+        "| Großvater | [[morfar]] | [[farfar]] |",
+        "- Schwieger-: [[svigermor]], [[svigerfar]], [[svigersønn]] – aber Schwager/Schwägerin: [[svoger]], [[svigerinne]].",
+        "- In Norwegen leben viele Paare unverheiratet zusammen: [[samboer]] ist ein ganz normales Wort, auch auf Formularen.",
+        "> Elternzeit ([[foreldrepermisjon]]) dauert knapp ein Jahr; ein Teil ist für jeden Elternteil reserviert (z. B. [[fedrekvote]] für den Vater)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Verwandte",
+      "words": [
+        { "nb": "søsken", "pos": "subst", "plOnly": true, "forms": ["-", "søsken", "søsknene"], "de": "Geschwister", "en": "siblings", "ex": ["Jeg har tre søsken.", "Ich habe drei Geschwister."] },
+        { "nb": "svigermor", "pos": "subst", "g": "f", "forms": ["svigermora", "svigermødre", "svigermødrene"], "de": "Schwiegermutter", "en": "mother-in-law", "ex": ["Svigermora mi bor i Stavanger.", "Meine Schwiegermutter wohnt in Stavanger."] },
+        { "nb": "svoger", "pos": "subst", "g": "m", "forms": ["svogeren", "svogere", "svogerne"], "de": "Schwager", "en": "brother-in-law", "ex": ["Svogeren min er lege.", "Mein Schwager ist Arzt."] },
+        { "nb": "svigerinne", "pos": "subst", "g": "f", "forms": ["svigerinna", "svigerinner", "svigerinnene"], "de": "Schwägerin", "en": "sister-in-law", "ex": ["Svigerinna mi kommer fra Voss.", "Meine Schwägerin kommt aus Voss."] },
+        { "nb": "fetter", "pos": "subst", "g": "m", "forms": ["fetteren", "fettere", "fetterne"], "de": "Cousin", "en": "cousin (male)", "ex": ["Fetteren min bor i Tromsø.", "Mein Cousin wohnt in Tromsø."] },
+        { "nb": "kusine", "pos": "subst", "g": "f", "forms": ["kusina", "kusiner", "kusinene"], "de": "Cousine", "en": "cousin (female)", "ex": ["Vi har mange kusiner.", "Wir haben viele Cousinen."] },
+        { "nb": "barnebarn", "pos": "subst", "g": "n", "forms": ["barnebarnet", "barnebarn", "barnebarna"], "de": "Enkelkind", "en": "grandchild", "ex": ["Barnebarna besøker oss hver søndag.", "Die Enkel besuchen uns jeden Sonntag."] },
+        { "nb": "slekt", "pos": "subst", "g": "f", "forms": ["slekta", "slekter", "slektene"], "de": "Verwandtschaft, Familie (erweitert)", "en": "relatives, family", "ex": ["Hele slekta kom i bryllupet.", "Die ganze Verwandtschaft kam zur Hochzeit."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har tre søsken.", "de": "Ich habe drei Geschwister." },
+        { "nb": "Karis svigermor bor i Stavanger.", "de": "Karis Schwiegermutter wohnt in Stavanger." },
+        { "nb": "Bilen til Thomas er rød.", "de": "Das Auto von Thomas ist rot." }
+      ]
+    },
+    {
+      "title": "Paare",
+      "words": [
+        { "nb": "samboer", "pos": "subst", "g": "m", "forms": ["samboeren", "samboere", "samboerne"], "de": "Lebensgefährte, Lebensgefährtin", "en": "cohabiting partner", "ex": ["De er samboere og har to barn.", "Sie leben zusammen und haben zwei Kinder."] },
+        { "nb": "bryllup", "pos": "subst", "g": "n", "forms": ["bryllupet", "bryllup", "bryllupene"], "de": "Hochzeit", "en": "wedding", "ex": ["Bryllupet var på en gård i Hardanger.", "Die Hochzeit war auf einem Hof in Hardanger."] },
+        { "nb": "forlovet", "pos": "adj", "forms": ["forlovet", "forlovede"], "de": "verlobt", "en": "engaged", "ex": ["De har vært forlovet i ett år.", "Sie sind seit einem Jahr verlobt."] },
+        { "nb": "gifte seg", "pos": "verb", "forms": ["gifter seg", "giftet seg", "giftet seg"], "de": "heiraten", "en": "to get married", "ex": ["Vi giftet oss i fjor sommer.", "Wir haben letzten Sommer geheiratet."] },
+        { "nb": "skille seg", "pos": "verb", "forms": ["skiller seg", "skilte seg", "skilt seg"], "de": "sich scheiden lassen", "en": "to get divorced", "ex": ["Foreldrene mine skilte seg da jeg var ti.", "Meine Eltern ließen sich scheiden, als ich zehn war."] },
+        { "id": "skilt-adj", "nb": "skilt", "pos": "adj", "forms": ["skilt", "skilte"], "de": "geschieden", "en": "divorced", "ex": ["Hun er skilt og har to barn.", "Sie ist geschieden und hat zwei Kinder."] },
+        { "nb": "forelske seg", "pos": "verb", "forms": ["forelsker seg", "forelsket seg", "forelsket seg"], "de": "sich verlieben", "en": "to fall in love", "ex": ["Hun forelsket seg i en nordmann.", "Sie hat sich in einen Norweger verliebt."] },
+        { "nb": "elske", "pos": "verb", "forms": ["elsker", "elsket", "elsket"], "de": "lieben", "en": "to love", "note": "Für Menschen stark; „glad i“ ist alltäglicher: Jeg er glad i deg.", "ex": ["Jeg elsker deg.", "Ich liebe dich."] }
+      ],
+      "sentences": [
+        { "nb": "De er samboere og har to barn.", "de": "Sie leben zusammen und haben zwei Kinder." },
+        { "nb": "Vi giftet oss i fjor sommer.", "de": "Wir haben letzten Sommer geheiratet." },
+        { "nb": "Jeg er glad i deg.", "de": "Ich hab dich lieb." }
+      ]
+    },
+    {
+      "title": "Kinder",
+      "words": [
+        { "nb": "gravid", "pos": "adj", "forms": ["gravid", "gravide"], "de": "schwanger", "en": "pregnant", "ex": ["Hun er gravid i sjette måned.", "Sie ist im sechsten Monat schwanger."] },
+        { "nb": "føde", "pos": "verb", "forms": ["føder", "fødte", "født"], "de": "gebären; født = geboren", "en": "to give birth", "ex": ["Sønnen vår ble født i Bergen.", "Unser Sohn wurde in Bergen geboren."] },
+        { "nb": "fødsel", "pos": "subst", "g": "m", "forms": ["fødselen", "fødsler", "fødslene"], "de": "Geburt", "en": "birth", "ex": ["Fødselen gikk fint.", "Die Geburt verlief gut."] },
+        { "nb": "foreldrepermisjon", "pos": "subst", "g": "m", "forms": ["foreldrepermisjonen", "foreldrepermisjoner", "foreldrepermisjonene"], "de": "Elternzeit", "en": "parental leave", "ex": ["Han har foreldrepermisjon i fire måneder.", "Er hat vier Monate Elternzeit."] },
+        { "nb": "barnevogn", "pos": "subst", "g": "f", "forms": ["barnevogna", "barnevogner", "barnevognene"], "de": "Kinderwagen", "en": "pram", "ex": ["Barnevogna står i gangen.", "Der Kinderwagen steht im Flur."] },
+        { "nb": "oppdra", "pos": "verb", "forms": ["oppdrar", "oppdro", "oppdratt"], "de": "erziehen", "en": "to bring up", "ex": ["Det er ikke lett å oppdra barn.", "Es ist nicht leicht, Kinder zu erziehen."] },
+        { "nb": "ligne", "pos": "verb", "forms": ["ligner", "lignet", "lignet"], "de": "ähneln, ähnlich sehen", "en": "to resemble", "note": "„ligne på“ = ähneln.", "ex": ["Han ligner på faren sin.", "Er sieht seinem Vater ähnlich."] },
+        { "nb": "tvilling", "pos": "subst", "g": "m", "forms": ["tvillingen", "tvillinger", "tvillingene"], "de": "Zwilling", "en": "twin", "ex": ["De er tvillinger.", "Sie sind Zwillinge."] },
+        { "nb": "oppvekst", "pos": "subst", "g": "m", "forms": ["oppveksten", "-", "-"], "de": "Aufwachsen, Jugend", "en": "upbringing", "ex": ["Hun hadde en trygg oppvekst.", "Sie ist behütet aufgewachsen."] }
+      ],
+      "sentences": [
+        { "nb": "Hun er gravid i sjette måned.", "de": "Sie ist im sechsten Monat schwanger." },
+        { "nb": "Sønnen vår ble født i Bergen.", "de": "Unser Sohn wurde in Bergen geboren." },
+        { "nb": "Han ligner på faren sin.", "de": "Er sieht seinem Vater ähnlich." },
+        { "nb": "Thomas' mor holdt en tale.", "de": "Thomas' Mutter hielt eine Rede." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Et norsk-tysk bryllup",
+    "nb": [
+      "Sofie er norsk, og mannen hennes, Thomas, er tysk. De traff hverandre på en fest i Bergen for seks år siden og forelsket seg med en gang.",
+      "I fjor sommer giftet de seg. Bryllupet var på en gård i Hardanger. Hele slekta kom – både fra Norge og fra Tyskland. Thomas' mor holdt en tale på norsk!",
+      "Nå venter de sitt første barn. Sofie er gravid i sjuende måned. Etter fødselen skal begge ta foreldrepermisjon – det er vanlig i Norge.",
+      "«Barnet skal lære både norsk og tysk», sier Thomas. «Og kanskje litt bergensk også», ler Sofie."
+    ],
+    "de": [
+      "Sofie ist Norwegerin, und ihr Mann Thomas ist Deutscher. Sie haben sich vor sechs Jahren auf einer Party in Bergen kennengelernt und sich sofort verliebt.",
+      "Letzten Sommer haben sie geheiratet. Die Hochzeit war auf einem Hof in Hardanger. Die ganze Verwandtschaft kam – aus Norwegen und aus Deutschland. Thomas' Mutter hielt eine Rede auf Norwegisch!",
+      "Jetzt erwarten sie ihr erstes Kind. Sofie ist im siebten Monat schwanger. Nach der Geburt nehmen beide Elternzeit – das ist in Norwegen üblich.",
+      "„Das Kind soll sowohl Norwegisch als auch Deutsch lernen“, sagt Thomas. „Und vielleicht auch ein bisschen Bergensk“, lacht Sofie."
+    ],
+    "q": [
+      { "q": "Hvor traff Sofie og Thomas hverandre?", "a": ["På en fest i Bergen.", "I Tyskland.", "På en gård i Hardanger."] },
+      { "q": "Hvem holdt en tale i bryllupet?", "a": ["Moren til Thomas.", "Faren til Sofie.", "Sofie."] },
+      { "q": "Hvilke språk skal barnet lære?", "a": ["Norsk og tysk.", "Bare norsk.", "Engelsk og norsk."] }
+    ]
+  }
+}

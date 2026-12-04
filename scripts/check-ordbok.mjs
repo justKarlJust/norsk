@@ -62,14 +62,13 @@ const MANUAL_OK = {
   'siste': 'bestimmte Form von sist',
   'penger': 'Plural von penge: penger / pengene',
   'kontanter': 'Plural von kontant (m): kontanter / kontantene',
-  bybane: 'Zusammensetzung by + bane (m): banen / baner / banene',
-  tillatt: 'Partizip von tillate: tillatt / tillatte',
-  motivert: 'Partizip von motivere: motivert / motiverte'
+  bybane: 'Zusammensetzung by + bane (m): banen / baner / banene'
 };
 
 const problems = [];
 const notFound = [];
 const compounds = [];
+const participles = [];
 let checked = 0;
 
 function report(at, w, msg) {
@@ -113,6 +112,14 @@ const skipped = [];
           if (!best || issues.length < best.length) best = issues;
           if (!issues.length) break;
         }
+        if (best === null && !MANUAL_OK[w.nb] && w.pos === 'adj') {
+          // Partizipien als Adjektiv (inkludert, innstilt) stehen beim Verb
+          const v = await participle(w, lemma, dict);
+          if (v) {
+            participles.push(`${at} „${w.nb}“ = Partizip von ${v.verb}`);
+            best = v.best;
+          }
+        }
         if (best === null && !MANUAL_OK[w.nb]) {
           // Zusammensetzungen (flyttebil, boliglånsrente …) stehen oft nicht eigens im Wörterbuch: Grundwort prüfen
           const c = await compound(w, lemma, dict);
@@ -127,6 +134,26 @@ const skipped = [];
       }
     }
   }
+}
+
+/** Adjektiv als Partizip eines Verbs prüfen: inkludert → inkludere, innstilt → innstille, tillatt → tillate */
+async function participle(w, lemma, dict) {
+  const cands = new Set();
+  if (lemma.endsWith('t')) {
+    cands.add(lemma.slice(0, -1) + 'e');
+    cands.add(lemma.slice(0, -1) + lemma.at(-2) + 'e');
+  }
+  if (lemma.endsWith('et')) cands.add(lemma.slice(0, -2) + 'e');
+  if (lemma.endsWith('tt')) cands.add(lemma.slice(0, -2) + 'e');
+  for (const verb of cands) {
+    const ps = (await paradigms(verb, dict)).filter((p) => p.tags[0] === 'VERB');
+    if (!ps.length) continue;
+    const parts = pick(ps, (t) => t.includes('<PerfPart>'));
+    if (!parts.has(lemma)) continue;
+    const best = (w.forms ?? []).filter((f) => f !== '-' && !parts.has(f)).map((f) => `Partizipform „${f}“ – ordbokene: ${[...parts].join(' / ')}`);
+    return { verb, best };
+  }
+  return null;
 }
 
 /** Grundwort einer Zusammensetzung suchen (längstes zuerst) und die Formen ohne Bestimmungswort prüfen */
@@ -202,6 +229,7 @@ function evaluate(w, ps) {
 
 console.log(`${checked} Wörter mit ordbokene.no abgeglichen.`);
 if (skipped.length) console.log(`Dialektlektionen ohne Schriftnorm (nicht automatisch prüfbar, Quellen in der Lektion): ${skipped.join(', ')}`);
+if (participles.length) console.log(`\nAls Partizip beim Verb geprüft:\n  ${participles.join("\n  ")}`);
 if (compounds.length) console.log(`\nAls Zusammensetzung über das Grundwort geprüft:\n  ${compounds.join("\n  ")}`);
 if (notFound.length) console.log(`\nNicht (in dieser Wortart) gefunden – manuell prüfen:\n  ${notFound.join('\n  ')}`);
 if (problems.length) {

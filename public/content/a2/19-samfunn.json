@@ -1,0 +1,118 @@
+{
+  "id": "a2-19",
+  "level": "A2",
+  "nr": 19,
+  "title": "Samfunn og demokrati",
+  "titleDe": "Staat, Rechte, Gesellschaft",
+  "intro": "Storting, Wahlen, Gleichstellung, Vertrauen – und wie norwegische Wörter gebaut sind.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Zusammengesetzte Wörter",
+      "md": [
+        "Wie im Deutschen schreibt man Zusammensetzungen **zusammen** – das letzte Wort bestimmt Genus und Endung:",
+        "- [[en bil]] → [[en flyttebil]] · [[et lån]] → [[et boliglån]]",
+        "- Oft mit Fugen-s: [[arbeidsgiver]], [[statsminister]], [[stortingsvalg]].",
+        "> Getrennt geschrieben ändert sich der Sinn! Norweger nennen den Fehler [[særskriving]]: *røyke fritt* (frei rauchen) statt [[røykfritt]] (rauchfrei)."
+      ]
+    },
+    {
+      "title": "Vorsilben und Endungen",
+      "md": [
+        "| Norwegisch | Deutsch | Beispiel |",
+        "|---|---|---|",
+        "| [[u-]] | un- | [[uenig]], [[urettferdig]] |",
+        "| [[-het]] | -heit, -keit | [[frihet]], [[sikkerhet]] |",
+        "| [[-ing]] | -ung | [[regjering]], [[utdanning]] |",
+        "| [[-else]] | -nis, -ung | [[opplevelse]], [[forståelse]] |",
+        "| [[-lig]] | -lich | [[vennlig]], [[frivillig]] |",
+        "> Wörter auf [[-het]] und [[-ing]] sind (fast) immer maskulin bzw. feminin: [[friheten]], [[regjeringen]]."
+      ]
+    },
+    {
+      "title": "Wahlen in Norwegen",
+      "md": [
+        "- Norwegen ist eine konstitutionelle Monarchie. Das Parlament heißt [[Stortinget]] und hat 169 Abgeordnete.",
+        "- [[stortingsvalg]] ist alle vier Jahre, zwei Jahre versetzt dazu [[kommunestyre- og fylkestingsvalg]].",
+        "- Bei Kommunal- und Fylkeswahlen dürfen auch Ausländer wählen, die vor dem Wahltag mindestens drei Jahre in Norwegen gemeldet waren – also auch Deutsche."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Der Staat",
+      "words": [
+        { "nb": "storting", "pos": "subst", "g": "n", "forms": ["stortinget", "storting", "stortingene"], "de": "Parlament (Stortinget = das norwegische Parlament)", "en": "parliament", "ex": ["Stortinget har 169 representanter.", "Das Storting hat 169 Abgeordnete."] },
+        { "nb": "regjering", "pos": "subst", "g": "m", "forms": ["regjeringen", "regjeringer", "regjeringene"], "de": "Regierung", "en": "government", "ex": ["Regjeringen har lagt fram et nytt budsjett.", "Die Regierung hat einen neuen Haushalt vorgelegt."] },
+        { "nb": "statsminister", "pos": "subst", "g": "m", "forms": ["statsministeren", "statsministre", "statsministrene"], "de": "Ministerpräsident(in), Regierungschef(in)", "en": "prime minister", "ex": ["Statsministeren holdt en tale.", "Die Regierungschefin hielt eine Rede."] },
+        { "nb": "stat", "pos": "subst", "g": "m", "forms": ["staten", "stater", "statene"], "de": "Staat", "en": "state", "ex": ["Staten eier mange selskaper.", "Der Staat besitzt viele Unternehmen."] },
+        { "nb": "parti", "pos": "subst", "g": "n", "forms": ["partiet", "partier", "partiene"], "de": "Partei", "en": "party", "ex": ["Hvilket parti stemmer du på?", "Welche Partei wählst du?"] },
+        { "nb": "valg", "pos": "subst", "g": "n", "forms": ["valget", "valg", "valgene"], "de": "Wahl; Auswahl", "en": "election; choice", "ex": ["Det er valg i september.", "Im September ist Wahl."] },
+        { "nb": "stemme", "pos": "verb", "forms": ["stemmer", "stemte", "stemt"], "de": "wählen, abstimmen; stimmen", "en": "to vote; to be correct", "note": "„Det stemmer.“ = Das stimmt.", "ex": ["Hvem stemte du på?", "Wen hast du gewählt?"] },
+        { "nb": "politiker", "pos": "subst", "g": "m", "forms": ["politikeren", "politikere", "politikerne"], "de": "Politiker", "en": "politician", "ex": ["Politikeren svarte ikke på spørsmålet.", "Der Politiker hat die Frage nicht beantwortet."] }
+      ],
+      "sentences": [
+        { "nb": "Stortinget har 169 representanter.", "de": "Das Storting hat 169 Abgeordnete." },
+        { "nb": "Det er stortingsvalg hvert fjerde år.", "de": "Alle vier Jahre ist Parlamentswahl." },
+        { "nb": "Hvem stemte du på?", "de": "Wen hast du gewählt?" }
+      ]
+    },
+    {
+      "title": "Rechte und Pflichten",
+      "words": [
+        { "nb": "rettighet", "pos": "subst", "g": "m", "forms": ["rettigheten", "rettigheter", "rettighetene"], "de": "Recht (Anspruch)", "en": "right", "ex": ["Du har rettigheter som arbeidstaker.", "Du hast Rechte als Arbeitnehmer."] },
+        { "nb": "plikt", "pos": "subst", "g": "m", "forms": ["plikten", "plikter", "pliktene"], "de": "Pflicht", "en": "duty", "ex": ["Det er din plikt å betale skatt.", "Es ist deine Pflicht, Steuern zu zahlen."] },
+        { "nb": "lov", "pos": "subst", "g": "m", "forms": ["loven", "lover", "lovene"], "de": "Gesetz", "en": "law", "note": "„ha lov til“ = dürfen.", "ex": ["Det står i loven.", "Das steht im Gesetz."] },
+        { "nb": "frihet", "pos": "subst", "g": "m", "forms": ["friheten", "friheter", "frihetene"], "de": "Freiheit", "en": "freedom", "ex": ["Friheten er viktig for oss.", "Die Freiheit ist uns wichtig."] },
+        { "nb": "likestilling", "pos": "subst", "g": "m", "forms": ["likestillingen", "-", "-"], "de": "Gleichstellung", "en": "equality", "ex": ["Norge er kjent for likestilling.", "Norwegen ist für Gleichstellung bekannt."] },
+        { "nb": "ytringsfrihet", "pos": "subst", "g": "m", "forms": ["ytringsfriheten", "-", "-"], "de": "Meinungsfreiheit", "en": "freedom of speech", "ex": ["Ytringsfriheten står i grunnloven.", "Die Meinungsfreiheit steht in der Verfassung."] },
+        { "nb": "statsborgerskap", "pos": "subst", "g": "n", "forms": ["statsborgerskapet", "statsborgerskap", "statsborgerskapene"], "de": "Staatsbürgerschaft", "en": "citizenship", "ex": ["Hun har søkt om norsk statsborgerskap.", "Sie hat die norwegische Staatsbürgerschaft beantragt."] },
+        { "nb": "innvandrer", "pos": "subst", "g": "m", "forms": ["innvandreren", "innvandrere", "innvandrerne"], "de": "Einwanderer", "en": "immigrant", "ex": ["Mange innvandrere bor i Bergen.", "In Bergen wohnen viele Einwanderer."] }
+      ],
+      "sentences": [
+        { "nb": "Alle har rett til å si sin mening.", "de": "Alle haben das Recht, ihre Meinung zu sagen." },
+        { "nb": "Det er din plikt å betale skatt.", "de": "Es ist deine Pflicht, Steuern zu zahlen." },
+        { "nb": "Har jeg lov til å parkere her?", "de": "Darf ich hier parken?" }
+      ]
+    },
+    {
+      "title": "Gesellschaft",
+      "words": [
+        { "nb": "samfunn", "pos": "subst", "g": "n", "forms": ["samfunnet", "samfunn", "samfunnene"], "de": "Gesellschaft", "en": "society", "ex": ["Det er et trygt samfunn.", "Das ist eine sichere Gesellschaft."] },
+        { "nb": "velferd", "pos": "subst", "g": "m", "forms": ["velferden", "-", "-"], "de": "Wohlfahrt, Wohlstand", "en": "welfare", "ex": ["Norge har god velferd.", "Norwegen hat einen guten Sozialstaat."] },
+        { "nb": "trygg", "pos": "adj", "forms": ["trygt", "trygge"], "de": "sicher, geborgen", "en": "safe", "ex": ["Barna føler seg trygge her.", "Die Kinder fühlen sich hier sicher."] },
+        { "nb": "rettferdig", "pos": "adj", "forms": ["rettferdig", "rettferdige"], "de": "gerecht", "en": "fair, just", "ex": ["Er skattesystemet rettferdig?", "Ist das Steuersystem gerecht?"] },
+        { "nb": "urettferdig", "pos": "adj", "forms": ["urettferdig", "urettferdige"], "de": "ungerecht", "en": "unfair", "ex": ["Det er urettferdig!", "Das ist ungerecht!"] },
+        { "nb": "sikkerhet", "pos": "subst", "g": "m", "forms": ["sikkerheten", "-", "-"], "de": "Sicherheit", "en": "security, safety", "ex": ["Sikkerheten er viktigst.", "Sicherheit geht vor."] },
+        { "nb": "frivillig", "pos": "adj", "forms": ["frivillig", "frivillige"], "de": "freiwillig, ehrenamtlich", "en": "voluntary", "ex": ["Mange gjør frivillig arbeid.", "Viele arbeiten ehrenamtlich."] },
+        { "nb": "befolkning", "pos": "subst", "g": "m", "forms": ["befolkningen", "befolkninger", "befolkningene"], "de": "Bevölkerung", "en": "population", "ex": ["Befolkningen i Norge vokser.", "Die Bevölkerung in Norwegen wächst."] },
+        { "nb": "tillit", "pos": "subst", "g": "m", "forms": ["tilliten", "-", "-"], "de": "Vertrauen", "en": "trust", "ex": ["Nordmenn har stor tillit til hverandre.", "Norweger haben großes Vertrauen zueinander."] }
+      ],
+      "sentences": [
+        { "nb": "Nordmenn har stor tillit til hverandre.", "de": "Norweger haben großes Vertrauen zueinander." },
+        { "nb": "Mange gjør frivillig arbeid.", "de": "Viele arbeiten ehrenamtlich." },
+        { "nb": "Det er urettferdig!", "de": "Das ist ungerecht!" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Å stemme i Norge",
+    "nb": [
+      "Norge er et demokrati. Hvert fjerde år velger folket hvem som skal sitte på Stortinget. Stortinget har 169 representanter fra mange forskjellige partier.",
+      "Det er også kommunestyre- og fylkestingsvalg hvert fjerde år, to år etter stortingsvalget. Da bestemmer innbyggerne hvem som skal styre kommunen og fylket.",
+      "Du trenger ikke norsk statsborgerskap for å stemme ved kommunevalget. Hvis du har bodd i Norge i minst tre år før valget, kan du stemme – også som tysk statsborger.",
+      "Valgdeltakelsen i Norge er høy. Mange mener at det henger sammen med at nordmenn har stor tillit til hverandre og til staten."
+    ],
+    "de": [
+      "Norwegen ist eine Demokratie. Alle vier Jahre wählt das Volk, wer im Storting sitzen soll. Das Storting hat 169 Abgeordnete aus vielen verschiedenen Parteien.",
+      "Alle vier Jahre gibt es auch Gemeinde- und Provinzwahlen, zwei Jahre nach der Parlamentswahl. Dann bestimmen die Einwohner, wer die Gemeinde und die Provinz regieren soll.",
+      "Für die Kommunalwahl brauchst du keine norwegische Staatsbürgerschaft. Wenn du vor der Wahl mindestens drei Jahre in Norwegen gewohnt hast, darfst du wählen – auch als deutscher Staatsbürger.",
+      "Die Wahlbeteiligung in Norwegen ist hoch. Viele meinen, das hänge damit zusammen, dass Norweger einander und dem Staat stark vertrauen."
+    ],
+    "q": [
+      { "q": "Hvor ofte er det stortingsvalg?", "a": ["Hvert fjerde år.", "Hvert år.", "Hvert andre år."] },
+      { "q": "Hvem kan stemme ved kommunevalget?", "a": ["Også utlendinger som har bodd tre år i Norge.", "Bare norske statsborgere.", "Bare folk over 30 år."] },
+      { "q": "Hva har nordmenn stor tillit til?", "a": ["Hverandre og staten.", "Bare familien.", "Sosiale medier."] }
+    ]
+  }
+}

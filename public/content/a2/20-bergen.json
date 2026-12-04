@@ -1,0 +1,124 @@
+{
+  "id": "a2-20",
+  "level": "A2",
+  "nr": 20,
+  "title": "Byen mellom de sju fjell",
+  "titleDe": "Bergen: Geschichte und Kultur",
+  "intro": "Bryggen, Hanse, Grieg – und Wörter, die Sätze verbinden: derfor, likevel, dessuten.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Konjunktion oder Adverb?",
+      "md": [
+        "**Konjunktionen** verbinden Hauptsätze – danach normale Wortstellung:",
+        "- [[og]] (und), [[men]] (aber), [[for]] (denn), [[så]] (also, deshalb)",
+        "- [[Det regnet, så vi ble hjemme.]] – Es regnete, also blieben wir zu Hause.",
+        "**Adverbien** am Satzanfang zählen als erstes Satzglied – danach kommt sofort das Verb (V2):",
+        "- [[Derfor]] **bor** [[jeg i Bergen.]] – Deshalb wohne ich in Bergen.",
+        "- [[Likevel]] **liker** [[jeg regnet.]] – Trotzdem mag ich den Regen.",
+        "- [[Dessuten]] **er** [[folk hyggelige.]] – Außerdem sind die Leute nett.",
+        "> Wie im Deutschen: „Deshalb wohne ich …“ – nicht „Deshalb ich wohne“. Englischsprachige machen hier oft Fehler, Deutschsprachige selten."
+      ]
+    },
+    {
+      "title": "Einen Text gliedern",
+      "md": [
+        "| | |",
+        "|---|---|",
+        "| zuerst – dann – schließlich | [[først]] – [[deretter]] – [[til slutt]] |",
+        "| vor allem | [[først og fremst]] |",
+        "| zum Beispiel | [[for eksempel]] (f.eks.) |",
+        "| einerseits – andererseits | [[på den ene siden]] – [[på den andre siden]] |",
+        "| also, das heißt | [[altså]] |"
+      ]
+    },
+    {
+      "title": "Bergen in Zahlen",
+      "md": [
+        "- Gegründet um **1070**, im 13. Jahrhundert zeitweise Hauptstadt Norwegens.",
+        "- Ab dem 14. Jahrhundert hatte die **Hanse** ein Kontor auf [[Bryggen]] – bis 1754. Viele Wörter im Bergensk stammen aus dem Niederdeutschen.",
+        "- Bryggen ist seit 1979 **UNESCO-Welterbe**.",
+        "- **Edvard Grieg** wurde 1843 in Bergen geboren; sein Haus [[Troldhaugen]] ist heute Museum.",
+        "- Mit knapp 300 000 Einwohnern ist Bergen die zweitgrößte Stadt Norwegens."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Die Stadt",
+      "words": [
+        { "nb": "brygge", "pos": "subst", "g": "f", "forms": ["brygga", "brygger", "bryggene"], "de": "Landungssteg, Kai (Bryggen = die Hanse-Häuser in Bergen)", "en": "wharf", "ex": ["Båten ligger ved brygga.", "Das Boot liegt am Steg."] },
+        { "nb": "havn", "pos": "subst", "g": "f", "forms": ["havna", "havner", "havnene"], "de": "Hafen", "en": "harbour", "ex": ["Cruiseskipene ligger i havna.", "Die Kreuzfahrtschiffe liegen im Hafen."] },
+        { "nb": "fisketorg", "pos": "subst", "g": "n", "forms": ["fisketorget", "fisketorg", "fisketorgene"], "de": "Fischmarkt", "en": "fish market", "ex": ["Vi kjøpte reker på fisketorget.", "Wir haben auf dem Fischmarkt Krabben gekauft."] },
+        { "nb": "bydel", "pos": "subst", "g": "m", "forms": ["bydelen", "bydeler", "bydelene"], "de": "Stadtteil", "en": "district", "ex": ["Hvilken bydel bor du i?", "In welchem Stadtteil wohnst du?"] },
+        { "nb": "smau", "pos": "subst", "g": "n", "forms": ["smauet", "smau", "smauene"], "de": "enge Gasse", "en": "alley", "note": "Typisch für Bergen: steile, schmale Gassen zwischen Holzhäusern.", "ex": ["Vi gikk gjennom de smale smauene.", "Wir gingen durch die schmalen Gassen."] },
+        { "nb": "trehus", "pos": "subst", "g": "n", "forms": ["trehuset", "trehus", "trehusene"], "de": "Holzhaus", "en": "wooden house", "ex": ["Jeg elsker de gamle trehusene.", "Ich liebe die alten Holzhäuser."] },
+        { "nb": "historie", "pos": "subst", "g": "m", "forms": ["historien", "historier", "historiene"], "de": "Geschichte", "en": "history; story", "ex": ["Bergen har en lang historie.", "Bergen hat eine lange Geschichte."] },
+        { "nb": "handel", "pos": "subst", "g": "m", "forms": ["handelen", "-", "-"], "de": "Handel", "en": "trade", "ex": ["Bryggen var sentrum for handelen.", "Bryggen war das Zentrum des Handels."] }
+      ],
+      "sentences": [
+        { "nb": "Bryggen var sentrum for handelen i middelalderen.", "de": "Bryggen war im Mittelalter das Zentrum des Handels." },
+        { "nb": "Vi kjøpte reker på fisketorget.", "de": "Wir haben auf dem Fischmarkt Krabben gekauft." },
+        { "nb": "Hvilken bydel bor du i?", "de": "In welchem Stadtteil wohnst du?" }
+      ]
+    },
+    {
+      "title": "Kultur",
+      "words": [
+        { "nb": "kunst", "pos": "subst", "g": "m", "forms": ["kunsten", "-", "-"], "de": "Kunst", "en": "art", "ex": ["KODE har mye norsk kunst.", "Im KODE gibt es viel norwegische Kunst."] },
+        { "nb": "kunstner", "pos": "subst", "g": "m", "forms": ["kunstneren", "kunstnere", "kunstnerne"], "de": "Künstler", "en": "artist", "ex": ["Mange kunstnere bor i Bergen.", "Viele Künstler wohnen in Bergen."] },
+        { "nb": "komponist", "pos": "subst", "g": "m", "forms": ["komponisten", "komponister", "komponistene"], "de": "Komponist", "en": "composer", "ex": ["Edvard Grieg er en kjent komponist.", "Edvard Grieg ist ein bekannter Komponist."] },
+        { "nb": "festival", "pos": "subst", "g": "m", "forms": ["festivalen", "festivaler", "festivalene"], "de": "Festival", "en": "festival", "ex": ["Festspillene er en stor festival hver vår.", "Die Festspiele sind jedes Frühjahr ein großes Festival."] },
+        { "nb": "kjent", "pos": "adj", "forms": ["kjent", "kjente"], "de": "bekannt", "en": "known, famous", "ex": ["Bergen er kjent for regn.", "Bergen ist für seinen Regen bekannt."] },
+        { "nb": "berømt", "pos": "adj", "forms": ["berømt", "berømte"], "de": "berühmt", "en": "famous", "ex": ["Han ble berømt over hele verden.", "Er wurde auf der ganzen Welt berühmt."] },
+        { "nb": "middelalder", "pos": "subst", "g": "m", "forms": ["middelalderen", "-", "-"], "de": "Mittelalter", "en": "Middle Ages", "ex": ["Kirken er fra middelalderen.", "Die Kirche stammt aus dem Mittelalter."] },
+        { "nb": "verdensarv", "pos": "subst", "g": "m", "forms": ["verdensarven", "-", "-"], "de": "Welterbe", "en": "world heritage", "ex": ["Bryggen er verdensarv.", "Bryggen ist Welterbe."] }
+      ],
+      "sentences": [
+        { "nb": "Edvard Grieg er en kjent komponist fra Bergen.", "de": "Edvard Grieg ist ein bekannter Komponist aus Bergen." },
+        { "nb": "Bryggen står på UNESCOs verdensarvliste.", "de": "Bryggen steht auf der Welterbeliste der UNESCO." },
+        { "nb": "Kirken er fra middelalderen.", "de": "Die Kirche stammt aus dem Mittelalter." }
+      ]
+    },
+    {
+      "title": "Sätze verbinden",
+      "words": [
+        { "nb": "derfor", "pos": "adv", "de": "deshalb, darum", "en": "therefore", "ex": ["Jeg fikk jobb her, derfor flyttet jeg.", "Ich habe hier Arbeit bekommen, deshalb bin ich umgezogen."] },
+        { "nb": "likevel", "pos": "adv", "de": "trotzdem", "en": "nevertheless", "ex": ["Det regner mye. Likevel elsker jeg Bergen.", "Es regnet viel. Trotzdem liebe ich Bergen."] },
+        { "nb": "dessuten", "pos": "adv", "de": "außerdem", "en": "besides, moreover", "ex": ["Byen er vakker, og dessuten er folk hyggelige.", "Die Stadt ist schön, und außerdem sind die Leute nett."] },
+        { "nb": "altså", "pos": "adv", "de": "also, das heißt", "en": "so, that is", "ex": ["Vi møtes altså klokka ni?", "Wir treffen uns also um neun?"] },
+        { "nb": "for eksempel", "pos": "uttr", "de": "zum Beispiel", "en": "for example", "ex": ["Bergen har mye kultur, for eksempel Festspillene.", "Bergen hat viel Kultur, zum Beispiel die Festspiele."] },
+        { "nb": "først og fremst", "pos": "uttr", "de": "vor allem, in erster Linie", "en": "first and foremost", "ex": ["De handlet først og fremst med fisk.", "Sie handelten vor allem mit Fisch."] },
+        { "nb": "til slutt", "pos": "uttr", "de": "zum Schluss, schließlich", "en": "finally", "ex": ["Til slutt vil jeg si takk.", "Zum Schluss möchte ich mich bedanken."] },
+        { "nb": "deretter", "pos": "adv", "de": "danach, anschließend", "en": "then, after that", "ex": ["Først spiste vi, deretter gikk vi på kino.", "Zuerst haben wir gegessen, danach sind wir ins Kino gegangen."] },
+        { "nb": "på den ene siden", "pos": "uttr", "de": "einerseits", "en": "on the one hand", "ex": ["På den ene siden er det dyrt, på den andre siden er det praktisk.", "Einerseits ist es teuer, andererseits ist es praktisch."] }
+      ],
+      "sentences": [
+        { "nb": "Det regner mye. Likevel elsker jeg Bergen.", "de": "Es regnet viel. Trotzdem liebe ich Bergen." },
+        { "nb": "Jeg fikk jobb her, derfor flyttet jeg.", "de": "Ich habe hier Arbeit bekommen, deshalb bin ich umgezogen." },
+        { "nb": "Det regnet, så vi ble hjemme.", "de": "Es regnete, also blieben wir zu Hause." },
+        { "nb": "Til slutt vil jeg si takk.", "de": "Zum Schluss möchte ich mich bedanken." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "En by med historie",
+    "nb": [
+      "Bergen er Norges nest største by, med knapt 300 000 innbyggere. Byen ble grunnlagt rundt år 1070, og i middelalderen var den Norges viktigste by – en tid også hovedstad.",
+      "Fra 1300-tallet hadde tyske kjøpmenn fra Hansaen et kontor på Bryggen. De handlet først og fremst med tørrfisk fra Nord-Norge og korn fra Europa. Derfor finnes det fortsatt mange tyske ord i bergensk.",
+      "I dag står Bryggen på UNESCOs verdensarvliste. Dessuten er Bergen kjent for musikk: Komponisten Edvard Grieg ble født her i 1843, og hver vår arrangeres Festspillene i Bergen.",
+      "Bergen er altså mye mer enn regn. Likevel tar de fleste bergensere med seg paraply – for sikkerhets skyld."
+    ],
+    "de": [
+      "Bergen ist Norwegens zweitgrößte Stadt mit knapp 300 000 Einwohnern. Die Stadt wurde um das Jahr 1070 gegründet, und im Mittelalter war sie Norwegens wichtigste Stadt – eine Zeit lang auch Hauptstadt.",
+      "Ab dem 14. Jahrhundert hatten deutsche Kaufleute der Hanse ein Kontor auf Bryggen. Sie handelten vor allem mit Stockfisch aus Nordnorwegen und Getreide aus Europa. Deshalb gibt es im Bergensk bis heute viele deutsche Wörter.",
+      "Heute steht Bryggen auf der Welterbeliste der UNESCO. Außerdem ist Bergen für Musik bekannt: Der Komponist Edvard Grieg wurde hier 1843 geboren, und jedes Frühjahr finden die Festspiele in Bergen statt.",
+      "Bergen ist also viel mehr als Regen. Trotzdem nehmen die meisten Bergenser einen Schirm mit – sicherheitshalber."
+    ],
+    "q": [
+      { "q": "Når ble Bergen grunnlagt?", "a": ["Rundt år 1070.", "I 1843.", "I 1814."] },
+      { "q": "Hva handlet de tyske kjøpmennene med?", "a": ["Tørrfisk og korn.", "Olje og gass.", "Bøker og musikk."] },
+      { "q": "Hvem var Edvard Grieg?", "a": ["En komponist fra Bergen.", "En tysk kjøpmann.", "En konge i middelalderen."] }
+    ]
+  }
+}

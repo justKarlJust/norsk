@@ -1,0 +1,117 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "nr": 12,
+  "title": "Matlaging",
+  "titleDe": "Kochen und Rezepte",
+  "intro": "Zutaten, Rezepte, Bergenser Fischsuppe – und jemand, etwas, niemand, nichts.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "noen, noe, ingen, ingenting",
+      "md": [
+        "| | Norwegisch | Deutsch |",
+        "|---|---|---|",
+        "| Person | [[noen]] | jemand |",
+        "| Sache | [[noe]] | etwas |",
+        "| Plural | [[noen egg]] | einige Eier |",
+        "| unzählbar | [[noe mel]] | etwas Mehl |",
+        "| verneint | [[ingen]] / [[ingenting]] | niemand, kein / nichts |",
+        "- [[Er det noen hjemme?]] – Ist jemand zu Hause?",
+        "- [[Vi har ingen egg.]] = [[Vi har ikke noen egg.]] – Wir haben keine Eier.",
+        "- Mit Hilfsverb geht nur [[ikke noe]] / [[ikke noen]]: [[Jeg har ikke spist noe.]] – nicht *Jeg har spist ingenting.*",
+        "- Außerdem: [[alle]] (alle), [[alt]] (alles), [[hver]] / [[hvert]] (jede/r, jedes), [[begge]] (beide)."
+      ]
+    },
+    {
+      "title": "Rezepte lesen",
+      "md": [
+        "Rezepte stehen im Imperativ: [[Skjær løken.]] [[Stek fisken.]] [[Bland alt sammen.]]",
+        "| Abkürzung | | Deutsch |",
+        "|---|---|---|",
+        "| dl | [[desiliter]] | 100 ml – Norweger messen viel in dl |",
+        "| ss | [[spiseskje]] | Esslöffel |",
+        "| ts | [[teskje]] | Teelöffel |",
+        "> Beim Servieren sagt man [[Vær så god!]] – ein eigenes „Guten Appetit“ gibt es nicht. Nach dem Essen: [[Takk for maten!]]"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Zutaten",
+      "words": [
+        { "nb": "mel", "pos": "subst", "g": "n", "forms": ["melet", "-", "-"], "de": "Mehl", "en": "flour", "ex": ["Vi har ikke noe mel igjen.", "Wir haben kein Mehl mehr."] },
+        { "nb": "sukker", "pos": "subst", "g": "n", "forms": ["sukkeret", "-", "-"], "de": "Zucker", "en": "sugar", "ex": ["Tar du sukker i kaffen?", "Nimmst du Zucker in den Kaffee?"] },
+        { "nb": "salt", "pos": "subst", "g": "n", "forms": ["saltet", "-", "-"], "de": "Salz", "en": "salt", "ex": ["Kan du sende saltet?", "Kannst du mir das Salz reichen?"] },
+        { "nb": "pepper", "pos": "subst", "g": "m", "forms": ["pepperen", "-", "-"], "de": "Pfeffer", "en": "pepper", "ex": ["Smak til med salt og pepper.", "Mit Salz und Pfeffer abschmecken."] },
+        { "nb": "løk", "pos": "subst", "g": "m", "forms": ["løken", "løker", "løkene"], "de": "Zwiebel", "en": "onion", "ex": ["Skjær løken i små biter.", "Schneide die Zwiebel in kleine Stücke."] },
+        { "nb": "hvitløk", "pos": "subst", "g": "m", "forms": ["hvitløken", "hvitløker", "hvitløkene"], "de": "Knoblauch", "en": "garlic", "ex": ["Kan du kjøpe hvitløk?", "Kannst du Knoblauch kaufen?"] },
+        { "nb": "fløte", "pos": "subst", "g": "m", "forms": ["fløten", "-", "-"], "de": "Sahne", "en": "cream", "ex": ["Ha i tre desiliter fløte.", "Gib drei Deziliter Sahne dazu."] },
+        { "nb": "ingrediens", "pos": "subst", "g": "m", "forms": ["ingrediensen", "ingredienser", "ingrediensene"], "de": "Zutat", "en": "ingredient", "ex": ["Hvilke ingredienser trenger vi?", "Welche Zutaten brauchen wir?"] }
+      ],
+      "sentences": [
+        { "nb": "Vi har ikke noe mel igjen.", "de": "Wir haben kein Mehl mehr." },
+        { "nb": "Kan du kjøpe løk og hvitløk?", "de": "Kannst du Zwiebeln und Knoblauch kaufen?" },
+        { "nb": "Hvilke ingredienser trenger vi?", "de": "Welche Zutaten brauchen wir?" }
+      ]
+    },
+    {
+      "title": "Kochen",
+      "words": [
+        { "nb": "oppskrift", "pos": "subst", "g": "m", "forms": ["oppskriften", "oppskrifter", "oppskriftene"], "de": "Rezept", "en": "recipe", "ex": ["Har du en god oppskrift på fiskesuppe?", "Hast du ein gutes Rezept für Fischsuppe?"] },
+        { "nb": "steke", "pos": "verb", "forms": ["steker", "stekte", "stekt"], "de": "braten", "en": "to fry, roast", "ex": ["Jeg steker fisken i smør.", "Ich brate den Fisch in Butter."] },
+        { "nb": "koke", "pos": "verb", "forms": ["koker", "kokte", "kokt"], "de": "kochen (in Wasser)", "en": "to boil", "note": "„lage mat“ = kochen (Essen zubereiten).", "ex": ["Vannet koker.", "Das Wasser kocht."] },
+        { "nb": "bake", "pos": "verb", "forms": ["baker", "bakte", "bakt"], "de": "backen", "en": "to bake", "ex": ["Vi bakte boller i går.", "Wir haben gestern Hefebrötchen gebacken."] },
+        { "nb": "skjære", "pos": "verb", "forms": ["skjærer", "skar", "skåret"], "de": "schneiden", "en": "to cut", "ex": ["Han skar brødet i skiver.", "Er schnitt das Brot in Scheiben."] },
+        { "nb": "blande", "pos": "verb", "forms": ["blander", "blandet", "blandet"], "de": "mischen, verrühren", "en": "to mix", "ex": ["Hun blandet mel og sukker i en bolle.", "Sie verrührte Mehl und Zucker in einer Schüssel."] },
+        { "nb": "ovn", "pos": "subst", "g": "m", "forms": ["ovnen", "ovner", "ovnene"], "de": "Ofen, Backofen", "en": "oven", "ex": ["Kaka står i ovnen.", "Der Kuchen ist im Ofen."] },
+        { "nb": "stekepanne", "pos": "subst", "g": "f", "forms": ["stekepanna", "stekepanner", "stekepannene"], "de": "Bratpfanne", "en": "frying pan", "ex": ["Varm opp stekepanna.", "Erhitze die Pfanne."] }
+      ],
+      "sentences": [
+        { "nb": "Skjær løken i små biter.", "de": "Schneide die Zwiebel in kleine Stücke." },
+        { "nb": "Stek fisken i fem minutter.", "de": "Brate den Fisch fünf Minuten." },
+        { "nb": "Kaka skal stå i ovnen i en time.", "de": "Der Kuchen muss eine Stunde in den Ofen." }
+      ]
+    },
+    {
+      "title": "Am Tisch",
+      "words": [
+        { "nb": "smake", "pos": "verb", "forms": ["smaker", "smakte", "smakt"], "de": "schmecken; probieren", "en": "to taste", "ex": ["Maten smaker deilig!", "Das Essen schmeckt köstlich!"] },
+        { "nb": "deilig", "pos": "adj", "forms": ["deilig", "deilige"], "de": "köstlich, herrlich", "en": "delicious, lovely", "ex": ["For en deilig kake!", "Was für ein köstlicher Kuchen!"] },
+        { "nb": "søt", "pos": "adj", "forms": ["søtt", "søte"], "de": "süß", "en": "sweet", "ex": ["Kaka er litt for søt.", "Der Kuchen ist ein bisschen zu süß."] },
+        { "nb": "noen", "pos": "pron", "de": "jemand; einige", "en": "someone; some", "ex": ["Er det noen som vil ha mer?", "Möchte jemand noch mehr?"] },
+        { "nb": "noe", "pos": "pron", "de": "etwas", "en": "something", "ex": ["Vil du ha noe å drikke?", "Möchtest du etwas trinken?"] },
+        { "nb": "ingen", "pos": "pron", "de": "niemand; kein(e)", "en": "nobody; no", "ex": ["Vi har ingen egg.", "Wir haben keine Eier."] },
+        { "nb": "ingenting", "pos": "pron", "de": "nichts", "en": "nothing", "ex": ["Det er ingenting i kjøleskapet.", "Im Kühlschrank ist nichts."] },
+        { "nb": "begge", "pos": "pron", "de": "beide", "en": "both", "ex": ["Begge barna liker fisk.", "Beide Kinder mögen Fisch."] },
+        { "nb": "forsyne seg", "pos": "verb", "forms": ["forsyner seg", "forsynte seg", "forsynt seg"], "de": "sich bedienen, zugreifen", "en": "to help oneself", "ex": ["Forsyn dere!", "Greift zu!"] }
+      ],
+      "sentences": [
+        { "nb": "Maten smaker deilig!", "de": "Das Essen schmeckt köstlich!" },
+        { "nb": "Er det noen som vil ha mer?", "de": "Möchte jemand noch mehr?" },
+        { "nb": "Jeg har ikke spist noe i dag.", "de": "Ich habe heute nichts gegessen." },
+        { "nb": "Takk for maten!", "de": "Danke für das Essen!" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Bergensk fiskesuppe",
+    "nb": [
+      "Bergensk fiskesuppe er en kjent rett fra Bergen. Suppa er hvit og kremet og smaker litt søtt og surt. Her er en enkel oppskrift til fire personer.",
+      "Du trenger: 500 g hvit fisk, 2 gulrøtter, 1 purre, 1 liter fiskekraft, 3 dl fløte, 1 ss smør, 1 ss mel, salt, pepper, litt sukker og litt eddik.",
+      "Kok fiskekraften med grønnsakene i ti minutter. Smelt smøret i en kjele, bland inn melet og ha i kraften litt etter litt. Ha i fløten.",
+      "Skjær fisken i biter og legg dem i suppa. La suppa trekke i fem minutter – den skal ikke koke. Smak til med salt, pepper, sukker og eddik. Vær så god!"
+    ],
+    "de": [
+      "Bergenser Fischsuppe ist ein bekanntes Gericht aus Bergen. Die Suppe ist weiß und cremig und schmeckt leicht süßsauer. Hier ist ein einfaches Rezept für vier Personen.",
+      "Du brauchst: 500 g weißen Fisch, 2 Karotten, 1 Lauchstange, 1 Liter Fischfond, 3 dl Sahne, 1 EL Butter, 1 EL Mehl, Salz, Pfeffer, etwas Zucker und etwas Essig.",
+      "Koche den Fischfond zehn Minuten mit dem Gemüse. Schmilz die Butter in einem Topf, rühre das Mehl ein und gieße nach und nach den Fond dazu. Gib die Sahne hinzu.",
+      "Schneide den Fisch in Stücke und lege sie in die Suppe. Lass die Suppe fünf Minuten ziehen – sie darf nicht kochen. Mit Salz, Pfeffer, Zucker und Essig abschmecken. Guten Appetit!"
+    ],
+    "q": [
+      { "q": "Hvor mange personer er oppskriften til?", "a": ["Fire.", "To.", "Seks."] },
+      { "q": "Hvor mye fløte trenger du?", "a": ["Tre desiliter.", "En liter.", "500 gram."] },
+      { "q": "Hva skal suppa ikke gjøre når fisken er i?", "a": ["Koke.", "Trekke.", "Smake søtt."] }
+    ]
+  }
+}

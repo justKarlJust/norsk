@@ -1,0 +1,115 @@
+{
+  "id": "a2-18",
+  "level": "A2",
+  "nr": 18,
+  "title": "Penger i hverdagen",
+  "titleDe": "Rechnungen, Budget, Beträge",
+  "intro": "Rechnung mit KID, Mahnung, Haushaltsbudget – und wie man Beträge, Prozent und große Zahlen sagt.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Beträge und große Zahlen",
+      "md": [
+        "| geschrieben | gesprochen |",
+        "|---|---|",
+        "| 49,90 kr | [[førtini nitti]] / [[førtini kroner og nitti øre]] |",
+        "| 15 000 | [[femten tusen]] |",
+        "| 2,5 mill. | [[to komma fem millioner]] |",
+        "| 1 000 000 000 | [[en milliard]] |",
+        "| 3,5 % | [[tre komma fem prosent]] |",
+        "- Wie im Deutschen: **Komma** bei Dezimalzahlen, Tausender mit **Leerzeichen** getrennt.",
+        "- [[en million]], [[to millioner]] – Million ist ein Substantiv, [[tusen]] und [[hundre]] nicht.",
+        "- [[prosentpoeng]] = Prozentpunkt: [[Renten steg med et halvt prosentpoeng.]]",
+        "> Die kleinste Einheit [[øre]] (1/100 Krone) gibt es nur noch auf dem Papier – Münzen unter einer Krone sind abgeschafft."
+      ]
+    },
+    {
+      "title": "Bezahlen in Norwegen",
+      "md": [
+        "- Bargeld spielt kaum eine Rolle. Man zahlt mit Karte oder mit [[Vipps]] – einer App, mit der man Geld an eine Handynummer schickt.",
+        "- [[BankID]] ist der elektronische Ausweis für Bank, Behörden und Verträge.",
+        "- Rechnungen ([[faktura]]) haben eine [[KID]]-Nummer: Sie ordnet die Zahlung automatisch zu – genau abtippen!",
+        "- Mit [[eFaktura]] und [[AvtaleGiro]] kommen und laufen Rechnungen automatisch über die Bank.",
+        "> Wer zu spät zahlt, bekommt eine [[purring]] (Mahnung) mit [[gebyr]] (Gebühr)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Rechnungen",
+      "words": [
+        { "nb": "faktura", "pos": "subst", "g": "m", "forms": ["fakturaen", "fakturaer", "fakturaene"], "de": "Rechnung (schriftlich)", "en": "invoice", "ex": ["Fakturaen kom i nettbanken.", "Die Rechnung kam ins Onlinebanking."] },
+        { "nb": "forfallsdato", "pos": "subst", "g": "m", "forms": ["forfallsdatoen", "forfallsdatoer", "forfallsdatoene"], "de": "Fälligkeitsdatum", "en": "due date", "ex": ["Husk å betale før forfallsdatoen.", "Denk daran, vor dem Fälligkeitsdatum zu zahlen."] },
+        { "nb": "beløp", "pos": "subst", "g": "n", "forms": ["beløpet", "beløp", "beløpene"], "de": "Betrag", "en": "amount", "ex": ["Beløpet er trukket fra kontoen.", "Der Betrag wurde vom Konto abgebucht."] },
+        { "nb": "purring", "pos": "subst", "g": "m", "forms": ["purringen", "purringer", "purringene"], "de": "Mahnung", "en": "payment reminder", "ex": ["Jeg fikk en purring med gebyr.", "Ich habe eine Mahnung mit Gebühr bekommen."] },
+        { "nb": "gebyr", "pos": "subst", "g": "n", "forms": ["gebyret", "gebyrer", "gebyrene"], "de": "Gebühr", "en": "fee", "ex": ["Banken tar et lite gebyr.", "Die Bank verlangt eine kleine Gebühr."] },
+        { "nb": "kvittering", "pos": "subst", "g": "m", "forms": ["kvitteringen", "kvitteringer", "kvitteringene"], "de": "Quittung, Kassenbon", "en": "receipt", "ex": ["Kan jeg få kvitteringen?", "Kann ich den Kassenbon haben?"] },
+        { "nb": "strømregning", "pos": "subst", "g": "m", "forms": ["strømregningen", "strømregninger", "strømregningene"], "de": "Stromrechnung", "en": "electricity bill", "ex": ["Strømregningen var høy i januar.", "Die Stromrechnung war im Januar hoch."] },
+        { "nb": "betaling", "pos": "subst", "g": "m", "forms": ["betalingen", "betalinger", "betalingene"], "de": "Zahlung", "en": "payment", "ex": ["Betalingen er registrert.", "Die Zahlung ist eingegangen."] }
+      ],
+      "sentences": [
+        { "nb": "Husk å betale fakturaen før forfallsdatoen.", "de": "Denk daran, die Rechnung vor dem Fälligkeitsdatum zu bezahlen." },
+        { "nb": "Jeg fikk en purring med gebyr.", "de": "Ich habe eine Mahnung mit Gebühr bekommen." },
+        { "nb": "Kan jeg få kvitteringen?", "de": "Kann ich den Kassenbon haben?" }
+      ]
+    },
+    {
+      "title": "Haushaltsbudget",
+      "words": [
+        { "nb": "budsjett", "pos": "subst", "g": "n", "forms": ["budsjettet", "budsjetter", "budsjettene"], "de": "Budget, Haushaltsplan", "en": "budget", "ex": ["Vi har laget et budsjett for neste år.", "Wir haben ein Budget für nächstes Jahr gemacht."] },
+        { "nb": "utgift", "pos": "subst", "g": "m", "forms": ["utgiften", "utgifter", "utgiftene"], "de": "Ausgabe", "en": "expense", "ex": ["Utgiftene er høyere enn inntektene.", "Die Ausgaben sind höher als die Einnahmen."] },
+        { "nb": "inntekt", "pos": "subst", "g": "m", "forms": ["inntekten", "inntekter", "inntektene"], "de": "Einkommen, Einnahme", "en": "income", "ex": ["Hva er inntekten din etter skatt?", "Wie hoch ist dein Einkommen nach Steuern?"] },
+        { "nb": "sparekonto", "pos": "subst", "g": "m", "forms": ["sparekontoen", "sparekontoer", "sparekontoene"], "de": "Sparkonto", "en": "savings account", "ex": ["Vi setter inn penger på sparekontoen hver måned.", "Wir zahlen jeden Monat Geld aufs Sparkonto ein."] },
+        { "nb": "sløse", "pos": "verb", "forms": ["sløser", "sløste", "sløst"], "de": "verschwenden", "en": "to waste", "ex": ["Han sløste bort alle pengene.", "Er hat das ganze Geld verschwendet."] },
+        { "nb": "rimelig", "pos": "adj", "forms": ["rimelig", "rimelige"], "de": "preiswert; angemessen", "en": "affordable; reasonable", "ex": ["Leiligheten er ganske rimelig.", "Die Wohnung ist recht preiswert."] },
+        { "nb": "økonomi", "pos": "subst", "g": "m", "forms": ["økonomien", "-", "-"], "de": "Wirtschaft; finanzielle Lage", "en": "economy; finances", "ex": ["Vi har god økonomi nå.", "Uns geht es finanziell jetzt gut."] },
+        { "nb": "lommebok", "pos": "subst", "g": "f", "forms": ["lommeboka", "lommebøker", "lommebøkene"], "de": "Geldbörse, Portemonnaie", "en": "wallet", "ex": ["Jeg har glemt lommeboka hjemme.", "Ich habe mein Portemonnaie zu Hause vergessen."] }
+      ],
+      "sentences": [
+        { "nb": "Vi har laget et budsjett for neste år.", "de": "Wir haben ein Budget für nächstes Jahr gemacht." },
+        { "nb": "Utgiftene er høyere enn inntektene.", "de": "Die Ausgaben sind höher als die Einnahmen." },
+        { "nb": "Jeg har glemt lommeboka hjemme.", "de": "Ich habe mein Portemonnaie zu Hause vergessen." }
+      ]
+    },
+    {
+      "title": "Zahlen und Beträge",
+      "words": [
+        { "nb": "tusen", "pos": "num", "de": "tausend", "en": "thousand", "ex": ["Det koster fem tusen kroner.", "Das kostet fünftausend Kronen."] },
+        { "nb": "million", "pos": "subst", "g": "m", "forms": ["millionen", "millioner", "millionene"], "de": "Million", "en": "million", "ex": ["Huset kostet omtrent fem millioner.", "Das Haus hat ungefähr fünf Millionen gekostet."] },
+        { "nb": "milliard", "pos": "subst", "g": "m", "forms": ["milliarden", "milliarder", "milliardene"], "de": "Milliarde", "en": "billion", "ex": ["Fondet er verdt mange milliarder.", "Der Fonds ist viele Milliarden wert."] },
+        { "id": "ore-mynt", "nb": "øre", "pos": "subst", "g": "n", "forms": ["øret", "øre", "ørene"], "de": "Öre (1/100 Krone)", "en": "øre (1/100 krone)", "ex": ["Det koster førtini kroner og nitti øre.", "Das kostet 49,90 Kronen."] },
+        { "nb": "komma", "pos": "subst", "g": "n", "forms": ["kommaet", "komma", "kommaene"], "de": "Komma", "en": "comma, decimal point", "ex": ["Renten er tre komma fem prosent.", "Der Zins beträgt 3,5 Prozent."] },
+        { "nb": "prosentpoeng", "pos": "subst", "g": "n", "forms": ["prosentpoenget", "prosentpoeng", "prosentpoengene"], "de": "Prozentpunkt", "en": "percentage point", "ex": ["Renten steg med et halvt prosentpoeng.", "Der Zins stieg um einen halben Prozentpunkt."] },
+        { "nb": "regne ut", "pos": "verb", "forms": ["regner ut", "regnet ut", "regnet ut"], "de": "ausrechnen", "en": "to calculate", "ex": ["Kan du regne ut hvor mye det blir?", "Kannst du ausrechnen, wie viel das macht?"] },
+        { "nb": "omtrent", "pos": "adv", "de": "ungefähr, etwa", "en": "about, approximately", "ex": ["Det tar omtrent en time.", "Das dauert ungefähr eine Stunde."] },
+        { "nb": "til sammen", "pos": "uttr", "de": "insgesamt, zusammen", "en": "in total", "ex": ["Til sammen blir det 1 250 kroner.", "Insgesamt macht das 1 250 Kronen."] }
+      ],
+      "sentences": [
+        { "nb": "Det koster førtini kroner og nitti øre.", "de": "Das kostet 49,90 Kronen." },
+        { "nb": "Renten steg med et halvt prosentpoeng.", "de": "Der Zins stieg um einen halben Prozentpunkt." },
+        { "nb": "Til sammen blir det 1 250 kroner.", "de": "Insgesamt macht das 1 250 Kronen." },
+        { "nb": "Huset kostet omtrent fem millioner.", "de": "Das Haus hat ungefähr fünf Millionen gekostet." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Familiens budsjett",
+    "nb": [
+      "Kari og Ole Lund har to barn og bor i et rekkehus i Åsane. Hver januar setter de seg ned og lager et budsjett for året.",
+      "Inntektene er rundt 95 000 kroner i måneden etter skatt. De største utgiftene er boliglånet, strøm, mat og barnehage. Boliglånet koster dem 22 000 kroner i måneden.",
+      "I fjor steg renten flere ganger, og strømregningen var høy om vinteren. «Vi måtte bruke mindre på restaurant og klær», sier Kari.",
+      "Nå setter de 3 000 kroner inn på sparekontoen hver måned. «Det er ikke mye, men til sammen blir det 36 000 kroner i året», sier Ole. «Pengene skal vi bruke på en ferie i Tyskland.»"
+    ],
+    "de": [
+      "Kari und Ole Lund haben zwei Kinder und wohnen in einem Reihenhaus in Åsane. Jeden Januar setzen sie sich hin und machen ein Budget fürs Jahr.",
+      "Das Einkommen liegt bei etwa 95 000 Kronen im Monat nach Steuern. Die größten Ausgaben sind der Immobilienkredit, Strom, Essen und Kindergarten. Der Kredit kostet sie 22 000 Kronen im Monat.",
+      "Letztes Jahr stieg der Zins mehrmals, und die Stromrechnung war im Winter hoch. „Wir mussten weniger für Restaurants und Kleidung ausgeben“, sagt Kari.",
+      "Jetzt zahlen sie jeden Monat 3 000 Kronen aufs Sparkonto ein. „Das ist nicht viel, aber insgesamt sind das 36 000 Kronen im Jahr“, sagt Ole. „Das Geld wollen wir für einen Urlaub in Deutschland ausgeben.“"
+    ],
+    "q": [
+      { "q": "Når lager familien budsjett?", "a": ["Hver januar.", "Hver måned.", "Om sommeren."] },
+      { "q": "Hvor mye koster boliglånet i måneden?", "a": ["22 000 kroner.", "3 000 kroner.", "95 000 kroner."] },
+      { "q": "Hva skal de bruke sparepengene på?", "a": ["En ferie i Tyskland.", "En ny bil.", "Et nytt kjøkken."] }
+    ]
+  }
+}

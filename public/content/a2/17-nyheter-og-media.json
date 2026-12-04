@@ -1,0 +1,111 @@
+{
+  "id": "a2-17",
+  "level": "A2",
+  "nr": 17,
+  "title": "Nyheter og medier",
+  "titleDe": "Nachrichten, Medien, Meinungen",
+  "intro": "Zeitung, Podcast, Quellen prüfen – und „wenn ich … hätte, würde ich …“.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Wenn … dann: real und unreal",
+      "md": [
+        "**Real** (kann passieren): [[Hvis det regner, blir vi hjemme.]] – Wenn es regnet, bleiben wir zu Hause.",
+        "**Unreal, Gegenwart** – [[hvis]] + Präteritum, [[ville]] + Infinitiv:",
+        "- [[Hvis jeg hadde mer tid, ville jeg lest mer.]] – Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+        "**Unreal, Vergangenheit** – [[hvis]] + [[hadde]] + Partizip, [[ville ha]] + Partizip:",
+        "- [[Hvis jeg hadde visst det, ville jeg ha kommet.]] – Hätte ich das gewusst, wäre ich gekommen.",
+        "- Ohne [[hvis]] mit Verb vorne, wie im Deutschen: [[Hadde jeg visst det, ville jeg kommet.]]",
+        "> Ein Konjunktiv wie „hätte, wäre, würde“ existiert nicht – Norwegisch nimmt einfach Präteritum. Gesprochen fällt [[ha]] oft weg: „ville kommet“."
+      ]
+    },
+    {
+      "title": "Wünsche und Meinungen",
+      "md": [
+        "- [[Jeg skulle ønske at det var fredag.]] – Ich wünschte, es wäre Freitag.",
+        "- [[Det hadde vært fint om du kunne komme.]] – Es wäre schön, wenn du kommen könntest.",
+        "- [[Jeg er enig med deg.]] – Ich bin deiner Meinung. · [[Jeg er uenig.]]",
+        "- [[Etter min mening …]] – Meiner Meinung nach …",
+        "> NRK ist der öffentlich-rechtliche Rundfunk. Viele Gemeinden haben eigene Lokalzeitungen – sie berichten über Schulen, Straßen und Fähren vor Ort."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Nachrichten",
+      "words": [
+        { "nb": "nyhet", "pos": "subst", "g": "m", "forms": ["nyheten", "nyheter", "nyhetene"], "de": "Neuigkeit; Plural: Nachrichten", "en": "news", "ex": ["Har du sett nyhetene i dag?", "Hast du heute die Nachrichten gesehen?"] },
+        { "nb": "avis", "pos": "subst", "g": "f", "forms": ["avisa", "aviser", "avisene"], "de": "Zeitung", "en": "newspaper", "ex": ["Jeg leser avisa på mobilen.", "Ich lese die Zeitung auf dem Handy."] },
+        { "nb": "artikkel", "pos": "subst", "g": "m", "forms": ["artikkelen", "artikler", "artiklene"], "de": "Artikel", "en": "article", "ex": ["Har du lest artikkelen om skolen?", "Hast du den Artikel über die Schule gelesen?"] },
+        { "nb": "overskrift", "pos": "subst", "g": "m", "forms": ["overskriften", "overskrifter", "overskriftene"], "de": "Überschrift, Schlagzeile", "en": "headline", "ex": ["Overskriften var helt feil.", "Die Schlagzeile war völlig falsch."] },
+        { "nb": "journalist", "pos": "subst", "g": "m", "forms": ["journalisten", "journalister", "journalistene"], "de": "Journalist", "en": "journalist", "ex": ["Journalisten ringte kommunen.", "Die Journalistin rief bei der Gemeinde an."] },
+        { "nb": "abonnement", "pos": "subst", "g": "n", "forms": ["abonnementet", "abonnementer", "abonnementene"], "de": "Abonnement", "en": "subscription", "ex": ["Vi har abonnement på lokalavisa.", "Wir haben die Lokalzeitung abonniert."] },
+        { "nb": "lokal", "pos": "adj", "forms": ["lokalt", "lokale"], "de": "lokal, örtlich", "en": "local", "ex": ["Hun leser de lokale nyhetene.", "Sie liest die lokalen Nachrichten."] },
+        { "nb": "aktuell", "pos": "adj", "forms": ["aktuelt", "aktuelle"], "de": "aktuell; relevant, infrage kommend", "en": "current; relevant", "ex": ["Det er ikke aktuelt for oss.", "Das kommt für uns nicht infrage."] }
+      ],
+      "sentences": [
+        { "nb": "Har du sett nyhetene i dag?", "de": "Hast du heute die Nachrichten gesehen?" },
+        { "nb": "Overskriften var helt feil.", "de": "Die Schlagzeile war völlig falsch." },
+        { "nb": "Vi har abonnement på lokalavisa.", "de": "Wir haben die Lokalzeitung abonniert." }
+      ]
+    },
+    {
+      "title": "Medien",
+      "words": [
+        { "nb": "radio", "pos": "subst", "g": "m", "forms": ["radioen", "radioer", "radioene"], "de": "Radio", "en": "radio", "ex": ["Jeg hører på radio i bilen.", "Ich höre im Auto Radio."] },
+        { "nb": "podkast", "pos": "subst", "g": "m", "forms": ["podkasten", "podkaster", "podkastene"], "de": "Podcast", "en": "podcast", "ex": ["Hvilken podkast hører du på?", "Welchen Podcast hörst du?"] },
+        { "nb": "sosiale medier", "pos": "uttr", "de": "soziale Medien", "en": "social media", "ex": ["Mange får nyheter fra sosiale medier.", "Viele bekommen ihre Nachrichten aus den sozialen Medien."] },
+        { "nb": "kanal", "pos": "subst", "g": "m", "forms": ["kanalen", "kanaler", "kanalene"], "de": "Sender, Kanal", "en": "channel", "ex": ["Hvilken kanal sender kampen?", "Welcher Sender überträgt das Spiel?"] },
+        { "nb": "program", "pos": "subst", "g": "n", "forms": ["programmet", "programmer", "programmene"], "de": "Sendung, Programm", "en": "programme", "ex": ["Programmet begynner klokka åtte.", "Die Sendung beginnt um acht."] },
+        { "nb": "direkte", "pos": "adv", "de": "direkt; live", "en": "directly; live", "ex": ["Kampen sendes direkte.", "Das Spiel wird live übertragen."] },
+        { "nb": "følge med", "pos": "verb", "forms": ["følger med", "fulgte med", "fulgt med"], "de": "verfolgen, auf dem Laufenden bleiben; aufpassen", "en": "to keep up, follow", "ex": ["Jeg følger med på nyhetene.", "Ich verfolge die Nachrichten."] },
+        { "nb": "kilde", "pos": "subst", "g": "m", "forms": ["kilden", "kilder", "kildene"], "de": "Quelle", "en": "source", "ex": ["Det er viktig å sjekke kilden.", "Es ist wichtig, die Quelle zu prüfen."] }
+      ],
+      "sentences": [
+        { "nb": "Kampen sendes direkte på NRK.", "de": "Das Spiel wird live auf NRK übertragen." },
+        { "nb": "Hvilken podkast hører du på?", "de": "Welchen Podcast hörst du?" },
+        { "nb": "Det er viktig å sjekke kilden.", "de": "Es ist wichtig, die Quelle zu prüfen." }
+      ]
+    },
+    {
+      "title": "Meinung und Bedingung",
+      "words": [
+        { "nb": "ønske", "pos": "verb", "forms": ["ønsker", "ønsket", "ønsket"], "de": "wünschen", "en": "to wish", "ex": ["Jeg skulle ønske at det var fredag.", "Ich wünschte, es wäre Freitag."] },
+        { "nb": "mening", "pos": "subst", "g": "m", "forms": ["meningen", "meninger", "meningene"], "de": "Meinung; Sinn", "en": "opinion; meaning", "ex": ["Hva er din mening?", "Was ist deine Meinung?"] },
+        { "nb": "enig", "pos": "adj", "forms": ["enig", "enige"], "de": "einig, einverstanden", "en": "in agreement", "ex": ["Jeg er helt enig med deg.", "Ich bin ganz deiner Meinung."] },
+        { "nb": "uenig", "pos": "adj", "forms": ["uenig", "uenige"], "de": "uneinig, anderer Meinung", "en": "in disagreement", "ex": ["Vi er uenige om det.", "Da sind wir uns nicht einig."] },
+        { "nb": "påstå", "pos": "verb", "forms": ["påstår", "påsto", "påstått"], "de": "behaupten", "en": "to claim", "ex": ["Han påstår at det er sant.", "Er behauptet, das sei wahr."] },
+        { "nb": "sannhet", "pos": "subst", "g": "m", "forms": ["sannheten", "sannheter", "sannhetene"], "de": "Wahrheit", "en": "truth", "ex": ["Fortell meg sannheten!", "Sag mir die Wahrheit!"] },
+        { "nb": "falsk", "pos": "adj", "forms": ["falskt", "falske"], "de": "falsch, gefälscht", "en": "false, fake", "ex": ["Det var en falsk nyhet.", "Das war eine Falschmeldung."] },
+        { "nb": "ellers", "pos": "adv", "de": "sonst", "en": "otherwise, else", "ex": ["Skynd deg, ellers kommer vi for sent!", "Beeil dich, sonst kommen wir zu spät!"] },
+        { "nb": "i så fall", "pos": "uttr", "de": "in dem Fall", "en": "in that case", "ex": ["I så fall blir jeg hjemme.", "In dem Fall bleibe ich zu Hause."] }
+      ],
+      "sentences": [
+        { "nb": "Hvis jeg hadde mer tid, ville jeg lest mer.", "de": "Wenn ich mehr Zeit hätte, würde ich mehr lesen." },
+        { "nb": "Hvis jeg hadde visst det, ville jeg ha kommet.", "de": "Hätte ich das gewusst, wäre ich gekommen." },
+        { "nb": "Jeg er helt enig med deg.", "de": "Ich bin ganz deiner Meinung." },
+        { "nb": "Hvis det regner, blir vi hjemme.", "de": "Wenn es regnet, bleiben wir zu Hause." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Lokalavisa",
+    "nb": [
+      "Hver morgen leser Marit lokalavisa på mobilen. Hun bor i Fjordvik, en liten bygd ved fjorden, og vil vite hva som skjer i nærheten.",
+      "I dag er overskriften: «Ny skole kan stå ferdig om tre år». Journalisten skriver at kommunen har søkt om penger fra staten. Mange foreldre er glade, men noen er uenige. De mener at den gamle skolen er god nok.",
+      "Marit leser også kommentarene under artikkelen. «Hvis kommunen hadde lyttet til oss, ville vi hatt en ny skole for lenge siden!» skriver en mann.",
+      "Marit er enig. Men hun vet også at ikke alt man leser på nettet, er sant. «Jeg sjekker alltid kilden», sier hun."
+    ],
+    "de": [
+      "Jeden Morgen liest Marit die Lokalzeitung auf dem Handy. Sie wohnt in Fjordvik, einem kleinen Dorf am Fjord, und möchte wissen, was in der Nähe passiert.",
+      "Heute lautet die Schlagzeile: „Neue Schule könnte in drei Jahren fertig sein“. Die Journalistin schreibt, dass die Gemeinde beim Staat Geld beantragt hat. Viele Eltern freuen sich, aber manche sind anderer Meinung. Sie finden, die alte Schule sei gut genug.",
+      "Marit liest auch die Kommentare unter dem Artikel. „Hätte die Gemeinde auf uns gehört, hätten wir schon längst eine neue Schule!“, schreibt ein Mann.",
+      "Marit stimmt ihm zu. Aber sie weiß auch, dass nicht alles stimmt, was man im Netz liest. „Ich prüfe immer die Quelle“, sagt sie."
+    ],
+    "q": [
+      { "q": "Hvor leser Marit avisa?", "a": ["På mobilen.", "På papir.", "På biblioteket."] },
+      { "q": "Hva handler artikkelen om?", "a": ["En ny skole.", "En ny bro.", "Et nytt hotell."] },
+      { "q": "Hva gjør Marit alltid?", "a": ["Hun sjekker kilden.", "Hun skriver kommentarer.", "Hun ringer journalisten."] }
+    ]
+  }
+}

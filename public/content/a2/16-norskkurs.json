@@ -1,0 +1,123 @@
+{
+  "id": "a2-16",
+  "level": "A2",
+  "nr": 16,
+  "title": "På norskkurs",
+  "titleDe": "Sprachkurs, Schule, Studium",
+  "intro": "Prüfungen, Schulsystem, Studium – und Verben mit fester Präposition: tenke på, glad i, redd for.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Verben und Adjektive mit fester Präposition",
+      "md": [
+        "Die Präposition muss man mitlernen – sie weicht oft vom Deutschen ab:",
+        "| Deutsch | Norwegisch |",
+        "|---|---|",
+        "| denken **an** | [[tenke på]] |",
+        "| warten **auf** | [[vente på]] |",
+        "| aufpassen **auf** | [[passe på]] |",
+        "| sich freuen **auf** | [[glede seg til]] |",
+        "| sich interessieren **für** | [[være interessert i]] |",
+        "| Angst haben **vor** | [[være redd for]] |",
+        "| gut sein **in** | [[være flink til]] |",
+        "| etwas satt haben | [[være lei av]] |",
+        "| jemanden gern haben | [[være glad i]] |",
+        "| träumen **von** | [[drømme om]] |",
+        "| teilnehmen **an** | [[delta i]] |",
+        "- Mit Verb: Präposition + [[å]] + Infinitiv: [[Jeg gleder meg til å begynne.]]",
+        "- In Fragen wandert die Präposition ans Ende: [[Hva tenker du på?]] – Woran denkst du? (wie Englisch *What are you thinking about?*)"
+      ]
+    },
+    {
+      "title": "Schule und Studium in Norwegen",
+      "md": [
+        "| Alter | Schule |",
+        "|---|---|",
+        "| 6–13 | [[barneskole]] (Klasse 1–7) |",
+        "| 13–16 | [[ungdomsskole]] (Klasse 8–10) |",
+        "| 16–19 | [[videregående skole]] |",
+        "| danach | [[universitet]] oder [[høyskole]] |",
+        "- Staatliche Hochschulen erheben keine Studiengebühren für Studierende aus dem EWR; man zahlt nur eine kleine Semestergebühr.",
+        "- Die offizielle Sprachprüfung für Erwachsene heißt [[Norskprøven]]. Viele Arbeitgeber erwarten Niveau B2."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kurs und Prüfung",
+      "words": [
+        { "nb": "kurs", "pos": "subst", "g": "n", "forms": ["kurset", "kurs", "kursene"], "de": "Kurs", "en": "course", "ex": ["Kurset begynner i august.", "Der Kurs beginnt im August."] },
+        { "nb": "eksamen", "pos": "subst", "g": "m", "forms": ["eksamenen", "eksamener", "eksamenene"], "de": "Prüfung, Examen", "en": "exam", "ex": ["Hun besto eksamen.", "Sie hat die Prüfung bestanden."] },
+        { "id": "prove-subst", "nb": "prøve", "pos": "subst", "g": "m", "forms": ["prøven", "prøver", "prøvene"], "de": "Test, Prüfung; Probe", "en": "test", "ex": ["Vi har prøve i grammatikk på fredag.", "Wir haben am Freitag einen Grammatiktest."] },
+        { "nb": "karakter", "pos": "subst", "g": "m", "forms": ["karakteren", "karakterer", "karakterene"], "de": "Note; Charakter", "en": "grade; character", "note": "In Norwegen ist 6 die beste Note, 1 die schlechteste – umgekehrt wie in Deutschland!", "ex": ["Hun fikk en god karakter.", "Sie hat eine gute Note bekommen."] },
+        { "nb": "bestå", "pos": "verb", "forms": ["består", "besto", "bestått"], "de": "bestehen", "en": "to pass", "ex": ["Jeg håper at jeg består.", "Ich hoffe, dass ich bestehe."] },
+        { "nb": "stryke", "pos": "verb", "forms": ["stryker", "strøk", "strøket"], "de": "durchfallen; bügeln; streichen", "en": "to fail; to iron", "ex": ["Han strøk på eksamen.", "Er ist durch die Prüfung gefallen."] },
+        { "nb": "øve", "pos": "verb", "forms": ["øver", "øvde", "øvd"], "de": "üben", "en": "to practise", "ex": ["Vi må øve mer på uttalen.", "Wir müssen die Aussprache mehr üben."] },
+        { "nb": "uttale", "pos": "subst", "g": "m", "forms": ["uttalen", "uttaler", "uttalene"], "de": "Aussprache", "en": "pronunciation", "ex": ["Uttalen er det vanskeligste.", "Die Aussprache ist das Schwierigste."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg går på norskkurs to kvelder i uka.", "de": "Ich gehe zwei Abende pro Woche zum Norwegischkurs." },
+        { "nb": "Hun besto eksamen med god karakter.", "de": "Sie hat die Prüfung mit einer guten Note bestanden." },
+        { "nb": "Vi må øve mer på uttalen.", "de": "Wir müssen die Aussprache mehr üben." }
+      ]
+    },
+    {
+      "title": "Schule und Studium",
+      "words": [
+        { "nb": "barneskole", "pos": "subst", "g": "m", "forms": ["barneskolen", "barneskoler", "barneskolene"], "de": "Grundschule (Klasse 1–7)", "en": "primary school", "ex": ["Barna går på barneskolen ved siden av oss.", "Die Kinder gehen auf die Grundschule neben uns."] },
+        { "nb": "ungdomsskole", "pos": "subst", "g": "m", "forms": ["ungdomsskolen", "ungdomsskoler", "ungdomsskolene"], "de": "Mittelstufe (Klasse 8–10)", "en": "lower secondary school", "ex": ["Datteren vår begynner på ungdomsskolen i høst.", "Unsere Tochter kommt im Herbst in die Mittelstufe."] },
+        { "nb": "videregående skole", "pos": "uttr", "de": "Oberstufe, weiterführende Schule (16–19)", "en": "upper secondary school", "ex": ["Han går på videregående skole i Knarvik.", "Er geht in Knarvik auf die weiterführende Schule."] },
+        { "nb": "universitet", "pos": "subst", "g": "n", "forms": ["universitetet", "universiteter", "universitetene"], "de": "Universität", "en": "university", "ex": ["Hva studerte du på universitetet?", "Was hast du an der Uni studiert?"] },
+        { "nb": "høyskole", "pos": "subst", "g": "m", "forms": ["høyskolen", "høyskoler", "høyskolene"], "de": "Hochschule, Fachhochschule", "en": "university college", "ex": ["Hun tar en bachelor på høyskolen.", "Sie macht an der Hochschule einen Bachelor."] },
+        { "nb": "fag", "pos": "subst", "g": "n", "forms": ["faget", "fag", "fagene"], "de": "Fach", "en": "subject", "ex": ["Hvilket fag liker du best?", "Welches Fach magst du am liebsten?"] },
+        { "nb": "studere", "pos": "verb", "forms": ["studerer", "studerte", "studert"], "de": "studieren", "en": "to study", "ex": ["Jeg studerte økonomi i Mannheim.", "Ich habe in Mannheim Wirtschaft studiert."] },
+        { "nb": "forelesning", "pos": "subst", "g": "m", "forms": ["forelesningen", "forelesninger", "forelesningene"], "de": "Vorlesung", "en": "lecture", "ex": ["Forelesningen begynner klokka ti.", "Die Vorlesung beginnt um zehn."] }
+      ],
+      "sentences": [
+        { "nb": "Barna går på barneskolen ved siden av oss.", "de": "Die Kinder gehen auf die Grundschule neben uns." },
+        { "nb": "Hva studerte du på universitetet?", "de": "Was hast du an der Uni studiert?" },
+        { "nb": "Matte var favorittfaget mitt.", "de": "Mathe war mein Lieblingsfach." }
+      ]
+    },
+    {
+      "title": "Mit fester Präposition",
+      "words": [
+        { "nb": "tenke", "pos": "verb", "forms": ["tenker", "tenkte", "tenkt"], "de": "denken", "en": "to think", "note": "„tenke på“ = denken an.", "ex": ["Hva tenker du på?", "Woran denkst du?"] },
+        { "nb": "interessert", "pos": "adj", "forms": ["interessert", "interesserte"], "de": "interessiert", "en": "interested", "note": "„interessert i“ = interessiert an.", "ex": ["Jeg er interessert i historie.", "Ich interessiere mich für Geschichte."] },
+        { "nb": "glad i", "pos": "uttr", "de": "gern haben, lieben", "en": "to be fond of", "ex": ["Jeg er glad i deg.", "Ich hab dich lieb."] },
+        { "nb": "redd for", "pos": "uttr", "de": "Angst haben vor", "en": "afraid of", "ex": ["Hun er redd for hunder.", "Sie hat Angst vor Hunden."] },
+        { "nb": "lei av", "pos": "uttr", "de": "etwas satt haben", "en": "tired of", "ex": ["Jeg er lei av regnet!", "Ich habe den Regen satt!"] },
+        { "nb": "passe på", "pos": "verb", "forms": ["passer på", "passet på", "passet på"], "de": "aufpassen (auf)", "en": "to look after, watch out", "ex": ["Kan du passe på barna?", "Kannst du auf die Kinder aufpassen?"] },
+        { "nb": "delta", "pos": "verb", "forms": ["deltar", "deltok", "deltatt"], "de": "teilnehmen", "en": "to take part", "note": "„delta i“ = teilnehmen an.", "ex": ["Han deltar i en språkkafé.", "Er nimmt an einem Sprachcafé teil."] },
+        { "nb": "bekymre seg", "pos": "verb", "forms": ["bekymrer seg", "bekymret seg", "bekymret seg"], "de": "sich Sorgen machen", "en": "to worry", "note": "„bekymre seg for“ = sich Sorgen machen um.", "ex": ["Du trenger ikke å bekymre deg.", "Du musst dir keine Sorgen machen."] },
+        { "nb": "drømme", "pos": "verb", "forms": ["drømmer", "drømte", "drømt"], "de": "träumen", "en": "to dream", "note": "„drømme om“ = träumen von.", "ex": ["Jeg drømmer om et hus ved sjøen.", "Ich träume von einem Haus am Meer."] }
+      ],
+      "sentences": [
+        { "nb": "Hva tenker du på?", "de": "Woran denkst du?" },
+        { "nb": "Jeg gleder meg til å begynne på kurset.", "de": "Ich freue mich darauf, mit dem Kurs anzufangen." },
+        { "nb": "Jeg er lei av regnet!", "de": "Ich habe den Regen satt!" },
+        { "nb": "Ikke bekymre deg!", "de": "Mach dir keine Sorgen!" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "På norskkurs",
+    "nb": [
+      "Ahmed kom til Norge fra Syria for to år siden. Nå går han på norskkurs i Bergen tre dager i uka. I klassen er det femten elever fra ti forskjellige land.",
+      "«Det vanskeligste er uttalen», sier Ahmed. «Og så snakker alle i Bergen dialekt! På kurset lærer vi bokmål, men på bussen hører jeg bergensk.»",
+      "Læreren deres, Ingrid, er flink til å forklare. Hun sier at elevene må snakke norsk så mye som mulig – også utenfor klassen. Derfor deltar Ahmed i en språkkafé på biblioteket hver torsdag.",
+      "Om to uker skal han ta Norskprøven. Han er litt redd for den muntlige delen, men han øver hver dag. «Jeg drømmer om å studere ingeniørfag på universitetet», forteller han."
+    ],
+    "de": [
+      "Ahmed kam vor zwei Jahren aus Syrien nach Norwegen. Jetzt besucht er an drei Tagen pro Woche einen Norwegischkurs in Bergen. In der Klasse sind fünfzehn Teilnehmer aus zehn verschiedenen Ländern.",
+      "„Das Schwierigste ist die Aussprache“, sagt Ahmed. „Und dann sprechen in Bergen alle Dialekt! Im Kurs lernen wir Bokmål, aber im Bus höre ich Bergensk.“",
+      "Ihre Lehrerin Ingrid kann gut erklären. Sie sagt, die Teilnehmer müssen so viel Norwegisch sprechen wie möglich – auch außerhalb des Unterrichts. Deshalb nimmt Ahmed jeden Donnerstag an einem Sprachcafé in der Bibliothek teil.",
+      "In zwei Wochen legt er die Norskprøve ab. Vor dem mündlichen Teil hat er ein bisschen Angst, aber er übt jeden Tag. „Ich träume davon, an der Universität Ingenieurwesen zu studieren“, erzählt er."
+    ],
+    "q": [
+      { "q": "Hva synes Ahmed er vanskeligst?", "a": ["Uttalen.", "Grammatikken.", "Å skrive."] },
+      { "q": "Hva gjør Ahmed hver torsdag?", "a": ["Han går på språkkafé.", "Han tar Norskprøven.", "Han jobber på biblioteket."] },
+      { "q": "Hva drømmer Ahmed om?", "a": ["Å studere ingeniørfag.", "Å bli lærer.", "Å flytte til Oslo."] }
+    ]
+  }
+}

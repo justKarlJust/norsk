@@ -1,0 +1,114 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "nr": 11,
+  "title": "Regnbyen",
+  "titleDe": "Wetter und Zeitangaben",
+  "intro": "Wetterbericht verstehen, Bergens Regen – und „vor“, „seit“, „in“ bei Zeitangaben.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Zeitangaben: for … siden, om, i, på",
+      "md": [
+        "| Norwegisch | Deutsch |",
+        "|---|---|",
+        "| [[for tre år siden]] | vor drei Jahren |",
+        "| [[om tre uker]] | in drei Wochen (Zukunft) |",
+        "| [[i tre timer]] | drei Stunden lang |",
+        "| [[siden mandag]] | seit Montag |",
+        "| [[ikke på tre uker]] | seit drei Wochen nicht |",
+        "- [[Det har regnet siden mandag.]] – Es regnet seit Montag. (Perfekt! Deutsch: Präsens)",
+        "- [[Det har ikke regnet på to uker.]] – Es hat seit zwei Wochen nicht geregnet.",
+        "- [[i sommer]] = diesen Sommer (vergangen **oder** kommend) · [[om sommeren]] = im Sommer, jeden Sommer.",
+        "> Falle: „in drei Wochen“ ist [[om tre uker]], nicht *i tre uker* – das hieße „drei Wochen lang“."
+      ]
+    },
+    {
+      "title": "Wetter-Ausdrücke",
+      "md": [
+        "- [[Det er pent vær.]] – Es ist schönes Wetter.",
+        "- [[Det blåser.]] – Es ist windig. · [[Det pøsregner.]] – Es schüttet.",
+        "- [[Det er fem grader.]] · [[Det er minus fem.]]",
+        "> Bergen ist für seinen Regen berühmt und heißt deshalb [[regnbyen]]. Die Norweger sagen dazu: [[Det finnes ikke dårlig vær, bare dårlige klær.]] – Es gibt kein schlechtes Wetter, nur schlechte Kleidung."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Wetterbericht",
+      "words": [
+        { "nb": "værmelding", "pos": "subst", "g": "m", "forms": ["værmeldingen", "værmeldinger", "værmeldingene"], "de": "Wetterbericht", "en": "weather forecast", "ex": ["Hva sier værmeldingen?", "Was sagt der Wetterbericht?"] },
+        { "nb": "temperatur", "pos": "subst", "g": "m", "forms": ["temperaturen", "temperaturer", "temperaturene"], "de": "Temperatur", "en": "temperature", "ex": ["Temperaturen faller i natt.", "Die Temperatur sinkt heute Nacht."] },
+        { "nb": "grad", "pos": "subst", "g": "m", "forms": ["graden", "grader", "gradene"], "de": "Grad", "en": "degree", "ex": ["Det er ti grader og overskyet.", "Es ist zehn Grad und bewölkt."] },
+        { "nb": "sky", "pos": "subst", "g": "m", "forms": ["skyen", "skyer", "skyene"], "de": "Wolke", "en": "cloud", "ex": ["Det er mørke skyer over fjellet.", "Über dem Berg sind dunkle Wolken."] },
+        { "nb": "overskyet", "pos": "adj", "forms": ["overskyet", "overskyede"], "de": "bewölkt", "en": "cloudy", "ex": ["I morgen blir det overskyet.", "Morgen wird es bewölkt."] },
+        { "nb": "tåke", "pos": "subst", "g": "f", "forms": ["tåka", "-", "-"], "de": "Nebel", "en": "fog", "ex": ["Tåka ligger over byen.", "Der Nebel liegt über der Stadt."] },
+        { "nb": "storm", "pos": "subst", "g": "m", "forms": ["stormen", "stormer", "stormene"], "de": "Sturm", "en": "storm", "ex": ["Det kommer storm i kveld.", "Heute Abend kommt ein Sturm."] },
+        { "nb": "blåse", "pos": "verb", "forms": ["blåser", "blåste", "blåst"], "de": "wehen, blasen", "en": "to blow", "note": "„Det blåser.“ = Es ist windig.", "ex": ["Det blåser mye i dag.", "Heute ist es sehr windig."] }
+      ],
+      "sentences": [
+        { "nb": "Hva sier værmeldingen?", "de": "Was sagt der Wetterbericht?" },
+        { "nb": "Det er ti grader og overskyet.", "de": "Es ist zehn Grad und bewölkt." },
+        { "nb": "Tåka ligger over byen.", "de": "Der Nebel liegt über der Stadt." }
+      ]
+    },
+    {
+      "title": "Bergen-Wetter",
+      "words": [
+        { "nb": "paraply", "pos": "subst", "g": "m", "forms": ["paraplyen", "paraplyer", "paraplyene"], "de": "Regenschirm", "en": "umbrella", "ex": ["Ta med paraply!", "Nimm einen Regenschirm mit!"] },
+        { "nb": "pøsregne", "pos": "verb", "forms": ["pøsregner", "pøsregnet", "pøsregnet"], "de": "in Strömen regnen", "en": "to pour (with rain)", "ex": ["Det pøsregnet hele dagen.", "Es hat den ganzen Tag geschüttet."] },
+        { "nb": "sludd", "pos": "subst", "g": "n", "forms": ["sluddet", "-", "-"], "de": "Schneeregen", "en": "sleet", "ex": ["Regnet ble til sludd.", "Der Regen wurde zu Schneeregen."] },
+        { "nb": "is", "pos": "subst", "g": "m", "forms": ["isen", "-", "-"], "de": "Eis", "en": "ice; ice cream", "note": "Auch: Speiseeis – „en is“.", "ex": ["Isen på vannet er tynn.", "Das Eis auf dem See ist dünn."] },
+        { "nb": "glatt", "pos": "adj", "forms": ["glatt", "glatte"], "de": "glatt, rutschig", "en": "slippery", "ex": ["Det er glatt på veiene.", "Die Straßen sind glatt."] },
+        { "nb": "pen", "pos": "adj", "forms": ["pent", "pene"], "de": "schön, hübsch", "en": "pretty, nice", "ex": ["I dag er det pent vær.", "Heute ist schönes Wetter."] },
+        { "nb": "klar", "pos": "adj", "forms": ["klart", "klare"], "de": "klar; fertig", "en": "clear; ready", "ex": ["Er du klar?", "Bist du fertig?"] },
+        { "nb": "fuktig", "pos": "adj", "forms": ["fuktig", "fuktige"], "de": "feucht", "en": "damp, humid", "ex": ["Lufta er fuktig.", "Die Luft ist feucht."] }
+      ],
+      "sentences": [
+        { "nb": "Det pøsregner – ta med paraply!", "de": "Es schüttet – nimm einen Schirm mit!" },
+        { "nb": "Det er glatt på veiene.", "de": "Die Straßen sind glatt." },
+        { "nb": "I dag er det pent vær.", "de": "Heute ist schönes Wetter." }
+      ]
+    },
+    {
+      "title": "Zeitangaben",
+      "words": [
+        { "nb": "siden", "pos": "prep", "de": "seit; da (weil)", "en": "since", "ex": ["Det har regnet siden mandag.", "Es regnet seit Montag."] },
+        { "nb": "for lenge siden", "pos": "uttr", "de": "vor langer Zeit", "en": "a long time ago", "ex": ["Det var for lenge siden.", "Das ist lange her."] },
+        { "nb": "i sommer", "pos": "uttr", "de": "diesen Sommer", "en": "this summer", "ex": ["Hva skal du gjøre i sommer?", "Was machst du diesen Sommer?"] },
+        { "nb": "om sommeren", "pos": "uttr", "de": "im Sommer (immer)", "en": "in (the) summer", "ex": ["Om sommeren er det lyst hele natta.", "Im Sommer ist es die ganze Nacht hell."] },
+        { "nb": "i løpet av", "pos": "uttr", "de": "im Laufe von, innerhalb", "en": "during, within", "ex": ["Det klarner opp i løpet av dagen.", "Im Laufe des Tages klart es auf."] },
+        { "nb": "lenge", "pos": "adv", "de": "lange", "en": "for a long time", "ex": ["Har du bodd her lenge?", "Wohnst du schon lange hier?"] },
+        { "nb": "snart", "pos": "adv", "de": "bald", "en": "soon", "ex": ["Det blir snart sommer.", "Bald ist Sommer."] },
+        { "nb": "klima", "pos": "subst", "g": "n", "forms": ["klimaet", "klima", "klimaene"], "de": "Klima", "en": "climate", "ex": ["Klimaet på Vestlandet er mildt og vått.", "Das Klima in Westnorwegen ist mild und nass."] },
+        { "nb": "årstid", "pos": "subst", "g": "m", "forms": ["årstiden", "årstider", "årstidene"], "de": "Jahreszeit", "en": "season", "ex": ["Hvilken årstid liker du best?", "Welche Jahreszeit magst du am liebsten?"] }
+      ],
+      "sentences": [
+        { "nb": "Det har regnet siden mandag.", "de": "Es regnet seit Montag." },
+        { "nb": "Det har ikke regnet på to uker.", "de": "Es hat seit zwei Wochen nicht geregnet." },
+        { "nb": "Vi flyttet hit for tre år siden.", "de": "Wir sind vor drei Jahren hierhergezogen." },
+        { "nb": "Vi drar på ferie om tre uker.", "de": "Wir fahren in drei Wochen in den Urlaub." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Regnbyen",
+    "nb": [
+      "Bergen er kjent som «regnbyen». Byen ligger mellom fjellene og havet, og skyene som kommer inn fra havet, gir mye regn.",
+      "Mange turister blir overrasket. «Regner det alltid her?» spør de. Bergenserne svarer gjerne: «Nei da, noen ganger snør det også!»",
+      "Men været skifter fort. Om morgenen kan det pøsregne, og to timer senere skinner sola over Vågen. Derfor har mange bergensere både paraply og solbriller i sekken.",
+      "Et kjent norsk ordtak sier: «Det finnes ikke dårlig vær, bare dårlige klær.» I Bergen er det i hvert fall sant: Med godt regntøy kan du gå på tur hele året."
+    ],
+    "de": [
+      "Bergen ist als „Regenstadt“ bekannt. Die Stadt liegt zwischen den Bergen und dem Meer, und die Wolken, die vom Meer hereinziehen, bringen viel Regen.",
+      "Viele Touristen sind überrascht. „Regnet es hier immer?“, fragen sie. Die Bergenser antworten gern: „Aber nein, manchmal schneit es auch!“",
+      "Aber das Wetter wechselt schnell. Morgens kann es in Strömen regnen, und zwei Stunden später scheint die Sonne über dem Vågen. Deshalb haben viele Bergenser sowohl einen Schirm als auch eine Sonnenbrille im Rucksack.",
+      "Ein bekanntes norwegisches Sprichwort sagt: „Es gibt kein schlechtes Wetter, nur schlechte Kleidung.“ In Bergen stimmt das jedenfalls: Mit guter Regenkleidung kannst du das ganze Jahr wandern gehen."
+    ],
+    "q": [
+      { "q": "Hvorfor regner det mye i Bergen?", "a": ["Skyene fra havet gir mye regn.", "Byen ligger langt nord.", "Det er alltid vinter der."] },
+      { "q": "Hva har mange bergensere i sekken?", "a": ["Paraply og solbriller.", "Sjokolade og appelsiner.", "Votter og lue."] },
+      { "q": "Hva trenger du for å gå på tur hele året?", "a": ["Godt regntøy.", "En ny bil.", "Mye penger."] }
+    ]
+  }
+}

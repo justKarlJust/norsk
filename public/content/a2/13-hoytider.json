@@ -1,0 +1,115 @@
+{
+  "id": "a2-13",
+  "level": "A2",
+  "nr": 13,
+  "title": "Høytider og tradisjoner",
+  "titleDe": "Feiertage und Datum",
+  "intro": "17. Mai, Weihnachten, Ostern – und Ordnungszahlen fürs Datum.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Ordnungszahlen und Datum",
+      "md": [
+        "| | | | |",
+        "|---|---|---|---|",
+        "| 1. [[første]] | 2. [[andre]] | 3. [[tredje]] | 4. [[fjerde]] |",
+        "| 5. [[femte]] | 6. [[sjette]] | 7. [[sjuende]] | 8. [[åttende]] |",
+        "| 9. [[niende]] | 10. [[tiende]] | 11. [[ellevte]] | 12. [[tolvte]] |",
+        "| 13. [[trettende]] | 17. [[syttende]] | 20. [[tjuende]] | 21. [[tjueførste]] |",
+        "- Ab 13 meist **-ende**: [[fjortende]], [[tjuende]], [[trettiende]].",
+        "- Datum: [[den 17. mai]] – gesprochen „den syttende mai“. Monate klein!",
+        "- [[Hvilken dato er det i dag?]] – [[Det er den tredje mars.]]",
+        "- Jahreszahlen: [[1814]] = „atten fjorten“; [[2025]] = „tjue tjuefem“ oder „to tusen og tjuefem“.",
+        "> [[andre]] heißt auch „andere“: [[de andre]] – die anderen."
+      ]
+    },
+    {
+      "title": "Feiertage in Norwegen",
+      "md": [
+        "- **17. mai** – Nationalfeiertag (Verfassung von 1814): Kinderumzug [[barnetog]], Tracht [[bunad]], Würstchen und Eis. Man gratuliert: [[Gratulerer med dagen!]]",
+        "- **Jul** – Hauptfest ist [[julaften]] (24.12.). An der Westküste isst man oft [[pinnekjøtt]] (gesalzene, getrocknete Lammrippe), im Osten eher [[ribbe]] (Schweinebauch).",
+        "- **Påske** – Ostern geht man in die Berge, isst Orangen und [[Kvikk Lunsj]] und liest Krimis ([[påskekrim]]).",
+        "- **Sankthans** (23. Juni) – Mittsommer mit Feuern ([[bål]]) am Wasser.",
+        "> Der 1. Mai ist ein gesetzlicher Feiertag ([[offentlig høytidsdag]])."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Der 17. Mai",
+      "words": [
+        { "nb": "nasjonaldag", "pos": "subst", "g": "m", "forms": ["nasjonaldagen", "nasjonaldager", "nasjonaldagene"], "de": "Nationalfeiertag", "en": "national day", "ex": ["17. mai er Norges nasjonaldag.", "Der 17. Mai ist Norwegens Nationalfeiertag."] },
+        { "nb": "grunnlov", "pos": "subst", "g": "m", "forms": ["grunnloven", "grunnlover", "grunnlovene"], "de": "Verfassung, Grundgesetz", "en": "constitution", "ex": ["Grunnloven ble skrevet i 1814.", "Die Verfassung wurde 1814 geschrieben."] },
+        { "nb": "flagg", "pos": "subst", "g": "n", "forms": ["flagget", "flagg", "flaggene"], "de": "Fahne, Flagge", "en": "flag", "ex": ["Overalt ser man norske flagg.", "Überall sieht man norwegische Fahnen."] },
+        { "nb": "bunad", "pos": "subst", "g": "m", "forms": ["bunaden", "bunader", "bunadene"], "de": "Tracht", "en": "national costume", "ex": ["Hun har på seg bunad.", "Sie trägt Tracht."] },
+        { "nb": "barnetog", "pos": "subst", "g": "n", "forms": ["barnetoget", "barnetog", "barnetogene"], "de": "Kinderumzug", "en": "children's parade", "ex": ["Barnetoget går gjennom sentrum.", "Der Kinderumzug zieht durch das Zentrum."] },
+        { "nb": "hurra", "pos": "interj", "de": "hurra", "en": "hooray", "ex": ["Hipp hipp hurra!", "Hipp, hipp, hurra!"] },
+        { "nb": "pølse", "pos": "subst", "g": "f", "forms": ["pølsa", "pølser", "pølsene"], "de": "Würstchen, Wurst", "en": "sausage, hot dog", "ex": ["Barna spiser pølser og is.", "Die Kinder essen Würstchen und Eis."] },
+        { "nb": "feiring", "pos": "subst", "g": "m", "forms": ["feiringen", "feiringer", "feiringene"], "de": "Feier", "en": "celebration", "ex": ["Feiringen varer hele dagen.", "Die Feier dauert den ganzen Tag."] }
+      ],
+      "sentences": [
+        { "nb": "Gratulerer med dagen!", "de": "Herzlichen Glückwunsch zum Feiertag!" },
+        { "nb": "Barnetoget går gjennom sentrum.", "de": "Der Kinderumzug zieht durch das Zentrum." },
+        { "nb": "Hun har på seg bunad.", "de": "Sie trägt Tracht." }
+      ]
+    },
+    {
+      "title": "Weihnachten und Ostern",
+      "words": [
+        { "nb": "julaften", "pos": "subst", "g": "m", "forms": ["julaftenen", "julaftener", "julaftenene"], "de": "Heiligabend", "en": "Christmas Eve", "ex": ["Julaften er den 24. desember.", "Heiligabend ist am 24. Dezember."] },
+        { "nb": "gave", "pos": "subst", "g": "m", "forms": ["gaven", "gaver", "gavene"], "de": "Geschenk", "en": "present, gift", "ex": ["Vi åpner gavene på julaften.", "Wir packen die Geschenke an Heiligabend aus."] },
+        { "nb": "juletre", "pos": "subst", "g": "n", "forms": ["juletreet", "juletrær", "juletrærne"], "de": "Weihnachtsbaum", "en": "Christmas tree", "ex": ["Vi pynter juletreet sammen.", "Wir schmücken den Weihnachtsbaum zusammen."] },
+        { "nb": "pinnekjøtt", "pos": "subst", "g": "n", "forms": ["pinnekjøttet", "-", "-"], "de": "gesalzene, getrocknete Lammrippe (Weihnachtsessen)", "en": "cured lamb ribs", "ex": ["På Vestlandet spiser mange pinnekjøtt til jul.", "In Westnorwegen essen viele zu Weihnachten Pinnekjøtt."] },
+        { "nb": "ribbe", "pos": "subst", "g": "f", "forms": ["ribba", "ribber", "ribbene"], "de": "Schweinerippe, Schweinebauch (Weihnachtsessen)", "en": "pork belly", "ex": ["Vi spiser ribbe på julaften.", "Wir essen an Heiligabend Schweinebauch."] },
+        { "nb": "påske", "pos": "subst", "g": "m", "forms": ["påsken", "påsker", "påskene"], "de": "Ostern", "en": "Easter", "ex": ["I påsken drar vi på fjellet.", "An Ostern fahren wir in die Berge."] },
+        { "nb": "pynte", "pos": "verb", "forms": ["pynter", "pyntet", "pyntet"], "de": "schmücken, dekorieren", "en": "to decorate", "ex": ["Barna pyntet huset til jul.", "Die Kinder haben das Haus für Weihnachten geschmückt."] },
+        { "nb": "tradisjon", "pos": "subst", "g": "m", "forms": ["tradisjonen", "tradisjoner", "tradisjonene"], "de": "Tradition", "en": "tradition", "ex": ["Det er en gammel tradisjon.", "Das ist eine alte Tradition."] }
+      ],
+      "sentences": [
+        { "nb": "Julaften er den 24. desember.", "de": "Heiligabend ist am 24. Dezember." },
+        { "nb": "På Vestlandet spiser mange pinnekjøtt til jul.", "de": "In Westnorwegen essen viele zu Weihnachten Pinnekjøtt." },
+        { "nb": "Hva fikk du til jul?", "de": "Was hast du zu Weihnachten bekommen?" }
+      ]
+    },
+    {
+      "title": "Datum",
+      "words": [
+        { "nb": "første", "pos": "num", "de": "erste(r/s)", "en": "first", "ex": ["Første mai er en fridag.", "Der erste Mai ist ein freier Tag."] },
+        { "nb": "andre", "pos": "num", "de": "zweite(r/s); andere", "en": "second; other", "ex": ["Vi bor i andre etasje.", "Wir wohnen im ersten Stock."] },
+        { "nb": "tredje", "pos": "num", "de": "dritte(r/s)", "en": "third", "ex": ["Det er den tredje mars.", "Es ist der dritte März."] },
+        { "nb": "fjerde", "pos": "num", "de": "vierte(r/s)", "en": "fourth", "ex": ["Bursdagen min er den fjerde juli.", "Mein Geburtstag ist am vierten Juli."] },
+        { "nb": "dato", "pos": "subst", "g": "m", "forms": ["datoen", "datoer", "datoene"], "de": "Datum", "en": "date", "ex": ["Hvilken dato er det i dag?", "Welches Datum ist heute?"] },
+        { "nb": "høytid", "pos": "subst", "g": "m", "forms": ["høytiden", "høytider", "høytidene"], "de": "Festzeit, hoher Feiertag", "en": "holiday season, festival", "ex": ["Jul er den største høytiden i Norge.", "Weihnachten ist das größte Fest in Norwegen."] },
+        { "nb": "fridag", "pos": "subst", "g": "m", "forms": ["fridagen", "fridager", "fridagene"], "de": "freier Tag", "en": "day off", "ex": ["I morgen har jeg fridag.", "Morgen habe ich frei."] },
+        { "nb": "helligdag", "pos": "subst", "g": "m", "forms": ["helligdagen", "helligdager", "helligdagene"], "de": "Feiertag (kirchlich, gesetzlich)", "en": "public holiday", "ex": ["Butikkene er stengt på helligdager.", "An Feiertagen sind die Geschäfte geschlossen."] },
+        { "nb": "gratulere", "pos": "verb", "forms": ["gratulerer", "gratulerte", "gratulert"], "de": "gratulieren", "en": "to congratulate", "ex": ["Gratulerer med dagen!", "Herzlichen Glückwunsch!"] }
+      ],
+      "sentences": [
+        { "nb": "Hvilken dato er det i dag?", "de": "Welches Datum ist heute?" },
+        { "nb": "Det er den tredje mars.", "de": "Es ist der dritte März." },
+        { "nb": "Første mai er en fridag.", "de": "Der erste Mai ist ein freier Tag." },
+        { "nb": "Bursdagen min er den fjerde juli.", "de": "Mein Geburtstag ist am vierten Juli." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "17. mai i Bergen",
+    "nb": [
+      "17. mai er Norges nasjonaldag. Denne dagen i 1814 ble grunnloven underskrevet på Eidsvoll.",
+      "Dagen starter tidlig. Mange har på seg bunad, og overalt ser man norske flagg. I sentrum går barnetoget med skolekorps og tusenvis av barn som roper «Hurra!».",
+      "Bergen har en egen tradisjon: buekorpsene. Det er gamle grupper for barn og ungdom som marsjerer gjennom byen med trommer og buer av tre.",
+      "Etter toget spiser man pølser og is – mye is! Om ettermiddagen er det et nytt tog for alle, og om kvelden feirer mange med familie og venner."
+    ],
+    "de": [
+      "Der 17. Mai ist Norwegens Nationalfeiertag. An diesem Tag im Jahr 1814 wurde in Eidsvoll die Verfassung unterzeichnet.",
+      "Der Tag beginnt früh. Viele tragen Tracht, und überall sieht man norwegische Fahnen. Im Zentrum zieht der Kinderumzug mit Schulkapellen und Tausenden von Kindern, die „Hurra!“ rufen.",
+      "Bergen hat eine eigene Tradition: die Buekorps. Das sind alte Gruppen für Kinder und Jugendliche, die mit Trommeln und Holzbögen durch die Stadt marschieren.",
+      "Nach dem Umzug isst man Würstchen und Eis – viel Eis! Am Nachmittag gibt es einen weiteren Umzug für alle, und abends feiern viele mit Familie und Freunden."
+    ],
+    "q": [
+      { "q": "Hva skjedde 17. mai 1814?", "a": ["Grunnloven ble underskrevet.", "Bergen ble grunnlagt.", "Det første barnetoget gikk."] },
+      { "q": "Hva er buekorps?", "a": ["Grupper for barn og ungdom som marsjerer med trommer.", "En type bunad.", "En kake man spiser på 17. mai."] },
+      { "q": "Hva spiser man etter toget?", "a": ["Pølser og is.", "Pinnekjøtt.", "Fiskesuppe."] }
+    ]
+  }
+}

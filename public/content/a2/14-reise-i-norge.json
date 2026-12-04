@@ -1,0 +1,113 @@
+{
+  "id": "a2-14",
+  "level": "A2",
+  "nr": 14,
+  "title": "Reise i Norge",
+  "titleDe": "Unterwegs in Norwegen",
+  "intro": "Hotel, Abfahrt, Umsteigen, Bergensbahn – und „sowohl … als auch“, „weder … noch“.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Zweiteilige Konjunktionen",
+      "md": [
+        "| Norwegisch | Deutsch |",
+        "|---|---|",
+        "| [[både … og]] | sowohl … als auch |",
+        "| [[enten … eller]] | entweder … oder |",
+        "| [[verken … eller]] | weder … noch |",
+        "| [[ikke bare … men også]] | nicht nur … sondern auch |",
+        "- [[Turen var både lang og fin.]]",
+        "- [[Vi kan enten ta toget eller fly.]]",
+        "- [[Jeg har verken tid eller penger.]] – Achtung: „noch“ heißt hier [[eller]]!",
+        "- [[Bergen er ikke bare vakker, men også spennende.]]"
+      ]
+    },
+    {
+      "title": "Bergensbahn und Hurtigruten",
+      "md": [
+        "- Die [[Bergensbanen]] verbindet Oslo und Bergen in etwa sieben Stunden. Höchster Bahnhof ist **Finse** (1222 m) auf der Hardangervidda.",
+        "- In **Myrdal** zweigt die [[Flåmsbana]] ab, die steil hinunter zum Aurlandsfjord fährt.",
+        "- Die [[Hurtigruten]] fährt seit 1893 die Küste entlang von Bergen bis Kirkenes – früher vor allem Post- und Versorgungsschiff, heute auch für Touristen.",
+        "> Fahrkarten für Bahn und Bus in Vestland gibt es per App; Fähren gehören in vielen Orten zum normalen Straßennetz."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Im Hotel",
+      "words": [
+        { "nb": "hotell", "pos": "subst", "g": "n", "forms": ["hotellet", "hoteller", "hotellene"], "de": "Hotel", "en": "hotel", "ex": ["Hotellet ligger ved sjøen.", "Das Hotel liegt am Meer."] },
+        { "nb": "overnatte", "pos": "verb", "forms": ["overnatter", "overnattet", "overnattet"], "de": "übernachten", "en": "to stay overnight", "ex": ["Vi overnattet på Finse.", "Wir haben in Finse übernachtet."] },
+        { "nb": "reservasjon", "pos": "subst", "g": "m", "forms": ["reservasjonen", "reservasjoner", "reservasjonene"], "de": "Reservierung", "en": "reservation", "ex": ["Jeg har en reservasjon i navnet Müller.", "Ich habe eine Reservierung auf den Namen Müller."] },
+        { "nb": "resepsjon", "pos": "subst", "g": "m", "forms": ["resepsjonen", "resepsjoner", "resepsjonene"], "de": "Rezeption, Empfang", "en": "reception", "ex": ["Spør i resepsjonen!", "Frag an der Rezeption!"] },
+        { "nb": "enkeltrom", "pos": "subst", "g": "n", "forms": ["enkeltrommet", "enkeltrom", "enkeltrommene"], "de": "Einzelzimmer", "en": "single room", "ex": ["Har dere et ledig enkeltrom?", "Habt ihr ein freies Einzelzimmer?"] },
+        { "nb": "dobbeltrom", "pos": "subst", "g": "n", "forms": ["dobbeltrommet", "dobbeltrom", "dobbeltrommene"], "de": "Doppelzimmer", "en": "double room", "ex": ["Jeg har bestilt et dobbeltrom for to netter.", "Ich habe ein Doppelzimmer für zwei Nächte gebucht."] },
+        { "nb": "sjekke inn", "pos": "verb", "forms": ["sjekker inn", "sjekket inn", "sjekket inn"], "de": "einchecken", "en": "to check in", "ex": ["Vi kan sjekke inn fra klokka tre.", "Wir können ab drei Uhr einchecken."] },
+        { "nb": "inkludert", "pos": "adj", "forms": ["inkludert", "inkluderte"], "de": "inbegriffen, inklusive", "en": "included", "ex": ["Er frokost inkludert?", "Ist das Frühstück inbegriffen?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har bestilt et dobbeltrom for to netter.", "de": "Ich habe ein Doppelzimmer für zwei Nächte gebucht." },
+        { "nb": "Er frokost inkludert?", "de": "Ist das Frühstück inbegriffen?" },
+        { "nb": "Vi kan sjekke inn fra klokka tre.", "de": "Wir können ab drei Uhr einchecken." }
+      ]
+    },
+    {
+      "title": "Abfahrt und Ankunft",
+      "words": [
+        { "nb": "avgang", "pos": "subst", "g": "m", "forms": ["avgangen", "avganger", "avgangene"], "de": "Abfahrt, Abflug", "en": "departure", "ex": ["Neste avgang er klokka 14.10.", "Die nächste Abfahrt ist um 14.10 Uhr."] },
+        { "nb": "ankomst", "pos": "subst", "g": "m", "forms": ["ankomsten", "ankomster", "ankomstene"], "de": "Ankunft", "en": "arrival", "ex": ["Ankomst Bergen klokka 22.", "Ankunft Bergen um 22 Uhr."] },
+        { "nb": "kai", "pos": "subst", "g": "m", "forms": ["kaien", "kaier", "kaiene"], "de": "Kai, Anlegestelle", "en": "quay", "ex": ["Hurtigruten går fra kaien i Bergen.", "Die Hurtigruten legt am Kai in Bergen ab."] },
+        { "nb": "perrong", "pos": "subst", "g": "m", "forms": ["perrongen", "perronger", "perrongene"], "de": "Bahnsteig", "en": "platform", "ex": ["Toget går fra perrong 3.", "Der Zug fährt von Bahnsteig 3."] },
+        { "nb": "bytte", "pos": "verb", "forms": ["bytter", "byttet", "byttet"], "de": "wechseln, tauschen; umsteigen", "en": "to change, swap", "ex": ["Du må bytte tog i Voss.", "Du musst in Voss umsteigen."] },
+        { "nb": "innstilt", "pos": "adj", "forms": ["innstilt", "innstilte"], "de": "ausgefallen, gestrichen", "en": "cancelled", "ex": ["Ferja er innstilt på grunn av været.", "Die Fähre fällt wegen des Wetters aus."] },
+        { "nb": "bagasje", "pos": "subst", "g": "m", "forms": ["bagasjen", "-", "-"], "de": "Gepäck", "en": "luggage", "ex": ["Hvor kan jeg sette bagasjen?", "Wo kann ich das Gepäck abstellen?"] },
+        { "nb": "koffert", "pos": "subst", "g": "m", "forms": ["kofferten", "kofferter", "koffertene"], "de": "Koffer", "en": "suitcase", "ex": ["Kofferten er for tung.", "Der Koffer ist zu schwer."] }
+      ],
+      "sentences": [
+        { "nb": "Toget går fra perrong 3.", "de": "Der Zug fährt von Bahnsteig 3." },
+        { "nb": "Du må bytte tog i Voss.", "de": "Du musst in Voss umsteigen." },
+        { "nb": "Ferja er innstilt på grunn av været.", "de": "Die Fähre fällt wegen des Wetters aus." }
+      ]
+    },
+    {
+      "title": "Sowohl … als auch",
+      "words": [
+        { "nb": "både", "pos": "konj", "de": "sowohl (både … og)", "en": "both (both … and)", "ex": ["Turen var både lang og fin.", "Die Tour war lang und schön zugleich."] },
+        { "nb": "enten", "pos": "konj", "de": "entweder (enten … eller)", "en": "either", "ex": ["Vi kan enten ta toget eller fly.", "Wir können entweder den Zug nehmen oder fliegen."] },
+        { "nb": "verken", "pos": "konj", "de": "weder (verken … eller)", "en": "neither", "ex": ["Jeg har verken tid eller penger.", "Ich habe weder Zeit noch Geld."] },
+        { "nb": "severdighet", "pos": "subst", "g": "m", "forms": ["severdigheten", "severdigheter", "severdighetene"], "de": "Sehenswürdigkeit", "en": "sight, attraction", "ex": ["Bryggen er den mest kjente severdigheten i Bergen.", "Bryggen ist die bekannteste Sehenswürdigkeit Bergens."] },
+        { "nb": "utenlands", "pos": "adv", "de": "im Ausland, ins Ausland", "en": "abroad", "ex": ["Vi reiser utenlands i sommer.", "Wir reisen diesen Sommer ins Ausland."] },
+        { "nb": "kyst", "pos": "subst", "g": "m", "forms": ["kysten", "kyster", "kystene"], "de": "Küste", "en": "coast", "ex": ["Vi kjørte langs kysten.", "Wir sind die Küste entlang gefahren."] },
+        { "nb": "øy", "pos": "subst", "g": "f", "forms": ["øya", "øyer", "øyene"], "de": "Insel", "en": "island", "ex": ["Askøy er en øy vest for Bergen.", "Askøy ist eine Insel westlich von Bergen."] },
+        { "nb": "opplevelse", "pos": "subst", "g": "m", "forms": ["opplevelsen", "opplevelser", "opplevelsene"], "de": "Erlebnis", "en": "experience", "ex": ["Det var en fantastisk opplevelse.", "Das war ein fantastisches Erlebnis."] },
+        { "nb": "underveis", "pos": "adv", "de": "unterwegs", "en": "on the way", "ex": ["Vi spiste underveis.", "Wir haben unterwegs gegessen."] }
+      ],
+      "sentences": [
+        { "nb": "Vi kan enten ta toget eller fly.", "de": "Wir können entweder den Zug nehmen oder fliegen." },
+        { "nb": "Jeg har verken tid eller penger.", "de": "Ich habe weder Zeit noch Geld." },
+        { "nb": "Bergen er ikke bare vakker, men også spennende.", "de": "Bergen ist nicht nur schön, sondern auch spannend." },
+        { "nb": "Det var en fantastisk opplevelse.", "de": "Das war ein fantastisches Erlebnis." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Med Bergensbanen",
+    "nb": [
+      "Bergensbanen går mellom Oslo og Bergen. Turen tar rundt sju timer, og mange mener at det er en av de vakreste togturene i verden.",
+      "Toget kjører både gjennom skog og over høyfjellet. Den høyeste stasjonen er Finse, 1222 meter over havet. Der ligger snøen ofte til langt ut på sommeren.",
+      "Lena og Jonas reiste fra Oslo klokka åtte om morgenen. De hadde verken bil eller mye bagasje – bare en koffert og en sekk hver. På Finse gikk de av toget og overnattet på hotellet der.",
+      "Neste dag tok de toget videre til Bergen. «Vi kunne enten fly eller ta toget», sier Lena. «Men toget var en mye større opplevelse!»"
+    ],
+    "de": [
+      "Die Bergensbahn verkehrt zwischen Oslo und Bergen. Die Fahrt dauert etwa sieben Stunden, und viele meinen, es sei eine der schönsten Zugfahrten der Welt.",
+      "Der Zug fährt sowohl durch Wälder als auch über das Hochgebirge. Der höchste Bahnhof ist Finse, 1222 Meter über dem Meer. Dort liegt der Schnee oft bis weit in den Sommer hinein.",
+      "Lena und Jonas fuhren um acht Uhr morgens in Oslo los. Sie hatten weder ein Auto noch viel Gepäck – nur einen Koffer und einen Rucksack pro Person. In Finse stiegen sie aus und übernachteten im Hotel dort.",
+      "Am nächsten Tag fuhren sie mit dem Zug weiter nach Bergen. „Wir hätten entweder fliegen oder den Zug nehmen können“, sagt Lena. „Aber der Zug war ein viel größeres Erlebnis!“"
+    ],
+    "q": [
+      { "q": "Hvor lang tid tar turen med Bergensbanen?", "a": ["Rundt sju timer.", "To timer.", "En hel dag og en natt."] },
+      { "q": "Hvor overnattet Lena og Jonas?", "a": ["På Finse.", "I Voss.", "På toget."] },
+      { "q": "Hvorfor tok de toget og ikke fly?", "a": ["Toget var en større opplevelse.", "Det var billigere.", "Flyet var innstilt."] }
+    ]
+  }
+}
