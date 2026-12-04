@@ -1,0 +1,66 @@
+{
+  "id": "berg-03",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "nr": 3,
+  "title": "Boken og jenten",
+  "titleDe": "Zwei Genera und andere Endungen",
+  "intro": "Bergen kennt kein Femininum – und hängt gern „sin“ an, um Besitz zu zeigen.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "Nur zwei Genera",
+      "md": [
+        "Fast alle norwegischen Dialekte haben drei Genera. **Bergen hat nur zwei**: Die Feminina werden wie Maskulina gebeugt.",
+        "| Bokmål (feminin) | Bergensk | Deutsch |",
+        "|---|---|---|",
+        "| [[ei jente – jenta]] | {{en jente – jenten}} | das Mädchen |",
+        "| [[ei avis – avisa]] | {{en avis – avisen}} | die Zeitung |",
+        "| [[ei bok – boka]] | {{en bok – boken}} | das Buch |",
+        "> Gut für dich: Diese Formen sind **auch korrektes Bokmål**. Wer „boken“ schreibt, macht nichts falsch – das ist die konservativere Variante."
+      ]
+    },
+    {
+      "title": "Besitz mit „sin“ und Straßen-Endungen",
+      "md": [
+        "- Besitz zeigt man gern mit {{sin}}: {{gutten sin bil}} = [[guttens bil]] – „dem Jungen sein Auto“, ganz wie umgangssprachlich im Deutschen.",
+        "- Im Straßen-Bergensk enden viele Plurale auf **-ar**: {{guttar}}, {{jæntar}}, {{husar}} (Bokmål: [[gutter]], [[jenter]], [[hus]]).",
+        "- Das End-r wird dabei oft „verschluckt“ – auch im Präsens: {{kastar}} klingt dann wie „kasta“.",
+        "> Im feinen Bergensk sind die Endungen wie im Bokmål. Die -ar-Formen sind laut den Quellen typisch für Straßen-Bergensk, die Schreibweisen variieren (⚠).",
+        "Quellen: Store norske leksikon, „Bergen bymål“; Wikipedia, „Bergensk dialekt“; UiB, „Talemål på nettet: Bergen“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Ohne Femininum",
+      "words": [
+        { "id": "bg-jenten", "nb": "jenten", "pos": "uttr", "de": "das Mädchen (Bokmål: jenta)", "en": "the girl", "ex": ["Jenten e seks år.", "Das Mädchen ist sechs Jahre alt."] },
+        { "id": "bg-avisen", "nb": "avisen", "pos": "uttr", "de": "die Zeitung (Bokmål: avisa)", "en": "the newspaper", "ex": ["Eg leser avisen.", "Ich lese die Zeitung."] },
+        { "id": "bg-boken", "nb": "boken", "pos": "uttr", "de": "das Buch (Bokmål: boka)", "en": "the book", "ex": ["Kor e boken?", "Wo ist das Buch?"] },
+        { "id": "bg-konen", "nb": "konen", "pos": "uttr", "de": "die Ehefrau (Bokmål: kona)", "en": "the wife", "ex": ["Konen min e fra Bergen.", "Meine Frau ist aus Bergen."] },
+        { "id": "bg-konen-sin", "nb": "konen sin bil", "pos": "uttr", "de": "das Auto der Frau (Bokmål: konas bil)", "en": "the wife's car", "ex": ["Det e konen sin bil.", "Das ist das Auto meiner Frau."] }
+      ],
+      "sentences": [
+        { "nb": "Jenten leser boken.", "de": "Das Mädchen liest das Buch." },
+        { "nb": "Ka står i avisen i dag?", "de": "Was steht heute in der Zeitung?" },
+        { "nb": "Det e gutten sin sykkel.", "de": "Das ist das Fahrrad des Jungen." }
+      ]
+    },
+    {
+      "title": "Plural auf -ar",
+      "words": [
+        { "id": "bg-guttar", "nb": "guttar", "pos": "uttr", "de": "Jungen (Bokmål: gutter)", "en": "boys", "check": true, "ex": ["Di e flinke guttar.", "Das sind tüchtige Jungs."] },
+        { "id": "bg-jaentar", "nb": "jæntar", "pos": "uttr", "de": "Mädchen, Plural (Bokmål: jenter)", "en": "girls", "check": true, "ex": ["Guttar og jæntar.", "Jungen und Mädchen."] },
+        { "id": "bg-husar", "nb": "husar", "pos": "uttr", "de": "Häuser (Bokmål: hus)", "en": "houses", "check": true, "ex": ["Det e mange gamle husar i Bergen.", "In Bergen gibt es viele alte Häuser."] },
+        { "id": "bg-gutten-sin", "nb": "gutten sin", "pos": "uttr", "de": "des Jungen, „dem Jungen sein“ (Bokmål: guttens)", "en": "the boy's", "ex": ["Det e gutten sin ball.", "Das ist der Ball des Jungen."] }
+      ],
+      "sentences": [
+        { "nb": "Kæmm sin bil e det?", "de": "Wessen Auto ist das?", "check": true },
+        { "nb": "Jæntar og guttar e i parken.", "de": "Mädchen und Jungen sind im Park.", "check": true },
+        { "nb": "Det e min mor sin bok.", "de": "Das ist das Buch meiner Mutter." }
+      ]
+    }
+  ]
+}

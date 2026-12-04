@@ -10,6 +10,7 @@ import { recordActivity } from '../core/stats';
 import { stopSpeaking } from '../core/tts';
 import { retryTask, silentVariant } from './plan';
 import { setDialectMode } from '../ui/nbtext';
+import { C } from '../core/content';
 
 export interface SessionSummary {
   tasks: number;
@@ -74,7 +75,7 @@ export async function runSession(root: HTMLElement, tasks: Task[], opts: Session
     while (queue.length) {
       let task = queue.shift()!;
       // Dialekt (Bergensk/Nynorsk): Henrik spricht Bokmål – also nichts vorlesen, keine Hörübungen
-      const dialect = !!task.item?.dialect;
+      const dialect = !!task.item?.dialect || (task.type === 'read' && !!C.lessonById.get(task.lessonId ?? '')?.dialect);
       setDialectMode(dialect);
       const audio = !store.settings.silent && !dialect;
       if (!audio && AUDIO_ONLY.includes(task.type)) {

@@ -31,10 +31,15 @@ export function mascAlt(form: string): string | null {
   return form.endsWith('a') ? form.slice(0, -1) + 'en' : null;
 }
 
+const ARTICLE_NN = { m: 'ein', f: 'ei', n: 'eit' } as const;
+const art = (w: Word) => (w.norm === 'nn' ? ARTICLE_NN : ARTICLE)[w.g!];
+/** Dialektform ohne Schriftnorm: so anzeigen, wie sie dasteht */
+const raw = (w: Word) => !!w.dialect && w.norm !== 'nn';
+
 /** Anzeige des Lemmas mit Artikel bzw. „å“ */
 export function lemmaDisplay(w: Word): string {
-  if (w.plOnly) return w.nb;
-  if (w.pos === 'subst' && w.g) return `${ARTICLE[w.g]} ${w.nb}`;
+  if (w.plOnly || raw(w)) return w.nb;
+  if (w.pos === 'subst' && w.g) return `${art(w)} ${w.nb}`;
   if (w.pos === 'verb') return `å ${w.nb}`;
   return w.nb;
 }
@@ -42,9 +47,10 @@ export function lemmaDisplay(w: Word): string {
 /** Zeile mit allen Formen, z. B. „ei jente – jenta – jenter – jentene“ */
 export function formsLine(w: Word): string {
   const f = w.forms ?? [];
+  if (raw(w)) return [w.nb, ...f].filter(has).join(' – ');
   if (w.plOnly) return [w.nb, f[2]].filter(has).join(' – ') + ' (nur Plural)';
   if (w.pos === 'subst' && w.g) {
-    const parts = [`${ARTICLE[w.g]} ${w.nb}`, f[0], f[1], f[2]].filter(has);
+    const parts = [`${art(w)} ${w.nb}`, f[0], f[1], f[2]].filter(has);
     return parts.join(' – ');
   }
   if (w.pos === 'verb') {
@@ -61,7 +67,8 @@ export function formsLine(w: Word): string {
 
 /** Hinweis bei femininen Substantiven */
 export function femNote(w: Word): string | null {
-  if (w.pos !== 'subst' || w.g !== 'f' || w.plOnly) return null;
+  // nur Bokmål erlaubt Feminina auch maskulin; Nynorsk nicht
+  if (w.pos !== 'subst' || w.g !== 'f' || w.plOnly || w.dialect || w.norm === 'nn') return null;
   const alt = w.forms?.[0] ? mascAlt(w.forms[0]) : null;
   return `auch möglich: en ${w.nb}${alt ? ` – ${alt}` : ''}`;
 }

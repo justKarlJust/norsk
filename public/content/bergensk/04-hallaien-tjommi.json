@@ -1,0 +1,60 @@
+{
+  "id": "berg-04",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "nr": 4,
+  "title": "Hallaien, tjommi!",
+  "titleDe": "Typische Bergen-Wörter",
+  "intro": "Wörter, die du nur in Bergen hörst – vom Gruß bis zur Zimtschnecke.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "Bergen-Wortschatz",
+      "md": [
+        "Bergensk hat viele eigene Wörter, viele davon aus dem Niederdeutschen – Bergen war jahrhundertelang ein Handelsplatz der Hanse (Bryggen!). Manche erkennst du als Deutscher sofort.",
+        "- Gruß: {{Hallaien!}} – Hallo! Mit {{tjommi}} (Kumpel) wurde es bei einer Umfrage von Bergens Tidende zum beliebtesten Bergen-Ausdruck.",
+        "- {{kjuagutt}} – Lausbub; heute auch Ehrentitel für einen „echten Bergenser“. Der Sprachforscher Bolstad besteht auf der Schreibweise mit kj-, nicht tj-.",
+        "- Bergen kommune pflegt eine Wörterliste mit dem Titel {{Ka betyr det for nokke?}} – „Was bedeutet das eigentlich?“. Die Schreibweise dort folgt bewusst dem Klang, nicht der Rechtschreibung.",
+        "> Bedeutungen von Dialektwörtern schwanken zwischen Quellen. Wo sie sich widersprechen, steht ⚠.",
+        "Quellen: Bergen kommune, „Ka betyr det for nokke?“; UiB, „Talemål på nettet: Bergen – ordsamling“; Bergens Tidende; Utdanning i Bergen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Leute und Alltag",
+      "words": [
+        { "id": "bg-hallaien", "nb": "hallaien", "pos": "interj", "de": "hallo, hei", "en": "hello", "ex": ["Hallaien! Kossen går det?", "Hallo! Wie geht's?"] },
+        { "id": "bg-tjommi", "nb": "tjommi", "pos": "uttr", "de": "Kumpel, guter Freund", "en": "mate, buddy", "ex": ["Han e min beste tjommi.", "Er ist mein bester Kumpel."] },
+        { "id": "bg-kjuagutt", "nb": "kjuagutt", "pos": "uttr", "de": "Lausbub; echter Bergenser", "en": "rascal; true Bergen local", "ex": ["Han e en ekte kjuagutt.", "Er ist ein echter Bergenser Junge."] },
+        { "id": "bg-boss", "nb": "boss", "pos": "uttr", "de": "Müll (Bokmål: søppel)", "en": "rubbish", "note": "Steht auch im Bokmål-Wörterbuch, ist aber typisch westnorwegisch.", "ex": ["Kan du ta ut bosset?", "Kannst du den Müll rausbringen?"] },
+        { "id": "bg-bossmann", "nb": "bossmann", "pos": "uttr", "de": "Müllmann", "en": "bin man", "ex": ["Bossmannen kommer på mandag.", "Der Müllmann kommt am Montag."] },
+        { "id": "bg-bekkalokk", "nb": "bekkalokk", "pos": "uttr", "de": "Kanaldeckel (Bokmål: kumlokk)", "en": "manhole cover", "ex": ["Pass på bekkalokket!", "Pass auf den Kanaldeckel auf!"] },
+        { "id": "bg-badik", "nb": "badik", "pos": "uttr", "de": "Badeanzug, Badehose", "en": "swimsuit", "ex": ["Husk badiken!", "Denk an die Badesachen!"] }
+      ],
+      "sentences": [
+        { "nb": "Hallaien, tjommi!", "de": "Hallo, Kumpel!" },
+        { "nb": "Kor e badiken min?", "de": "Wo sind meine Badesachen?" },
+        { "nb": "Bosset står ved døren.", "de": "Der Müll steht an der Tür." }
+      ]
+    },
+    {
+      "title": "Wie man sich fühlt",
+      "words": [
+        { "id": "bg-drole", "nb": "drøle", "pos": "uttr", "de": "trödeln, bummeln", "en": "to dawdle", "ex": ["Ikkje drøl, vi må gå!", "Trödel nicht, wir müssen los!"] },
+        { "id": "bg-lakabrant", "nb": "lakabrant", "pos": "uttr", "de": "fix und fertig, total erschöpft", "en": "exhausted", "ex": ["Etter turen e eg lakabrant.", "Nach der Tour bin ich fix und fertig."] },
+        { "id": "bg-luddi", "nb": "luddi", "pos": "uttr", "de": "witzig; pfiffig, schlau", "en": "funny; clever", "check": true, "note": "Quellen nennen „lustig“ (UiB) und „pfiffig, schlau“ (andere Listen).", "ex": ["Det va luddi!", "Das war witzig!"] },
+        { "id": "bg-belite-seg", "nb": "belite seg", "pos": "uttr", "de": "nachgeben, sich mit etwas abfinden", "en": "to give in", "ex": ["Du må bare belite deg.", "Da musst du dich halt fügen."] },
+        { "id": "bg-ufjelg", "nb": "ufjelg", "pos": "uttr", "de": "unordentlich, schlampig angezogen", "en": "untidy", "ex": ["Han e så ufjelg i dag.", "Er sieht heute so schlampig aus."] },
+        { "id": "bg-skillingsbolle", "nb": "skillingsbolle", "pos": "uttr", "de": "Bergenser Zimtschnecke", "en": "Bergen cinnamon bun", "note": "Kurz: skillingser.", "ex": ["En skillingsbolle og en kaffe, takk!", "Eine Zimtschnecke und einen Kaffee, bitte!"] },
+        { "id": "bg-min-mor-og-di", "nb": "min mor og di", "pos": "uttr", "de": "meine Eltern (und wer noch bei ihnen wohnt)", "en": "my folks", "check": true, "ex": ["Eg skal til min mor og di.", "Ich gehe zu meinen Eltern."] }
+      ],
+      "sentences": [
+        { "nb": "Ikkje drøl, bussen går no!", "de": "Trödel nicht, der Bus fährt jetzt!" },
+        { "nb": "Eg e lakabrant etter jobben.", "de": "Ich bin nach der Arbeit fix und fertig." },
+        { "nb": "Skal vi ta en skillingsbolle?", "de": "Wollen wir eine Zimtschnecke essen?" }
+      ]
+    }
+  ]
+}

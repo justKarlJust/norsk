@@ -85,7 +85,7 @@ export function lessonView(root: HTMLElement, id: string): void {
     root.append(
       card(
         h('div', { class: 'card-title' }, 'Lesetext'),
-        textCard(l.text),
+        textCard(l.text, !!l.dialect),
         h('a', { class: 'btn ghost wide', href: `#/lesen/${l.id}` }, `Lesen & ${l.text.q.length} Fragen beantworten`)
       )
     );

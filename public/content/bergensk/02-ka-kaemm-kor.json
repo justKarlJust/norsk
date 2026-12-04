@@ -1,0 +1,61 @@
+{
+  "id": "berg-02",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "nr": 2,
+  "title": "Ka, kæmm, kor?",
+  "titleDe": "Fragewörter",
+  "intro": "Aus „hv-“ wird in Bergen „k-“: die wichtigsten Fragewörter.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "hv- wird zu k-",
+      "md": [
+        "Im Straßen-Bergensk beginnen Fragewörter mit **k** statt mit **hv**:",
+        "| Bokmål | Bergensk | Deutsch |",
+        "|---|---|---|",
+        "| [[hva]] | {{ka}} | was |",
+        "| [[hvem]] | {{kæmm}} | wer |",
+        "| [[hvor]] | {{kor}} | wo, wohin |",
+        "| [[hvorfor]] | {{koffår}} | warum |",
+        "| [[hvordan]] | {{kossen}}, {{kordan}} | wie |",
+        "| [[når]] | {{korti}} | wann |",
+        "- Im feinen Bergensk fällt nur das h weg: {{vor}} (wo), {{vordan}} (wie) – ähnlich wie Ostnorwegisch, wo das h stumm ist.",
+        "- Die Wortstellung bleibt wie im Bokmål: Fragewort – Verb – Subjekt: {{Kor e du fra?}}",
+        "Quellen: Store norske leksikon, „Bergen bymål“; Wikipedia, „Bergensk dialekt“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Was, wer, wo, warum",
+      "words": [
+        { "id": "bg-ka", "nb": "ka", "pos": "pron", "de": "was (Bokmål: hva)", "en": "what", "ex": ["Ka e det?", "Was ist das?"] },
+        { "id": "bg-kaemm", "nb": "kæmm", "pos": "pron", "de": "wer (Bokmål: hvem)", "en": "who", "ex": ["Kæmm e det?", "Wer ist das?"] },
+        { "id": "bg-kor", "nb": "kor", "pos": "adv", "de": "wo, wohin (Bokmål: hvor)", "en": "where", "ex": ["Kor e du fra?", "Woher kommst du?"] },
+        { "id": "bg-koffaar", "nb": "koffår", "pos": "adv", "de": "warum (Bokmål: hvorfor)", "en": "why", "ex": ["Koffår e du her?", "Warum bist du hier?"] },
+        { "id": "bg-vor", "nb": "vor", "pos": "adv", "de": "wo, wohin – feines Bergensk (Bokmål: hvor)", "en": "where", "ex": ["Vor e banken?", "Wo ist die Bank?"] }
+      ],
+      "sentences": [
+        { "nb": "Ka gjør du i dag?", "de": "Was machst du heute?" },
+        { "nb": "Kor e tjommien din?", "de": "Wo ist dein Kumpel?", "check": true },
+        { "nb": "Kæmm e honn?", "de": "Wer ist sie?" }
+      ]
+    },
+    {
+      "title": "Wie und wann",
+      "words": [
+        { "id": "bg-kossen", "nb": "kossen", "pos": "adv", "de": "wie (Bokmål: hvordan)", "en": "how", "ex": ["Kossen går det?", "Wie geht's?"] },
+        { "id": "bg-kordan", "nb": "kordan", "pos": "adv", "de": "wie (Bokmål: hvordan)", "en": "how", "ex": ["Kordan har du det?", "Wie geht es dir?"] },
+        { "id": "bg-vordan", "nb": "vordan", "pos": "adv", "de": "wie – feines Bergensk (Bokmål: hvordan)", "en": "how", "ex": ["Vordan går det med deg?", "Wie geht es dir?"] },
+        { "id": "bg-korti", "nb": "korti", "pos": "adv", "de": "wann (Bokmål: når)", "en": "when", "note": "Auch „koti“. Wörtlich „kor tid“ – welche Zeit.", "ex": ["Korti kommer bussen?", "Wann kommt der Bus?"] }
+      ],
+      "sentences": [
+        { "nb": "Hallaien! Kossen går det?", "de": "Hallo! Wie geht's?" },
+        { "nb": "Korti kommer dåkkar?", "de": "Wann kommt ihr?" },
+        { "nb": "Ka sa du?", "de": "Was hast du gesagt?" }
+      ]
+    }
+  ]
+}

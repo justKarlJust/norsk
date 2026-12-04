@@ -53,7 +53,14 @@
       "title": "Bergensk & Vestland",
       "desc": "Bergen-Dialekt, Strilamål und Nynorsk im Alltag – verstehen, nicht nachsprechen",
       "from": "A2",
-      "lessons": []
+      "lessons": [
+        "bergensk/01-eg-e-fra-bergen.json",
+        "bergensk/02-ka-kaemm-kor.json",
+        "bergensk/03-boken-og-jenten.json",
+        "bergensk/04-hallaien-tjommi.json",
+        "bergensk/05-strilamaal-og-nynorsk.json",
+        "bergensk/06-nynorsk-i-kommunen.json"
+      ]
     }
   ]
 }

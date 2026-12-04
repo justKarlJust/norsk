@@ -129,6 +129,7 @@ function planDialectUnit(unit: Unit): Task[] {
   for (const w of sample(words, 3)) t.push({ type: 'flash-de-nb', item: w, rate: false });
   for (const s of unit.sentences) t.push({ type: 'mc-s', item: s, rate: false });
   for (const s of shuffle(unit.sentences)) t.push({ type: 'bricks', item: s, rate: true });
+  if (unit.last && C.lessonById.get(unit.lesson)?.text) t.push({ type: 'read', lessonId: unit.lesson, rate: false });
   return t;
 }
 

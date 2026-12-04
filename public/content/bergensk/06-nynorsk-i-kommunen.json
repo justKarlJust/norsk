@@ -1,0 +1,107 @@
+{
+  "id": "berg-06",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "norm": "nn",
+  "nr": 6,
+  "title": "Nynorsk i kommunen",
+  "titleDe": "Post von Kommune, Schule und Kindergarten",
+  "intro": "Die Wörter, die in Briefen und auf Webseiten der Landkommunen rund um Bergen stehen.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "Nynorsk-Endungen",
+      "md": [
+        "Die Grundwörter sind oft gleich – die **Endungen** verraten Nynorsk:",
+        "| | Bokmål | Nynorsk |",
+        "|---|---|---|",
+        "| Maskulinum | [[en lærer – lærere – lærerne]] | {{ein lærar – lærarar – lærarane}} |",
+        "| Femininum | [[ei tjeneste – tjenester – tjenestene]] | {{ei teneste – tenester – tenestene}} |",
+        "| Neutrum | [[et vedtak – vedtakene]] | {{eit vedtak – vedtaka}} |",
+        "- Maskulina: Plural meist **-ar**, bestimmt **-ane**.",
+        "- Neutra: bestimmter Plural **-a** ({{breva}} = [[brevene]]).",
+        "- Wörter auf **-ing** sind feminin, Plural **-ar**: {{ei kunngjering – kunngjeringar}}.",
+        "- Viele Verben enden im Präsens auf **-ar** statt -er: {{jobbar}}, {{kostar}}, {{opnar}}.",
+        "> Typische Briefzeilen: {{Du kan søkje om …}} (Sie können … beantragen), {{Søknadsfristen er …}} (Antragsfrist ist …), {{Med venleg helsing}} (Mit freundlichen Grüßen).",
+        "Quellen: Nynorskordboka (ordbokene.no); Språkrådet, „Nynorsk“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kindergarten und Schule",
+      "words": [
+        { "id": "nn-barnehage", "nb": "barnehage", "pos": "subst", "g": "m", "forms": ["barnehagen", "barnehagar", "barnehagane"], "de": "Kindergarten, Kita", "en": "kindergarten", "ex": ["Barnehagen opnar klokka sju.", "Der Kindergarten öffnet um sieben Uhr."] },
+        { "id": "nn-elev", "nb": "elev", "pos": "subst", "g": "m", "forms": ["eleven", "elevar", "elevane"], "de": "Schüler", "en": "pupil", "ex": ["Skulen har 200 elevar.", "Die Schule hat 200 Schüler."] },
+        { "id": "nn-laerar", "nb": "lærar", "pos": "subst", "g": "m", "forms": ["læraren", "lærarar", "lærarane"], "de": "Lehrer (Bokmål: lærer)", "en": "teacher", "ex": ["Læraren heiter Kari.", "Die Lehrerin heißt Kari."] },
+        { "id": "nn-forelder", "nb": "forelder", "pos": "subst", "g": "m", "forms": ["forelderen", "foreldre", "foreldra"], "de": "Elternteil; Plural: Eltern", "en": "parent", "note": "foreldra = die Eltern (Bokmål: foreldrene).", "ex": ["Foreldra kjem klokka fire.", "Die Eltern kommen um vier Uhr."] },
+        { "id": "nn-klasse", "nb": "klasse", "pos": "subst", "g": "m", "forms": ["klassen", "klassar", "klassane"], "de": "Klasse", "en": "class, grade", "ex": ["Ho går i tredje klasse.", "Sie geht in die dritte Klasse."] },
+        { "id": "nn-ferie", "nb": "ferie", "pos": "subst", "g": "m", "forms": ["ferien", "feriar", "feriane"], "de": "Ferien, Urlaub", "en": "holiday", "ex": ["Vi har ferie i juli.", "Wir haben im Juli Ferien."] },
+        { "id": "nn-melde", "nb": "melde", "pos": "verb", "forms": ["melder", "melde", "meldt"], "de": "melden; melde seg på = sich anmelden", "en": "to report; sign up", "ex": ["Eg vil melde meg på kurset.", "Ich möchte mich für den Kurs anmelden."] }
+      ],
+      "sentences": [
+        { "nb": "Dottera mi går i barnehagen.", "de": "Meine Tochter geht in den Kindergarten." },
+        { "nb": "Læraren er snill.", "de": "Der Lehrer ist nett." },
+        { "nb": "Elevane har ferie neste veke.", "de": "Die Schüler haben nächste Woche Ferien." }
+      ]
+    },
+    {
+      "title": "Die Kommune",
+      "words": [
+        { "id": "nn-kommune", "nb": "kommune", "pos": "subst", "g": "m", "forms": ["kommunen", "kommunar", "kommunane"], "de": "Gemeinde, Kommune", "en": "municipality", "ex": ["Kommunen har ei ny heimeside.", "Die Gemeinde hat eine neue Webseite."] },
+        { "id": "nn-innbyggjar", "nb": "innbyggjar", "pos": "subst", "g": "m", "forms": ["innbyggjaren", "innbyggjarar", "innbyggjarane"], "de": "Einwohner (Bokmål: innbygger)", "en": "inhabitant", "ex": ["Kommunen har 30 000 innbyggjarar.", "Die Gemeinde hat 30 000 Einwohner."] },
+        { "id": "nn-loyve", "nb": "løyve", "pos": "subst", "g": "n", "forms": ["løyvet", "løyve", "løyva"], "de": "Genehmigung, Erlaubnis (Bokmål: tillatelse)", "en": "permit", "note": "byggjeløyve = Baugenehmigung", "ex": ["Vi har fått løyve til å byggje.", "Wir haben die Baugenehmigung bekommen."] },
+        { "id": "nn-vedtak", "nb": "vedtak", "pos": "subst", "g": "n", "forms": ["vedtaket", "vedtak", "vedtaka"], "de": "Beschluss, Bescheid", "en": "decision", "ex": ["Vedtaket kjem i eit brev.", "Der Bescheid kommt per Brief."] },
+        { "id": "nn-teneste", "nb": "teneste", "pos": "subst", "g": "f", "forms": ["tenesta", "tenester", "tenestene"], "de": "Dienst, Dienstleistung (Bokmål: tjeneste)", "en": "service", "ex": ["Kommunen har mange tenester.", "Die Gemeinde bietet viele Dienste an."] },
+        { "id": "nn-kunngjering", "nb": "kunngjering", "pos": "subst", "g": "f", "forms": ["kunngjeringa", "kunngjeringar", "kunngjeringane"], "de": "Bekanntmachung (Bokmål: kunngjøring)", "en": "announcement", "ex": ["Les kunngjeringa på heimesida.", "Lies die Bekanntmachung auf der Webseite."] },
+        { "id": "nn-sokje", "nb": "søkje", "pos": "verb", "forms": ["søkjer", "søkte", "søkt"], "de": "beantragen, sich bewerben; suchen (Bokmål: søke)", "en": "to apply; to seek", "ex": ["Du kan søkje om plass på nett.", "Du kannst online einen Platz beantragen."] },
+        { "id": "nn-frist", "nb": "frist", "pos": "subst", "g": "m", "forms": ["fristen", "fristar", "fristane"], "de": "Frist", "en": "deadline", "ex": ["Fristen er 1. mars.", "Die Frist ist der 1. März."] }
+      ],
+      "sentences": [
+        { "nb": "Søknadsfristen er 1. mars.", "de": "Die Antragsfrist ist der 1. März." },
+        { "nb": "Kommunen har gjort eit vedtak.", "de": "Die Gemeinde hat einen Beschluss gefasst." },
+        { "nb": "Du kan søkje om plass på nett.", "de": "Du kannst online einen Platz beantragen." }
+      ]
+    },
+    {
+      "title": "Alltag auf dem Land",
+      "words": [
+        { "id": "nn-kyrkje", "nb": "kyrkje", "pos": "subst", "g": "f", "forms": ["kyrkja", "kyrkjer", "kyrkjene"], "de": "Kirche (Bokmål: kirke)", "en": "church", "ex": ["Kyrkja er veldig gammal.", "Die Kirche ist sehr alt."] },
+        { "id": "nn-bustad", "nb": "bustad", "pos": "subst", "g": "m", "forms": ["bustaden", "bustader", "bustadene"], "de": "Wohnung, Wohnsitz (Bokmål: bolig)", "en": "dwelling", "ex": ["Vi søkjer ein bustad på landet.", "Wir suchen eine Wohnung auf dem Land."] },
+        { "id": "nn-straum", "nb": "straum", "pos": "subst", "g": "m", "forms": ["straumen", "straumar", "straumane"], "de": "Strom; Strömung (Bokmål: strøm)", "en": "electricity; current", "ex": ["Straumen er dyr i vinter.", "Der Strom ist diesen Winter teuer."] },
+        { "id": "nn-kvardag", "nb": "kvardag", "pos": "subst", "g": "m", "forms": ["kvardagen", "kvardagar", "kvardagane"], "de": "Alltag; Werktag (Bokmål: hverdag)", "en": "everyday life; weekday", "ex": ["Kvardagen er travel.", "Der Alltag ist hektisch."] },
+        { "id": "nn-helsestasjon", "nb": "helsestasjon", "pos": "subst", "g": "m", "forms": ["helsestasjonen", "helsestasjonar", "helsestasjonane"], "de": "Gesundheitsstation (Vorsorge für Kinder und Schwangere)", "en": "child health clinic", "ex": ["Vi skal til helsestasjonen med babyen.", "Wir gehen mit dem Baby zur Gesundheitsstation."] },
+        { "id": "nn-veg", "nb": "veg", "pos": "subst", "g": "m", "forms": ["vegen", "vegar", "vegane"], "de": "Weg, Straße (Bokmål: vei)", "en": "road, way", "ex": ["Vegen til Bergen er lang.", "Der Weg nach Bergen ist lang."] },
+        { "id": "nn-brev", "nb": "brev", "pos": "subst", "g": "n", "forms": ["brevet", "brev", "breva"], "de": "Brief", "en": "letter", "ex": ["Eg fekk eit brev frå kommunen.", "Ich habe einen Brief von der Gemeinde bekommen."] },
+        { "id": "nn-avfall", "nb": "avfall", "pos": "subst", "g": "n", "forms": ["avfallet", "avfall", "avfalla"], "de": "Abfall, Müll", "en": "waste", "ex": ["Avfallet blir henta kvar veke.", "Der Müll wird jede Woche abgeholt."] }
+      ],
+      "sentences": [
+        { "nb": "Kyrkja ligg ved sjøen.", "de": "Die Kirche liegt am Meer." },
+        { "nb": "Vi har ikkje straum.", "de": "Wir haben keinen Strom." },
+        { "nb": "Vegen er stengd i dag.", "de": "Die Straße ist heute gesperrt." },
+        { "nb": "Avfallet blir henta på tysdag.", "de": "Der Müll wird am Dienstag abgeholt." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Vedtak om barnehageplass",
+    "nb": [
+      "Hei! Vi har fått søknaden din om plass i barnehage for dottera di, Lea.",
+      "Kommunen har gjort vedtak: Lea får plass i Solsida barnehage frå 1. august. Barnehagen er open frå klokka 07.00 til 16.30.",
+      "Du må svare på dette brevet innan 15. mai. Du kan svare på heimesida til kommunen. Har du spørsmål, kan du ringje oss.",
+      "Med venleg helsing\nBarnehagekontoret"
+    ],
+    "de": [
+      "Hallo! Wir haben deinen Antrag auf einen Kindergartenplatz für deine Tochter Lea erhalten.",
+      "Die Gemeinde hat entschieden: Lea bekommt ab dem 1. August einen Platz im Kindergarten Solsida. Der Kindergarten ist von 7.00 bis 16.30 Uhr geöffnet.",
+      "Du musst bis zum 15. Mai auf diesen Brief antworten. Du kannst auf der Webseite der Gemeinde antworten. Wenn du Fragen hast, kannst du uns anrufen.",
+      "Mit freundlichen Grüßen\nDas Kindergartenbüro"
+    ],
+    "q": [
+      { "q": "Kva har kommunen bestemt?", "a": ["Lea får plass i barnehagen.", "Lea må vente eitt år.", "Lea skal byrje på skulen."] },
+      { "q": "Kva tid må du svare på brevet?", "a": ["Innan 15. mai.", "Innan 1. august.", "Innan klokka 07.00."] },
+      { "q": "Når stengjer barnehagen?", "a": ["Klokka 16.30.", "Klokka 07.00.", "Klokka 15.00."] }
+    ]
+  }
+}

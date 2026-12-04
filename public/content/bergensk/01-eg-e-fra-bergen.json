@@ -1,0 +1,70 @@
+{
+  "id": "berg-01",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "nr": 1,
+  "title": "Eg e fra Bergen",
+  "titleDe": "Klang und Pronomen",
+  "intro": "Wie Bergen klingt und wie Bergenser „ich“, „ihr“ und „nicht“ sagen.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "So klingt Bergen",
+      "md": [
+        "Bergensk ist der Dialekt der Stadt Bergen. Dialekt wird nicht nach Regeln geschrieben – die Schreibweisen hier folgen dem Klang und können anderswo abweichen.",
+        "- **Skarre-R:** Das r entsteht hinten im Rachen – genau wie im Deutschen! Ostnorwegisch (wie die App-Stimme) rollt dagegen die Zungenspitze.",
+        "- Deshalb verschmilzt r nicht mit dem folgenden Laut: In Oslo klingen [[bjørn]], [[hurtig]], [[torsk]] mit einem besonderen „r+n/t/s“-Laut, in Bergen hört man r und den Konsonanten getrennt.",
+        "- {{e}} statt [[er]]: {{Eg e fra Bergen.}} = [[Jeg er fra Bergen.]]",
+        "- Es gibt ein „feines“ Bergensk (*penbergensk*, nah am Bokmål) und ein „Straßen-Bergensk“ (*gatebergensk*) – mehr dazu in Einheit 2.",
+        "> Die App-Stimme spricht Ostnorwegisch, deshalb wird hier nichts vorgelesen. Echtes Bergensk hörst du z. B. bei NRK Vestland (Radio, TV, Podcasts)."
+      ]
+    },
+    {
+      "title": "Pronomen",
+      "md": [
+        "| Bokmål | Bergensk | Deutsch |",
+        "|---|---|---|",
+        "| [[jeg]] | {{eg}} | ich |",
+        "| [[hun]] | {{honn}} | sie (Singular) |",
+        "| [[dere]] | {{dåkkar}} | ihr, euch |",
+        "| [[de]] | {{di}} | sie (Plural) |",
+        "- Die übrigen klingen fast wie im Bokmål: {{meg}}, {{du}}, {{deg}}, {{vi}}, {{oss}}.",
+        "- „nicht“: {{ikke}} im feinen, {{ikkje}} (gesprochen etwa „isje“) im Straßen-Bergensk.",
+        "> Bergenser Selbstironie: {{Eg e'kje fra Norge, eg e fra Bergen!}} – Ich bin nicht aus Norwegen, ich bin aus Bergen!",
+        "Quellen: Store norske leksikon, „Bergen bymål“; Wikipedia, „Bergensk dialekt“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Ich, sie, ihr",
+      "words": [
+        { "id": "bg-eg", "nb": "eg", "pos": "pron", "de": "ich (Bokmål: jeg)", "en": "I", "ex": ["Eg e fra Bergen.", "Ich bin aus Bergen."] },
+        { "id": "bg-e", "nb": "e", "pos": "uttr", "de": "bin, bist, ist, sind (Bokmål: er)", "en": "am, is, are", "note": "Präsens von „være“ – wie im Bokmål für alle Personen gleich.", "ex": ["Det e fint i dag.", "Heute ist es schön."] },
+        { "id": "bg-honn", "nb": "honn", "pos": "pron", "de": "sie, Singular (Bokmål: hun)", "en": "she", "ex": ["Honn e fra Bergen.", "Sie ist aus Bergen."] },
+        { "id": "bg-daakkar", "nb": "dåkkar", "pos": "pron", "de": "ihr, euch (Bokmål: dere)", "en": "you (plural)", "ex": ["E dåkkar fra Tyskland?", "Seid ihr aus Deutschland?"] },
+        { "id": "bg-di", "nb": "di", "pos": "pron", "de": "sie, Plural (Bokmål: de)", "en": "they", "note": "Klingt wie das ostnorwegische „de“, das ebenfalls „di“ gesprochen wird.", "ex": ["Di e hjemme.", "Sie sind zu Hause."] }
+      ],
+      "sentences": [
+        { "nb": "Eg e fra Tyskland, men eg bor i Bergen.", "de": "Ich bin aus Deutschland, aber ich wohne in Bergen." },
+        { "nb": "Honn e min tjommi.", "de": "Sie ist meine Freundin.", "check": true },
+        { "nb": "E dåkkar sultne?", "de": "Habt ihr Hunger?" }
+      ]
+    },
+    {
+      "title": "Fein oder Straße",
+      "words": [
+        { "id": "bg-ikkje", "nb": "ikkje", "pos": "adv", "de": "nicht (Bokmål: ikke)", "en": "not", "note": "Straßen-Bergensk, gesprochen etwa „isje“. Feines Bergensk: ikke.", "ex": ["Eg e ikkje sulten.", "Ich habe keinen Hunger."] },
+        { "id": "bg-daa", "nb": "då", "pos": "adv", "de": "da, dann (Bokmål: da)", "en": "then", "note": "Straßen-Bergensk; fein: da.", "ex": ["Ha det bra, då!", "Mach's gut dann!"] },
+        { "id": "bg-no", "nb": "no", "pos": "adv", "de": "jetzt (Bokmål: nå)", "en": "now", "note": "Straßen-Bergensk; fein: nå.", "ex": ["Eg må gå no.", "Ich muss jetzt gehen."] },
+        { "id": "bg-ekje", "nb": "e'kje", "pos": "uttr", "de": "bin/ist nicht (Bokmål: er ikke)", "en": "am/is not", "check": true, "ex": ["Eg e'kje fra Norge, eg e fra Bergen!", "Ich bin nicht aus Norwegen, ich bin aus Bergen!"] }
+      ],
+      "sentences": [
+        { "nb": "Det e ikkje kaldt i dag.", "de": "Heute ist es nicht kalt." },
+        { "nb": "Eg e'kje fra Norge, eg e fra Bergen!", "de": "Ich bin nicht aus Norwegen, ich bin aus Bergen!" },
+        { "nb": "Vi må gå no.", "de": "Wir müssen jetzt gehen." }
+      ]
+    }
+  ]
+}

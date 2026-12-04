@@ -1,0 +1,105 @@
+{
+  "id": "berg-05",
+  "level": "A2",
+  "module": "bergensk",
+  "dialect": true,
+  "norm": "nn",
+  "nr": 5,
+  "title": "Strilamål og nynorsk",
+  "titleDe": "Das Umland und die zweite Schriftsprache",
+  "intro": "Rund um Bergen spricht man Strilamål – und Briefe von Kommune und Schule kommen auf Nynorsk.",
+  "grammarAt": 0,
+  "grammar": [
+    {
+      "title": "Nynorsk – die zweite Schriftsprache",
+      "md": [
+        "Norwegen hat zwei gleichberechtigte Schriftsprachen: **Bokmål** und **Nynorsk**. Nynorsk wurde im 19. Jahrhundert von Ivar Aasen aus den Dialekten aufgebaut – vor allem aus den westnorwegischen.",
+        "- In Vestland haben **41 von 43 Kommunen** Nynorsk als Amtssprache. Nur **Bergen** und **Askøy** sind sprachneutral.",
+        "- Wer im Umland wohnt (z. B. Alver, Øygarden, Osterøy), bekommt Post von Kommune, Schule und Kindergarten deshalb auf Nynorsk.",
+        "| Bokmål | Nynorsk | Deutsch |",
+        "|---|---|---|",
+        "| [[jeg]] | {{eg}} | ich |",
+        "| [[ikke]] | {{ikkje}} | nicht |",
+        "| [[hun]] | {{ho}} | sie (Sg.) |",
+        "| [[de]] | {{dei}} | sie (Pl.) |",
+        "| [[nå]] | {{no}} | jetzt |",
+        "| [[Norge]] | {{Noreg}} | Norwegen |",
+        "> {{eg}}, {{ikkje}} und {{no}} kennst du schon aus Bergen – Nynorsk und Westdialekte liegen nah beieinander.",
+        "- Unbestimmter Artikel: {{ein}} (m), {{ei}} (f), {{eit}} (n) – statt [[en]], [[ei]], [[et]].",
+        "- Fragewörter beginnen mit **kv-**: {{kva}}, {{kvar}}, {{kven}}, {{kvifor}}, {{korleis}}, {{kva tid}}.",
+        "Quellen: Store norske leksikon, „nynorsk“ und „Alver“; Lovdata, Forskrift om målvedtak i kommunar og fylkeskommunar (FOR-2019-12-20-2114)."
+      ]
+    },
+    {
+      "title": "Strilamål",
+      "md": [
+        "**Stril** ist der traditionelle Bergenser Name für die Leute aus dem Umland, ihr Dialekt heißt **strilamål**. Gesprochen wird er in Nord- und Midhordland – genau die ländliche Gegend rund um Bergen.",
+        "- Infinitiv auf **-a**: {{å kasta}}, {{å vera}} (Bokmål: [[å kaste]], [[å være]]).",
+        "- {{ikkje}} wie im Nynorsk, und das **Skarre-R** wie in Bergen.",
+        "- **ll → dl**: {{adle}} statt [[alle]].",
+        "- **nn → dn**: {{madn}} statt [[mann]].",
+        "> Strilamål ist näher am Nynorsk als das Bergensk der Stadt. Die Schreibweisen der Dialektbeispiele folgen dem Klang und können abweichen (⚠).",
+        "Quellen: Nynorsk-Wikipedia, „Strilemål“; Store norske leksikon, „stril“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Fragewörter und Pronomen",
+      "words": [
+        { "id": "nn-kva", "nb": "kva", "pos": "pron", "de": "was (Bokmål: hva)", "en": "what", "ex": ["Kva heiter du?", "Wie heißt du?"] },
+        { "id": "nn-kvar", "nb": "kvar", "pos": "adv", "de": "wo, wohin (Bokmål: hvor)", "en": "where", "note": "Heißt auch „jeder“: kvar dag = jeden Tag. Bergensk: kor.", "ex": ["Kvar bur du?", "Wo wohnst du?"] },
+        { "id": "nn-korleis", "nb": "korleis", "pos": "adv", "de": "wie (Bokmål: hvordan)", "en": "how", "ex": ["Korleis har du det?", "Wie geht es dir?"] },
+        { "id": "nn-kven", "nb": "kven", "pos": "pron", "de": "wer (Bokmål: hvem)", "en": "who", "ex": ["Kven er det?", "Wer ist das?"] },
+        { "id": "nn-kvifor", "nb": "kvifor", "pos": "adv", "de": "warum (Bokmål: hvorfor)", "en": "why", "ex": ["Kvifor er du her?", "Warum bist du hier?"] },
+        { "id": "nn-kva-tid", "nb": "kva tid", "pos": "uttr", "de": "wann (Bokmål: når)", "en": "when", "note": "„når“ gibt es im Nynorsk auch.", "ex": ["Kva tid går bussen?", "Wann fährt der Bus?"] },
+        { "id": "nn-ho", "nb": "ho", "pos": "pron", "de": "sie, Singular (Bokmål: hun)", "en": "she", "ex": ["Ho bur i Bergen.", "Sie wohnt in Bergen."] },
+        { "id": "nn-dei", "nb": "dei", "pos": "pron", "de": "sie, Plural (Bokmål: de)", "en": "they", "ex": ["Dei er frå Noreg.", "Sie sind aus Norwegen."] }
+      ],
+      "sentences": [
+        { "nb": "Kva heiter du?", "de": "Wie heißt du?" },
+        { "nb": "Kvar bur du?", "de": "Wo wohnst du?" },
+        { "nb": "Korleis har du det?", "de": "Wie geht es dir?" },
+        { "nb": "Kven er ho?", "de": "Wer ist sie?" }
+      ]
+    },
+    {
+      "title": "Kleine Wörter",
+      "words": [
+        { "id": "nn-berre", "nb": "berre", "pos": "adv", "de": "nur (Bokmål: bare)", "en": "only, just", "ex": ["Eg har berre ein bror.", "Ich habe nur einen Bruder."] },
+        { "id": "nn-fraa", "nb": "frå", "pos": "prep", "de": "aus, von (Bokmål: fra)", "en": "from", "ex": ["Eg er frå Tyskland.", "Ich bin aus Deutschland."] },
+        { "id": "nn-heim", "nb": "heim", "pos": "adv", "de": "nach Hause (Bokmål: hjem)", "en": "home (direction)", "ex": ["Eg går heim no.", "Ich gehe jetzt nach Hause."] },
+        { "id": "nn-heime", "nb": "heime", "pos": "adv", "de": "zu Hause (Bokmål: hjemme)", "en": "at home", "ex": ["Er du heime i kveld?", "Bist du heute Abend zu Hause?"] },
+        { "id": "nn-mykje", "nb": "mykje", "pos": "adv", "de": "viel (Bokmål: mye)", "en": "much, a lot", "ex": ["Det kostar mykje.", "Das kostet viel."] },
+        { "id": "nn-saman", "nb": "saman", "pos": "adv", "de": "zusammen (Bokmål: sammen)", "en": "together", "ex": ["Vi bur saman.", "Wir wohnen zusammen."] },
+        { "id": "nn-noko", "nb": "noko", "pos": "pron", "de": "etwas (Bokmål: noe)", "en": "something", "ex": ["Vil du ha noko å drikke?", "Möchtest du etwas trinken?"] },
+        { "id": "nn-og", "nb": "òg", "pos": "adv", "de": "auch (Bokmål: også)", "en": "also", "note": "Mit Akzent, damit man es von „og“ (und) unterscheidet.", "ex": ["Eg kjem òg.", "Ich komme auch."] }
+      ],
+      "sentences": [
+        { "nb": "Eg er berre heime i dag.", "de": "Ich bin heute nur zu Hause." },
+        { "nb": "Dei kjem frå Tyskland.", "de": "Sie kommen aus Deutschland." },
+        { "nb": "Vi et middag saman.", "de": "Wir essen zusammen zu Abend." },
+        { "nb": "Det er mykje snø i år.", "de": "Dieses Jahr liegt viel Schnee." }
+      ]
+    },
+    {
+      "title": "Verben und Nomen",
+      "words": [
+        { "id": "nn-vere", "nb": "vere", "pos": "verb", "forms": ["er", "var", "vore"], "de": "sein (Bokmål: være)", "en": "to be", "ex": ["Det er fint å vere her.", "Es ist schön, hier zu sein."] },
+        { "id": "nn-gjere", "nb": "gjere", "pos": "verb", "forms": ["gjer", "gjorde", "gjort"], "de": "machen, tun (Bokmål: gjøre)", "en": "to do", "ex": ["Kva gjer du i kveld?", "Was machst du heute Abend?"] },
+        { "id": "nn-seie", "nb": "seie", "pos": "verb", "forms": ["seier", "sa", "sagt"], "de": "sagen (Bokmål: si)", "en": "to say", "ex": ["Kva seier du?", "Was sagst du?"] },
+        { "id": "nn-kome", "nb": "kome", "pos": "verb", "forms": ["kjem", "kom", "kome"], "de": "kommen (Bokmål: komme)", "en": "to come", "note": "Präsens kjem – ganz anders als Bokmål „kommer“.", "ex": ["Kva tid kjem du heim?", "Wann kommst du nach Hause?"] },
+        { "id": "nn-vite", "nb": "vite", "pos": "verb", "forms": ["veit", "visste", "visst"], "de": "wissen (Bokmål: vite)", "en": "to know", "ex": ["Eg veit ikkje.", "Ich weiß nicht."] },
+        { "id": "nn-dotter", "nb": "dotter", "pos": "subst", "g": "f", "forms": ["dottera", "døtrer", "døtrene"], "de": "Tochter (Bokmål: datter)", "en": "daughter", "ex": ["Dottera mi heiter Siri.", "Meine Tochter heißt Siri."] },
+        { "id": "nn-veke", "nb": "veke", "pos": "subst", "g": "f", "forms": ["veka", "veker", "vekene"], "de": "Woche (Bokmål: uke)", "en": "week", "ex": ["Eg jobbar fem dagar i veka.", "Ich arbeite fünf Tage pro Woche."] },
+        { "id": "nn-skule", "nb": "skule", "pos": "subst", "g": "m", "forms": ["skulen", "skular", "skulane"], "de": "Schule (Bokmål: skole)", "en": "school", "note": "Maskulina haben im Nynorsk den Plural -ar, -ane.", "ex": ["Borna går på skulen.", "Die Kinder gehen zur Schule."] }
+      ],
+      "sentences": [
+        { "nb": "Ho seier at ho veit det.", "de": "Sie sagt, dass sie es weiß." },
+        { "nb": "Eg kjem heim neste veke.", "de": "Ich komme nächste Woche nach Hause." },
+        { "nb": "Jenta går på skulen.", "de": "Das Mädchen geht zur Schule." },
+        { "nb": "Kva gjer de i helga?", "de": "Was macht ihr am Wochenende?" }
+      ]
+    }
+  ]
+}

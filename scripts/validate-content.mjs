@@ -95,7 +95,7 @@ for (const grp of groups) {
         const id = wordId(w);
         if (wordIds.has(id)) err(wat, `doppelte ID „${id}“ (auch in ${wordIds.get(id)}) – eigene "id" vergeben`);
         wordIds.set(id, at);
-        const lp = `${w.nb}|${w.pos}`;
+        const lp = `${L.dialect ? (L.norm ?? 'dia') : 'bm'}|${w.nb}|${w.pos}`;
         if (lemmaPos.has(lp)) warn(wat, `gleiches Lemma+Wortart schon in ${lemmaPos.get(lp)}`);
         lemmaPos.set(lp, at);
         if (!L.dialect && ['subst', 'verb', 'adj'].includes(w.pos) && Array.isArray(w.ex) && !w.nb.includes(' ')) {

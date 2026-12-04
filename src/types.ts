@@ -121,6 +121,7 @@ export interface Word extends WordRaw {
   level: Level;
   module?: string;
   dialect?: boolean;
+  norm?: 'bm' | 'nn';
 }
 
 export interface Sentence extends SentenceRaw {

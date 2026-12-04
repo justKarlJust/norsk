@@ -32,7 +32,7 @@ export function buildContent(manifest: Manifest, raws: LessonRaw[]): Content {
       const uid = unitId(raw.id, idx);
       const ws: Word[] = u.words.map((w) => {
         const id = wordId(w);
-        return { ...w, id, kind: 'w', key: `w:${id}`, lesson: raw.id, unit: uid, level: raw.level, module: raw.module, dialect: raw.dialect };
+        return { ...w, id, kind: 'w', key: `w:${id}`, lesson: raw.id, unit: uid, level: raw.level, module: raw.module, dialect: raw.dialect, norm: raw.norm };
       });
       const ss: Sentence[] = (u.sentences ?? []).map((s) => {
         const id = sentenceId(raw.id, s);
