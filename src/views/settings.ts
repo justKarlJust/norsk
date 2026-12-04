@@ -2,7 +2,7 @@ import { confirmDialog, h, svg, toast } from '../ui/dom';
 import { I } from '../ui/icons';
 import { card, pageHead, select, toggle } from '../ui/widgets';
 import { saveSettings, store, wipeAll } from '../core/db';
-import { configureTts, isEnhanced, loadVoices, norwegianVoices, speak, tts } from '../core/tts';
+import { audioSessionSupported, configureTts, isEnhanced, isStandalone, loadVoices, norwegianVoices, speak, tts } from '../core/tts';
 import { recognitionSupported } from '../core/recorder';
 import { exportBackup, importBackup, parseBackup } from '../core/backup';
 import { C } from '../core/content';
@@ -28,7 +28,7 @@ function voiceSection(): HTMLElement {
       await saveSettings({ voiceURI: sel.value || null });
       configureTts({ voiceURI: sel.value || null });
       render();
-      speak('Hei! Sånn høres jeg ut.');
+      speak('Hei! Sånn høres jeg ut.', { force: true });
     });
 
     const rateVal = h('span', { class: 'rate-val' }, store.settings.rate.toFixed(2).replace('.', ','));
@@ -66,8 +66,8 @@ function voiceSection(): HTMLElement {
       h(
         'div',
         { class: 'row gap' },
-        h('button', { class: 'btn primary', onclick: () => speak(TEST_TEXT) }, svg(I.speaker), 'Test'),
-        h('button', { class: 'btn ghost', onclick: () => speak(TEST_TEXT, { slow: true }) }, svg(I.slow), 'Langsam'),
+        h('button', { class: 'btn primary', onclick: () => speak(TEST_TEXT, { force: true }) }, svg(I.speaker), 'Test'),
+        h('button', { class: 'btn ghost', onclick: () => speak(TEST_TEXT, { slow: true, force: true }) }, svg(I.slow), 'Langsam'),
         h(
           'button',
           {
@@ -81,15 +81,45 @@ function voiceSection(): HTMLElement {
           'Stimmen neu laden'
         )
       ),
-      h('div', { class: 'small muted' }, `${tts.voices.length} Stimmen insgesamt, davon ${voices.length} norwegisch.`)
+      h('div', { class: 'small muted' }, `${tts.voices.length} Stimmen insgesamt, davon ${voices.length} norwegisch.`),
+      diag
     );
   };
+  // Diagnose: was beim letzten Vorlesen passiert ist (hilft bei „kein Ton“)
+  const diagStatus = h('div');
+  const diag = h(
+    'details',
+    { class: 'small muted voice-diag' },
+    h('summary', null, 'Kein Ton? Diagnose'),
+    diagStatus,
+    h(
+      'ul',
+      { class: 'small' },
+      h('li', null, `Läuft als: ${isStandalone() ? 'Home-Bildschirm-App' : 'Browser-Tab'}`),
+      h('li', null, `Wiedergabe trotz Stummschalter: ${audioSessionSupported() ? 'angefordert' : 'von diesem Browser nicht unterstützt – Stummschalter ausschalten'}`)
+    ),
+    h(
+      'ol',
+      { class: 'small' },
+      h('li', null, 'Lautstärke hoch (Lautstärketasten, während die App offen ist) und Stummschalter bzw. Aktionstaste prüfen.'),
+      h('li', null, '„Test“ tippen und hier den Status ablesen: „fertig ✓“ ohne Ton heißt, iOS hat gesprochen, aber stumm. „blockiert“ heißt, iOS hat die Ausgabe verweigert.'),
+      h('li', null, 'Zum Vergleich die Seite in Safari öffnen (nicht vom Home-Bildschirm) und dort testen.'),
+      h('li', null, 'Hilft nichts: App ganz schließen (nach oben wischen) und neu öffnen.')
+    )
+  );
+  const renderStatus = () => diagStatus.replaceChildren(h('b', null, 'Status: '), tts.status);
+  renderStatus();
   render();
   const onChange = () => {
     if (!wrap.isConnected) tts.listeners.delete(onChange);
     else render();
   };
   tts.listeners.add(onChange);
+  const onStatus = () => {
+    if (!wrap.isConnected) tts.statusListeners.delete(onStatus);
+    else renderStatus();
+  };
+  tts.statusListeners.add(onStatus);
   return wrap;
 }
 

@@ -3,7 +3,7 @@ import { h, svg, clear, toast } from './ui/dom';
 import { I } from './ui/icons';
 import { loadAll, store } from './core/db';
 import { loadContent } from './core/content';
-import { configureTts, loadVoices, stopSpeaking, tts } from './core/tts';
+import { configureTts, loadVoices, stopSpeaking, tts, ttsHooks } from './core/tts';
 import { applyTheme } from './theme';
 import { homeView } from './views/home';
 import { pathView } from './views/path';
@@ -56,6 +56,7 @@ async function route(): Promise<void> {
   scrollPos.set(currentPath, window.scrollY);
   currentPath = path;
   stopSpeaking();
+  tts.muted = false; // Dialektmodus nie über die Sitzung hinaus
   hideKeybar();
   document.body.classList.remove('in-session');
   for (const [re, fn, tab] of routes) {
@@ -82,6 +83,7 @@ async function boot(): Promise<void> {
   applyTheme(store.settings.theme);
   window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change', () => applyTheme(store.settings.theme));
   configureTts({ voiceURI: store.settings.voiceURI, rate: store.settings.rate });
+  ttsHooks.onBlocked = () => toast('Kein Ton? Stummschalter und Lautstärke prüfen – Diagnose unter Mehr → Sprachausgabe.', 6000);
   const voices = loadVoices(4000);
   try {
     await loadContent(import.meta.env.BASE_URL);

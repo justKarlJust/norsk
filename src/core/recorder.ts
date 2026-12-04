@@ -1,6 +1,8 @@
 // Aufnahme mit MediaRecorder für Shadowing. Das Mikrofon wird nach jeder Aufnahme
 // sofort freigegeben – sonst leitet iOS die Ausgabe danach leise auf die Hörmuschel.
 
+import { setRecording } from './tts';
+
 export function recorderSupported(): boolean {
   return typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
 }
@@ -19,6 +21,7 @@ export class Recorder {
   recording = false;
 
   async start(): Promise<void> {
+    setRecording(true);
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
     });
@@ -50,6 +53,7 @@ export class Recorder {
 
   private release(): void {
     this.recording = false;
+    setRecording(false);
     this.stream?.getTracks().forEach((t) => t.stop());
     this.stream = null;
   }
