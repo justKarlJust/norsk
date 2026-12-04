@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { __setSynthForTest, speak, stopSpeaking, tts, ttsHooks } from '../src/core/tts';
+import { __setSynthForTest, configureTts, speak, stopSpeaking, tts, ttsHooks } from '../src/core/tts';
 
 type Mode = 'ok' | 'silent' | 'voiceFails';
 
@@ -117,17 +117,64 @@ describe('Vorlesen (iPhone-Absicherung)', () => {
     expect(tts.status).toBe('fertig ✓');
   });
 
-  it('neue Ausgabe bricht die laufende ab, ohne Verzögerung vor speak()', async () => {
+  it('vor der Freischaltung: Abbruch und neue Ausgabe synchron (iOS-Geste bleibt erhalten)', async () => {
     const p1 = speak('Første setning');
-    await vi.advanceTimersByTimeAsync(10);
-    expect(fake.speaking).toBe(true);
     const p2 = speak('Andre');
-    // synchron gesprochen (wichtig für die iOS-Geste)
     expect(fake.spoken.map((u) => u.text)).toEqual(['Første setning', 'Andre']);
     expect(fake.cancels).toBe(1);
     await vi.runAllTimersAsync();
     await Promise.all([p1, p2]);
     expect(fake.spoken).toHaveLength(2); // kein unnötiger Wiederholversuch
+  });
+
+  it('nach der Freischaltung: kurze Pause zwischen cancel() und speak()', async () => {
+    const p1 = speak('Første setning');
+    await vi.advanceTimersByTimeAsync(10); // gestartet → freigeschaltet
+    expect(fake.speaking).toBe(true);
+    const p2 = speak('Andre');
+    expect(fake.cancels).toBe(1);
+    expect(fake.spoken).toHaveLength(1);
+    await vi.advanceTimersByTimeAsync(80);
+    expect(fake.spoken.map((u) => u.text)).toEqual(['Første setning', 'Andre']);
+    await vi.runAllTimersAsync();
+    await Promise.all([p1, p2]);
+    expect(fake.spoken).toHaveLength(2);
+    expect(tts.status).toBe('fertig ✓');
+  });
+
+  it('Stummschalter: stilles Audio läuft nur während des Vorlesens; abschaltbar', async () => {
+    const calls: string[] = [];
+    vi.stubGlobal(
+      'Audio',
+      class {
+        paused = true;
+        loop = false;
+        setAttribute(): void {}
+        play(): Promise<void> {
+          this.paused = false;
+          calls.push('play');
+          return Promise.resolve();
+        }
+        pause(): void {
+          this.paused = true;
+          calls.push('pause');
+        }
+      }
+    );
+    configureTts({ throughMute: true });
+    const p = speak('Hei');
+    expect(calls).toEqual(['play']); // synchron im Tipp
+    await vi.runAllTimersAsync();
+    await p;
+    expect(calls).toEqual(['play', 'pause']);
+
+    configureTts({ throughMute: false });
+    calls.length = 0;
+    const p2 = speak('Hei igjen');
+    await vi.runAllTimersAsync();
+    await p2;
+    expect(calls.filter((c) => c === 'play')).toHaveLength(0);
+    configureTts({ throughMute: true });
   });
 
   it('Dialektmodus stumm, Test-Knopf (force) spricht trotzdem', async () => {

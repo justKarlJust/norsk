@@ -39,7 +39,8 @@ export const DEFAULT_SETTINGS: Settings = {
   reviewCap: 40,
   theme: 'dark',
   recognition: false,
-  installHintDismissed: false
+  installHintDismissed: false,
+  throughMute: true
 };
 
 /** Lernstand im Speicher (klein genug), Änderungen werden sofort in IndexedDB geschrieben */

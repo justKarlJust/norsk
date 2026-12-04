@@ -8,7 +8,7 @@ import { exportBackup, importBackup, parseBackup } from '../core/backup';
 import { C } from '../core/content';
 import { applyTheme } from '../theme';
 
-const TEST_TEXT = 'Hei! Jeg heter Henrik. Velkommen til Bergen – her regner det ofte.';
+const TEST_TEXT = 'Hei! Velkommen til Bergen – her regner det ofte.';
 
 function voiceSection(): HTMLElement {
   const wrap = card(h('div', { class: 'card-title' }, 'Sprachausgabe'));
@@ -19,9 +19,14 @@ function voiceSection(): HTMLElement {
     const voices = norwegianVoices(tts.voices);
     const sel = h('select', { class: 'select', 'aria-label': 'Norwegische Stimme' }) as HTMLSelectElement;
     sel.append(h('option', { value: '' }, 'Automatisch (Henrik bevorzugt)'));
+    const seen = new Map<string, number>();
     for (const v of voices) {
+      // iOS liefert manche Stimmen doppelt mit gleichem Namen: durchnummerieren
+      const key = `${v.name}|${v.lang}`;
+      const n = (seen.get(key) ?? 0) + 1;
+      seen.set(key, n);
       sel.append(
-        h('option', { value: v.voiceURI, selected: v.voiceURI === store.settings.voiceURI }, `${v.name} · ${v.lang}${isEnhanced(v) ? ' · erweitert' : ''}${v.localService === false ? ' · online' : ''}`)
+        h('option', { value: v.voiceURI, selected: v.voiceURI === store.settings.voiceURI }, `${v.name}${n > 1 ? ` (${n})` : ''} · ${v.lang}${isEnhanced(v) ? ' · erweitert' : ''}${v.localService === false ? ' · online' : ''}`)
       );
     }
     sel.addEventListener('change', async () => {
@@ -52,8 +57,7 @@ function voiceSection(): HTMLElement {
             h(
               'ol',
               { class: 'small' },
-              h('li', null, 'iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte (je nach iOS-Version auch „Vorlesen & Sprechen“) → Stimmen.'),
-              h('li', null, 'Norwegisch (Norsk bokmål) wählen → „Henrik“ → Variante „Erweitert“ laden.'),
+              h('li', null, 'iPhone: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Norwegisch: Prüfen, ob „Nora“ vorhanden ist.'),
               h('li', null, 'Norsk danach ganz schließen (App-Umschalter nach oben wischen) und neu öffnen, dann „Stimmen neu laden“ tippen.')
             )
           )
@@ -63,6 +67,10 @@ function voiceSection(): HTMLElement {
       active,
       ...(voices.length ? [h('label', { class: 'setting col' }, h('div', { class: 'setting-text' }, 'Stimme'), sel)] : []),
       h('label', { class: 'setting col' }, h('div', { class: 'setting-text row between' }, h('span', null, 'Sprechtempo'), rateVal), rate),
+      toggle('Auch bei Stummschalter vorlesen', store.settings.throughMute, async (v) => {
+        await saveSettings({ throughMute: v });
+        configureTts({ throughMute: v });
+      }, 'Spielt während des Vorlesens unhörbares Audio ab, damit iOS die Stimme durchlässt. Laufende Musik wird dabei unterbrochen.'),
       h(
         'div',
         { class: 'row gap' },
@@ -82,6 +90,9 @@ function voiceSection(): HTMLElement {
         )
       ),
       h('div', { class: 'small muted' }, `${tts.voices.length} Stimmen insgesamt, davon ${voices.length} norwegisch.`),
+      ...(voices.length && !voices.some((v) => /henrik/i.test(v.name))
+        ? [h('div', { class: 'small muted' }, 'Henrik fehlt: iOS gibt Web-Apps nur die vorinstallierten Stimmen frei, heruntergeladene (z. B. Henrik) nicht. Auf dem iPhone spricht deshalb Nora.')]
+        : []),
       diag
     );
   };

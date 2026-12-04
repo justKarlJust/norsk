@@ -82,7 +82,7 @@ async function boot(): Promise<void> {
   await loadAll();
   applyTheme(store.settings.theme);
   window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change', () => applyTheme(store.settings.theme));
-  configureTts({ voiceURI: store.settings.voiceURI, rate: store.settings.rate });
+  configureTts({ voiceURI: store.settings.voiceURI, rate: store.settings.rate, throughMute: store.settings.throughMute });
   ttsHooks.onBlocked = () => toast('Kein Ton? Stummschalter und Lautstärke prüfen – Diagnose unter Mehr → Sprachausgabe.', 6000);
   const voices = loadVoices(4000);
   try {

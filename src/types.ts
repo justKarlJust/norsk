@@ -228,4 +228,6 @@ export interface Settings {
   theme: 'dark' | 'light' | 'auto';
   recognition: boolean;
   installHintDismissed: boolean;
+  /** iPhone: auch bei eingeschaltetem Stummschalter vorlesen */
+  throughMute: boolean;
 }

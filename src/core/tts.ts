@@ -125,9 +125,16 @@ export function loadVoices(timeoutMs = 4000): Promise<SpeechSynthesisVoice[]> {
   });
 }
 
-export function configureTts(opts: { voiceURI?: string | null; rate?: number }): void {
+export function configureTts(opts: { voiceURI?: string | null; rate?: number; throughMute?: boolean }): void {
   if (opts.voiceURI !== undefined) tts.preferredURI = opts.voiceURI;
   if (opts.rate !== undefined) tts.rate = clamp(opts.rate, 0.5, 1.2);
+  if (opts.throughMute !== undefined) {
+    throughMute = opts.throughMute;
+    if (!throughMute) {
+      keep?.pause();
+      setAudioSession('auto');
+    }
+  }
   applyPick();
 }
 
@@ -159,10 +166,63 @@ export function audioSessionSupported(): boolean {
 }
 
 let recording = false;
+let throughMute = true;
 /** Recorder meldet Aufnahme an/ab, damit die Audio-Session passt */
 export function setRecording(on: boolean): void {
   recording = on;
-  setAudioSession(on ? 'play-and-record' : 'playback');
+  if (on) keep?.pause();
+  setAudioSession(on ? 'play-and-record' : throughMute ? 'playback' : 'auto');
+}
+
+// Stummschalter: Die Web-Sprachausgabe selbst folgt ihm auch mit audioSession = 'playback'.
+// Spielt die Seite gleichzeitig stilles Audio ab, behandelt iOS sie als Medienwiedergabe –
+// dann ist auch die Stimme zu hören. Das stille Audio läuft nur während des Vorlesens.
+let keep: HTMLAudioElement | null = null;
+let keepStop: ReturnType<typeof setTimeout> | undefined;
+
+/** 0,5 s Stille als WAV (8 kHz, 8 Bit, mono) */
+function silentWav(): string {
+  const n = 4000;
+  const b = new Uint8Array(44 + n);
+  const dv = new DataView(b.buffer);
+  const str = (o: number, t: string) => [...t].forEach((c, i) => (b[o + i] = c.charCodeAt(0)));
+  str(0, 'RIFF');
+  dv.setUint32(4, 36 + n, true);
+  str(8, 'WAVEfmt ');
+  dv.setUint32(16, 16, true);
+  dv.setUint16(20, 1, true);
+  dv.setUint16(22, 1, true);
+  dv.setUint32(24, 8000, true);
+  dv.setUint32(28, 8000, true);
+  dv.setUint16(32, 1, true);
+  dv.setUint16(34, 8, true);
+  str(36, 'data');
+  dv.setUint32(40, n, true);
+  b.fill(128, 44);
+  return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+}
+
+/** muss synchron im Tipp-Handler laufen, damit iOS das Abspielen erlaubt */
+function keepAlive(): void {
+  setAudioSession(recording ? 'play-and-record' : throughMute ? 'playback' : 'auto');
+  if (!throughMute || recording || typeof Audio === 'undefined' || typeof URL.createObjectURL !== 'function') return;
+  clearTimeout(keepStop);
+  try {
+    if (!keep) {
+      keep = new Audio(silentWav());
+      keep.loop = true;
+      keep.setAttribute('playsinline', '');
+      keep.setAttribute('x-webkit-airplay', 'deny');
+    }
+    if (keep.paused) keep.play().catch(() => {});
+  } catch {
+    /* ohne stilles Audio weiter */
+  }
+}
+
+function releaseKeepAlive(): void {
+  clearTimeout(keepStop);
+  keepStop = setTimeout(() => keep?.pause(), 1200);
 }
 
 // ---------- Freischaltung (iOS: erste Ausgabe muss in einer Geste passieren) ----------
@@ -170,11 +230,18 @@ export function setRecording(on: boolean): void {
 /** true, sobald in dieser Seitensitzung eine Ausgabe wirklich gestartet ist */
 let primed = false;
 let primeU: SpeechSynthesisUtterance | null = null;
+let keepUnlocked = false;
 
 function prime(e: Event): void {
   const s = synth;
-  if (!s || primed || primeU || !e.isTrusted) return;
-  setAudioSession(recording ? 'play-and-record' : 'playback');
+  if (!s || !e.isTrusted) return;
+  // Stilles Audio einmal im Tipp starten (und gleich wieder anhalten): danach darf iOS es jederzeit abspielen
+  if (throughMute && !recording && (!keep || keepUnlocked === false)) {
+    keepAlive();
+    keepUnlocked = true;
+    releaseKeepAlive();
+  }
+  if (primed || primeU) return;
   const u = new SpeechSynthesisUtterance(' ');
   u.volume = 0;
   u.lang = 'nb-NO';
@@ -210,12 +277,13 @@ let warned = false;
 export const ttsHooks = { onBlocked: null as null | (() => void) };
 
 const START_TIMEOUT_MS = 1500;
+const CANCEL_GAP_MS = 80;
 
 /** Text vorlesen; resolved, wenn fertig (oder nach Timeout). force: auch im Dialektmodus (Test-Knopf) */
 export function speak(text: string, opts: { slow?: boolean; rate?: number; force?: boolean } = {}): Promise<void> {
   if (!synth || !text.trim() || (tts.muted && !opts.force)) return Promise.resolve();
   const s: SpeechSynthesis = synth;
-  setAudioSession(recording ? 'play-and-record' : 'playback');
+  keepAlive();
 
   const base = opts.rate ?? tts.rate;
   const rate = clamp(opts.slow ? base * 0.7 : base, 0.4, 1.5);
@@ -224,9 +292,13 @@ export function speak(text: string, opts: { slow?: boolean; rate?: number; force
 
   // Läuft eine echte Ausgabe (oder hängt etwas in der Warteschlange): abbrechen.
   // Die stumme Freischaltung darf durchlaufen – sonst würde sie die erste Ausgabe verschlucken.
+  // Direkt nach cancel() verschluckt iOS manchmal speak(): dann kurz warten – aber nur, wenn die
+  // Sprachausgabe schon freigeschaltet ist (sonst muss speak() noch synchron in der Geste passieren).
   const onlyPrime = !!primeU && !current;
-  if ((s.speaking || s.pending) && !onlyPrime) s.cancel();
+  const mustCancel = (s.speaking || s.pending) && !onlyPrime;
+  if (mustCancel) s.cancel();
   if (s.paused) s.resume();
+  const delay = mustCancel && primed ? CANCEL_GAP_MS : 0;
 
   return new Promise((resolve) => {
     let finished = false;
@@ -240,7 +312,10 @@ export function speak(text: string, opts: { slow?: boolean; rate?: number; force
       finished = true;
       clearTimeout(watch);
       clearTimeout(maxT);
-      if (seq === token) current = null;
+      if (seq === token) {
+        current = null;
+        releaseKeepAlive();
+      }
       resolve();
     }
 
@@ -301,7 +376,8 @@ export function speak(text: string, opts: { slow?: boolean; rate?: number; force
       }, START_TIMEOUT_MS);
     }
 
-    go(true);
+    if (delay) setTimeout(() => !finished && seq === token && go(true), delay);
+    else go(true);
   });
 }
 
@@ -309,6 +385,7 @@ export function stopSpeaking(): void {
   seq++;
   current = null;
   synth?.cancel();
+  releaseKeepAlive();
 }
 
 export function hasNorwegianVoice(): boolean {
@@ -341,4 +418,5 @@ export function __setSynthForTest(s: SpeechSynthesis | undefined): void {
   primeU = null;
   current = null;
   warned = false;
+  keepUnlocked = false;
 }
