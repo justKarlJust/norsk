@@ -1,0 +1,123 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "nr": 7,
+  "title": "Jobbsøknad",
+  "titleDe": "Bewerbung",
+  "intro": "Stellenanzeigen verstehen, Unterlagen, Vorstellungsgespräch – und „for å“ (um zu).",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "for å, uten å, i stedet for å",
+      "md": [
+        "| Deutsch | Norwegisch |",
+        "|---|---|",
+        "| um … zu | [[for å]] |",
+        "| ohne … zu | [[uten å]] |",
+        "| (an)statt … zu | [[i stedet for å]] |",
+        "- [[Jeg lærer norsk for å få jobb.]] – Ich lerne Norwegisch, um Arbeit zu finden.",
+        "- [[Han gikk uten å si noe.]] – Er ging, ohne etwas zu sagen.",
+        "- [[Hun tok bussen i stedet for å kjøre.]] – Sie nahm den Bus, statt zu fahren.",
+        "> Anders als im Deutschen steht kein Komma davor, und der Infinitiv mit [[å]] kommt direkt nach der Präposition."
+      ]
+    },
+    {
+      "title": "å oder og?",
+      "md": [
+        "[[å]] (zu, vor dem Infinitiv) und [[og]] (und) klingen beide wie „o“ – auch Norweger verwechseln sie beim Schreiben.",
+        "- [[Jeg håper å få jobben.]] – Infinitiv → å",
+        "- [[Det er vanskelig å finne jobb.]] – Infinitiv → å",
+        "- [[Jeg søkte og fikk jobben.]] – zwei Verben gleicher Form → og",
+        "> Test: Kannst du „zu“ einsetzen? Dann [[å]]. Passt „und“? Dann [[og]]."
+      ]
+    },
+    {
+      "title": "Typische Sätze im Bewerbungsschreiben",
+      "md": [
+        "- [[Jeg viser til annonsen og søker på stillingen som …]] – Bezugnehmend auf Ihre Anzeige bewerbe ich mich um die Stelle als …",
+        "- [[Jeg har lang erfaring med …]] – Ich habe langjährige Erfahrung mit …",
+        "- [[Jeg ser fram til å høre fra dere.]] – Ich freue mich darauf, von Ihnen zu hören.",
+        "- [[Med vennlig hilsen]] – Mit freundlichen Grüßen",
+        "> In Norwegen duzt man auch in Bewerbungen: [[du]] / [[dere]]. „De“ als Höflichkeitsform ist veraltet."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Die Stelle",
+      "words": [
+        { "nb": "stilling", "pos": "subst", "g": "m", "forms": ["stillingen", "stillinger", "stillingene"], "de": "Stelle, Position", "en": "position, job", "ex": ["Jeg søker på en fast stilling i banken.", "Ich bewerbe mich auf eine feste Stelle in der Bank."] },
+        { "nb": "stillingsannonse", "pos": "subst", "g": "m", "forms": ["stillingsannonsen", "stillingsannonser", "stillingsannonsene"], "de": "Stellenanzeige", "en": "job advertisement", "ex": ["Jeg leser stillingsannonser hver dag.", "Ich lese jeden Tag Stellenanzeigen."] },
+        { "nb": "søker", "pos": "subst", "g": "m", "forms": ["søkeren", "søkere", "søkerne"], "de": "Bewerber", "en": "applicant", "ex": ["Det var femti søkere til stillingen.", "Es gab fünfzig Bewerber für die Stelle."] },
+        { "nb": "søknadsfrist", "pos": "subst", "g": "m", "forms": ["søknadsfristen", "søknadsfrister", "søknadsfristene"], "de": "Bewerbungsfrist", "en": "application deadline", "ex": ["Søknadsfristen er 15. mars.", "Die Bewerbungsfrist ist der 15. März."] },
+        { "nb": "fast", "pos": "adj", "forms": ["fast", "faste"], "de": "fest, unbefristet", "en": "permanent, fixed", "ex": ["Hun har fast jobb.", "Sie hat eine feste Stelle."] },
+        { "nb": "midlertidig", "pos": "adj", "forms": ["midlertidig", "midlertidige"], "de": "befristet, vorübergehend", "en": "temporary", "ex": ["Stillingen er midlertidig i ett år.", "Die Stelle ist auf ein Jahr befristet."] },
+        { "nb": "heltid", "pos": "subst", "g": "m", "forms": ["heltiden", "-", "-"], "de": "Vollzeit", "en": "full time", "ex": ["Jeg jobber heltid.", "Ich arbeite Vollzeit."] },
+        { "nb": "deltid", "pos": "subst", "g": "m", "forms": ["deltiden", "-", "-"], "de": "Teilzeit", "en": "part time", "ex": ["Stillingen er på deltid.", "Die Stelle ist in Teilzeit."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg søker på en fast stilling i banken.", "de": "Ich bewerbe mich auf eine feste Stelle in der Bank." },
+        { "nb": "Søknadsfristen er 15. mars.", "de": "Die Bewerbungsfrist ist der 15. März." },
+        { "nb": "Stillingen er på deltid.", "de": "Die Stelle ist in Teilzeit." }
+      ]
+    },
+    {
+      "title": "Unterlagen",
+      "words": [
+        { "nb": "attest", "pos": "subst", "g": "m", "forms": ["attesten", "attester", "attestene"], "de": "Arbeitszeugnis; Bescheinigung", "en": "reference letter; certificate", "ex": ["Du må legge ved attester.", "Du musst Arbeitszeugnisse beilegen."] },
+        { "nb": "vitnemål", "pos": "subst", "g": "n", "forms": ["vitnemålet", "vitnemål", "vitnemålene"], "de": "Abschlusszeugnis", "en": "diploma", "ex": ["Vitnemålet mitt er på tysk.", "Mein Abschlusszeugnis ist auf Deutsch."] },
+        { "nb": "referanse", "pos": "subst", "g": "m", "forms": ["referansen", "referanser", "referansene"], "de": "Referenz", "en": "reference", "note": "In Norwegen ruft der Arbeitgeber die Referenzen oft an.", "ex": ["Jeg har gode referanser.", "Ich habe gute Referenzen."] },
+        { "nb": "utdanning", "pos": "subst", "g": "m", "forms": ["utdanningen", "utdanninger", "utdanningene"], "de": "Ausbildung, Studium", "en": "education", "ex": ["Hva slags utdanning har du?", "Was für eine Ausbildung hast du?"] },
+        { "nb": "kvalifikasjon", "pos": "subst", "g": "m", "forms": ["kvalifikasjonen", "kvalifikasjoner", "kvalifikasjonene"], "de": "Qualifikation", "en": "qualification", "ex": ["Hun har de rette kvalifikasjonene.", "Sie hat die richtigen Qualifikationen."] },
+        { "nb": "egenskap", "pos": "subst", "g": "m", "forms": ["egenskapen", "egenskaper", "egenskapene"], "de": "Eigenschaft", "en": "quality, trait", "ex": ["Gode personlige egenskaper er viktige.", "Gute persönliche Eigenschaften sind wichtig."] },
+        { "nb": "motivert", "pos": "adj", "forms": ["motivert", "motiverte"], "de": "motiviert", "en": "motivated", "ex": ["Jeg er motivert og lærer raskt.", "Ich bin motiviert und lerne schnell."] },
+        { "nb": "ansvarlig", "pos": "adj", "forms": ["ansvarlig", "ansvarlige"], "de": "verantwortlich; verantwortungsbewusst", "en": "responsible", "ex": ["Hun er ansvarlig for budsjettet.", "Sie ist für das Budget verantwortlich."] }
+      ],
+      "sentences": [
+        { "nb": "Du må legge ved vitnemål og attester.", "de": "Du musst Zeugnisse und Arbeitszeugnisse beilegen." },
+        { "nb": "Hva slags utdanning har du?", "de": "Was für eine Ausbildung hast du?" },
+        { "nb": "Jeg har lang erfaring og gode referanser.", "de": "Ich habe langjährige Erfahrung und gute Referenzen." }
+      ]
+    },
+    {
+      "title": "Vorstellungsgespräch",
+      "words": [
+        { "nb": "intervju", "pos": "subst", "g": "n", "forms": ["intervjuet", "intervjuer", "intervjuene"], "de": "Vorstellungsgespräch, Interview", "en": "interview", "ex": ["Jeg skal på intervju i morgen.", "Ich habe morgen ein Vorstellungsgespräch."] },
+        { "nb": "ansette", "pos": "verb", "forms": ["ansetter", "ansatte", "ansatt"], "de": "einstellen", "en": "to hire", "ex": ["Hun ble ansatt etter intervjuet.", "Sie wurde nach dem Gespräch eingestellt."] },
+        { "nb": "arbeidsgiver", "pos": "subst", "g": "m", "forms": ["arbeidsgiveren", "arbeidsgivere", "arbeidsgiverne"], "de": "Arbeitgeber", "en": "employer", "ex": ["Arbeidsgiveren betaler for kurset.", "Der Arbeitgeber zahlt den Kurs."] },
+        { "nb": "arbeidstaker", "pos": "subst", "g": "m", "forms": ["arbeidstakeren", "arbeidstakere", "arbeidstakerne"], "de": "Arbeitnehmer", "en": "employee", "ex": ["Arbeidstakere har rett til ferie.", "Arbeitnehmer haben ein Recht auf Urlaub."] },
+        { "nb": "prøvetid", "pos": "subst", "g": "m", "forms": ["prøvetiden", "-", "-"], "de": "Probezeit", "en": "probation period", "ex": ["Prøvetiden er seks måneder.", "Die Probezeit beträgt sechs Monate."] },
+        { "nb": "oppsigelse", "pos": "subst", "g": "m", "forms": ["oppsigelsen", "oppsigelser", "oppsigelsene"], "de": "Kündigung", "en": "notice, dismissal", "ex": ["Hun leverte oppsigelsen sin i dag.", "Sie hat heute ihre Kündigung eingereicht."] },
+        { "nb": "håpe", "pos": "verb", "forms": ["håper", "håpet", "håpet"], "de": "hoffen", "en": "to hope", "ex": ["Jeg håper å få jobben.", "Ich hoffe, die Stelle zu bekommen."] },
+        { "nb": "for å", "pos": "uttr", "de": "um … zu", "en": "in order to", "ex": ["Jeg lærer norsk for å få jobb.", "Ich lerne Norwegisch, um Arbeit zu finden."] },
+        { "nb": "uten å", "pos": "uttr", "de": "ohne … zu", "en": "without (doing)", "ex": ["Han gikk uten å si noe.", "Er ging, ohne etwas zu sagen."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg lærer norsk for å få jobb i Norge.", "de": "Ich lerne Norwegisch, um in Norwegen Arbeit zu finden." },
+        { "nb": "Hun ble ansatt etter intervjuet.", "de": "Sie wurde nach dem Vorstellungsgespräch eingestellt." },
+        { "nb": "Prøvetiden er seks måneder.", "de": "Die Probezeit beträgt sechs Monate." },
+        { "nb": "Jeg ser fram til å høre fra dere.", "de": "Ich freue mich darauf, von Ihnen zu hören." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Søknad: kunderådgiver",
+    "nb": [
+      "Hei! Jeg viser til annonsen på Finn.no og søker på stillingen som kunderådgiver i banken deres.",
+      "Jeg er 34 år og kommer fra Tyskland. Jeg har en mastergrad i økonomi og har jobbet i en bank i Frankfurt i åtte år, blant annet med renter og obligasjoner.",
+      "Jeg flyttet til Bergen i fjor og har lært norsk på kurs. Nå ønsker jeg å bruke erfaringen min i en norsk bank. Jeg er motivert og ansvarlig, og jeg liker å jobbe i team.",
+      "Vitnemål og attester ligger ved. Jeg ser fram til å høre fra dere.\nMed vennlig hilsen\nAnna Schmidt"
+    ],
+    "de": [
+      "Hallo! Ich beziehe mich auf die Anzeige auf Finn.no und bewerbe mich um die Stelle als Kundenberaterin in eurer Bank.",
+      "Ich bin 34 Jahre alt und komme aus Deutschland. Ich habe einen Master in Wirtschaftswissenschaften und habe acht Jahre bei einer Bank in Frankfurt gearbeitet, unter anderem mit Zinsen und Anleihen.",
+      "Ich bin letztes Jahr nach Bergen gezogen und habe in Kursen Norwegisch gelernt. Jetzt möchte ich meine Erfahrung in einer norwegischen Bank einsetzen. Ich bin motiviert und verantwortungsbewusst und arbeite gern im Team.",
+      "Zeugnisse und Arbeitszeugnisse liegen bei. Ich freue mich darauf, von euch zu hören.\nMit freundlichen Grüßen\nAnna Schmidt"
+    ],
+    "q": [
+      { "q": "Hvilken stilling søker Anna på?", "a": ["Kunderådgiver.", "Lærer.", "Megler."] },
+      { "q": "Hvor lenge har hun jobbet i bank?", "a": ["I åtte år.", "I ett år.", "I 34 år."] },
+      { "q": "Hvordan har Anna lært norsk?", "a": ["På kurs.", "På skolen i Tyskland.", "Av en venn."] }
+    ]
+  }
+}

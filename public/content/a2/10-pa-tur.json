@@ -1,0 +1,116 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "nr": 10,
+  "title": "Ut på tur",
+  "titleDe": "Wandern rund um Bergen",
+  "intro": "Rucksack, Pfad, Gipfel – und der Unterschied zwischen „ut“ und „ute“.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Richtung oder Ort? ut – ute",
+      "md": [
+        "Wie im Deutschen „hinaus“ und „draußen“: Für die **Richtung** (wohin?) gibt es eine kurze Form, für den **Ort** (wo?) eine Form mit -e.",
+        "| wohin? | wo? | Deutsch |",
+        "|---|---|---|",
+        "| [[ut]] | [[ute]] | hinaus – draußen |",
+        "| [[inn]] | [[inne]] | hinein – drinnen |",
+        "| [[opp]] | [[oppe]] | hinauf – oben |",
+        "| [[ned]] | [[nede]] | hinunter – unten |",
+        "| [[hjem]] | [[hjemme]] | nach Hause – zu Hause |",
+        "| [[fram]] | [[framme]] | nach vorn – angekommen |",
+        "- [[Vi går ut.]] – Wir gehen hinaus. · [[Vi er ute.]] – Wir sind draußen.",
+        "- [[Vi gikk opp på Ulriken.]] · [[Er du oppe på toppen nå?]]",
+        "> [[Når er vi framme?]] – Wann sind wir da? Der Lieblingssatz aller Kinder auf Wanderung."
+      ]
+    },
+    {
+      "title": "Ut på tur, aldri sur!",
+      "md": [
+        "„Raus auf Tour, nie sauer“ – das Motto des norwegischen [[friluftsliv]]. Bergen liegt zwischen **sieben Bergen**, die man direkt von der Stadt aus erwandern kann.",
+        "- **Fløyen** (ca. 320 m): mit der Standseilbahn [[Fløibanen]] oder zu Fuß in etwa einer Stunde.",
+        "- **Ulriken** (643 m): höchster der sieben, mit der Seilbahn [[Ulriksbanen]].",
+        "- **Vidden**: die klassische Bergtour über das Hochplateau zwischen Ulriken und Fløyen, etwa fünf bis sechs Stunden.",
+        "> Auf Tour gehören [[Kvikk Lunsj]] (Schokoriegel) und eine [[appelsin]] in den Rucksack – Tradition!"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Ausrüstung",
+      "words": [
+        { "nb": "sekk", "pos": "subst", "g": "m", "forms": ["sekken", "sekker", "sekkene"], "de": "Rucksack; Sack", "en": "backpack; sack", "ex": ["Sekken er tung.", "Der Rucksack ist schwer."] },
+        { "nb": "termos", "pos": "subst", "g": "m", "forms": ["termosen", "termoser", "termosene"], "de": "Thermoskanne", "en": "thermos flask", "ex": ["Termosen er full av kaffe.", "Die Thermoskanne ist voller Kaffee."] },
+        { "nb": "regntøy", "pos": "subst", "g": "n", "forms": ["regntøyet", "-", "-"], "de": "Regenkleidung", "en": "rain gear", "ex": ["Husk regntøy – det er Bergen!", "Denk an Regenkleidung – das ist Bergen!"] },
+        { "nb": "vott", "pos": "subst", "g": "m", "forms": ["votten", "votter", "vottene"], "de": "Fäustling, Handschuh", "en": "mitten", "ex": ["Jeg har mistet en vott.", "Ich habe einen Handschuh verloren."] },
+        { "nb": "appelsin", "pos": "subst", "g": "m", "forms": ["appelsinen", "appelsiner", "appelsinene"], "de": "Orange, Apfelsine", "en": "orange", "ex": ["Vi har med appelsiner i sekken.", "Wir haben Orangen im Rucksack."] },
+        { "nb": "sjokolade", "pos": "subst", "g": "m", "forms": ["sjokoladen", "sjokolader", "sjokoladene"], "de": "Schokolade", "en": "chocolate", "ex": ["Vil du ha litt sjokolade?", "Möchtest du ein bisschen Schokolade?"] },
+        { "nb": "telt", "pos": "subst", "g": "n", "forms": ["teltet", "telt", "teltene"], "de": "Zelt", "en": "tent", "ex": ["Vi sov i telt ved vannet.", "Wir haben im Zelt am See geschlafen."] },
+        { "nb": "sovepose", "pos": "subst", "g": "m", "forms": ["soveposen", "soveposer", "soveposene"], "de": "Schlafsack", "en": "sleeping bag", "ex": ["Soveposen er varm nok.", "Der Schlafsack ist warm genug."] }
+      ],
+      "sentences": [
+        { "nb": "Husk regntøy – det er Bergen!", "de": "Denk an Regenkleidung – das ist Bergen!" },
+        { "nb": "Vi har med appelsiner og sjokolade.", "de": "Wir haben Orangen und Schokolade dabei." },
+        { "nb": "Vi sov i telt ved vannet.", "de": "Wir haben im Zelt am See geschlafen." }
+      ]
+    },
+    {
+      "title": "Unterwegs",
+      "words": [
+        { "nb": "sti", "pos": "subst", "g": "m", "forms": ["stien", "stier", "stiene"], "de": "Pfad, Wanderweg", "en": "path, trail", "ex": ["Stien er bratt og våt.", "Der Pfad ist steil und nass."] },
+        { "nb": "topp", "pos": "subst", "g": "m", "forms": ["toppen", "topper", "toppene"], "de": "Gipfel, Spitze", "en": "top, summit", "ex": ["Fra toppen ser man hele byen.", "Vom Gipfel sieht man die ganze Stadt."] },
+        { "nb": "bakke", "pos": "subst", "g": "m", "forms": ["bakken", "bakker", "bakkene"], "de": "Hang, Steigung; Boden", "en": "hill, slope; ground", "ex": ["Bakken opp til Fløyen er lang.", "Der Anstieg zum Fløyen ist lang."] },
+        { "nb": "bratt", "pos": "adj", "forms": ["bratt", "bratte"], "de": "steil", "en": "steep", "ex": ["Det siste stykket er veldig bratt.", "Das letzte Stück ist sehr steil."] },
+        { "nb": "gå seg vill", "pos": "uttr", "de": "sich verlaufen", "en": "to get lost", "ex": ["Vi gikk oss vill i tåka.", "Wir haben uns im Nebel verlaufen."] },
+        { "nb": "klatre", "pos": "verb", "forms": ["klatrer", "klatret", "klatret"], "de": "klettern", "en": "to climb", "ex": ["Barna klatrer i trærne.", "Die Kinder klettern auf die Bäume."] },
+        { "nb": "vandre", "pos": "verb", "forms": ["vandrer", "vandret", "vandret"], "de": "wandern", "en": "to hike", "note": "Im Alltag sagt man meist „gå tur“ oder „gå på tur“.", "ex": ["Vi vandret fra hytte til hytte.", "Wir sind von Hütte zu Hütte gewandert."] },
+        { "nb": "turist", "pos": "subst", "g": "m", "forms": ["turisten", "turister", "turistene"], "de": "Tourist", "en": "tourist", "ex": ["Om sommeren er det mange turister i Bergen.", "Im Sommer gibt es viele Touristen in Bergen."] }
+      ],
+      "sentences": [
+        { "nb": "Stien er bratt og våt.", "de": "Der Pfad ist steil und nass." },
+        { "nb": "Fra toppen ser man hele byen.", "de": "Vom Gipfel sieht man die ganze Stadt." },
+        { "nb": "Vi gikk oss vill.", "de": "Wir haben uns verlaufen." }
+      ]
+    },
+    {
+      "title": "Drinnen und draußen",
+      "words": [
+        { "nb": "ute", "pos": "adv", "de": "draußen (wo?)", "en": "outside (location)", "ex": ["Barna leker ute.", "Die Kinder spielen draußen."] },
+        { "nb": "ut", "pos": "adv", "de": "hinaus, raus (wohin?)", "en": "out (direction)", "ex": ["Skal vi gå ut?", "Wollen wir rausgehen?"] },
+        { "nb": "inne", "pos": "adv", "de": "drinnen (wo?)", "en": "inside (location)", "ex": ["Vi blir inne i dag.", "Wir bleiben heute drinnen."] },
+        { "nb": "inn", "pos": "adv", "de": "hinein, rein (wohin?)", "en": "in (direction)", "ex": ["Kom inn, det regner!", "Komm rein, es regnet!"] },
+        { "nb": "opp", "pos": "adv", "de": "hinauf, nach oben (wohin?)", "en": "up (direction)", "ex": ["Vi gikk opp på Ulriken.", "Wir sind auf den Ulriken gestiegen."] },
+        { "nb": "oppe", "pos": "adv", "de": "oben (wo?)", "en": "up (location)", "ex": ["Er du oppe på toppen nå?", "Bist du jetzt oben auf dem Gipfel?"] },
+        { "nb": "ned", "pos": "adv", "de": "hinunter, nach unten (wohin?)", "en": "down (direction)", "ex": ["Vi tok Fløibanen ned.", "Wir sind mit der Fløibahn hinuntergefahren."] },
+        { "nb": "nede", "pos": "adv", "de": "unten (wo?)", "en": "down (location)", "ex": ["Bilen står nede ved veien.", "Das Auto steht unten an der Straße."] },
+        { "nb": "framme", "pos": "adv", "de": "angekommen, am Ziel", "en": "there, arrived", "ex": ["Når er vi framme?", "Wann sind wir da?"] }
+      ],
+      "sentences": [
+        { "nb": "Vi gikk opp på Ulriken.", "de": "Wir sind auf den Ulriken gestiegen." },
+        { "nb": "Er du oppe på toppen nå?", "de": "Bist du jetzt oben auf dem Gipfel?" },
+        { "nb": "Kom inn, det regner!", "de": "Komm rein, es regnet!" },
+        { "nb": "Når er vi framme?", "de": "Wann sind wir da?" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Vidden",
+    "nb": [
+      "Bergen ligger mellom sju fjell. Den mest kjente fjellturen er Vidden – fra Ulriken til Fløyen eller omvendt. Turen tar fem til seks timer.",
+      "Ole og vennene hans startet tidlig om morgenen. De tok Ulriksbanen opp og gikk derfra mot Fløyen. Sekken var full: regntøy, en ekstra genser, en termos med kaffe og selvfølgelig appelsiner og sjokolade.",
+      "Det var fint vær da de startet, men etter to timer kom tåka. Stien var våt og glatt, og en stund trodde de at de hadde gått seg vill.",
+      "Endelig så de Fløyen nede foran seg. De var slitne, men glade. «Ut på tur, aldri sur!» sa Ole og tok Fløibanen ned til byen."
+    ],
+    "de": [
+      "Bergen liegt zwischen sieben Bergen. Die bekannteste Bergtour ist Vidden – vom Ulriken zum Fløyen oder umgekehrt. Die Tour dauert fünf bis sechs Stunden.",
+      "Ole und seine Freunde starteten früh am Morgen. Sie fuhren mit der Ulriksbahn hinauf und gingen von dort in Richtung Fløyen. Der Rucksack war voll: Regenkleidung, ein zusätzlicher Pullover, eine Thermoskanne Kaffee und natürlich Orangen und Schokolade.",
+      "Als sie losgingen, war das Wetter schön, aber nach zwei Stunden kam der Nebel. Der Pfad war nass und rutschig, und eine Zeit lang glaubten sie, sie hätten sich verlaufen.",
+      "Endlich sahen sie den Fløyen unter sich. Sie waren müde, aber froh. „Ut på tur, aldri sur!“, sagte Ole und fuhr mit der Fløibahn hinunter in die Stadt."
+    ],
+    "q": [
+      { "q": "Hvordan kom de opp på Ulriken?", "a": ["Med Ulriksbanen.", "De gikk fra sentrum.", "Med bil."] },
+      { "q": "Hva hadde de med i sekken?", "a": ["Regntøy, kaffe, appelsiner og sjokolade.", "Telt og sovepose.", "Bare vann."] },
+      { "q": "Hva skjedde etter to timer?", "a": ["Det kom tåke.", "De var framme på Fløyen.", "Det begynte å snø."] }
+    ]
+  }
+}

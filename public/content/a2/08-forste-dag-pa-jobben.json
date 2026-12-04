@@ -1,0 +1,110 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "nr": 8,
+  "title": "Første dag på jobben",
+  "titleDe": "Der erste Arbeitstag",
+  "intro": "Kantine, Passwort, erste Aufgabe – und wie man wiedergibt, was jemand gesagt oder gefragt hat.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Indirekte Rede",
+      "md": [
+        "Wie im Englischen rückt die Zeit zurück, wenn das Einleitungsverb in der Vergangenheit steht – einen Konjunktiv gibt es nicht:",
+        "| direkt | indirekt |",
+        "|---|---|",
+        "| [[«Møtet er klokka ni.»]] | [[Han sa at møtet var klokka ni.]] |",
+        "| [[«Jeg kan ikke komme.»]] | [[Hun sa at hun ikke kunne komme.]] |",
+        "| [[«Vi har lest rapporten.»]] | [[De sa at de hadde lest rapporten.]] |",
+        "> Im [[at]]-Satz steht [[ikke]] **vor** dem Verb – wie in jedem Nebensatz (A1, Lektion 19)."
+      ]
+    },
+    {
+      "title": "Indirekte Fragen: om, hvor, hvem som",
+      "md": [
+        "- Ja/Nein-Frage → [[om]] (= ob): [[Hun spurte om jeg ville ha kaffe.]]",
+        "- W-Frage → Fragewort, dann **Subjekt vor Verb**: [[Kan du si meg hvor kantina er?]] (nicht *hvor er kantina*)",
+        "- Ist [[hvem]] oder [[hva]] selbst das Subjekt, kommt [[som]] dazu: [[Vet du hvem som har nøkkelen?]] · [[Jeg lurer på hva som skjedde.]]",
+        "> Höflich fragen: [[Jeg lurer på om …]] – Ich frage mich, ob … / Ich wollte fragen, ob …"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Im Büro",
+      "words": [
+        { "nb": "avdeling", "pos": "subst", "g": "m", "forms": ["avdelingen", "avdelinger", "avdelingene"], "de": "Abteilung", "en": "department", "ex": ["Hun jobber i avdelingen for finans.", "Sie arbeitet in der Finanzabteilung."] },
+        { "nb": "kantine", "pos": "subst", "g": "m", "forms": ["kantinen", "kantiner", "kantinene"], "de": "Kantine", "en": "canteen", "note": "Gesprochen oft „kantina“.", "ex": ["Kantinen er i fjerde etasje.", "Die Kantine ist im vierten Stock."] },
+        { "nb": "lunsj", "pos": "subst", "g": "m", "forms": ["lunsjen", "lunsjer", "lunsjene"], "de": "Mittagessen (kurz, meist um 11.30)", "en": "lunch", "note": "Norwegische Mittagspause: kurz und früh, oft mit Brot und Aufschnitt.", "ex": ["Skal vi spise lunsj sammen?", "Wollen wir zusammen Mittag essen?"] },
+        { "nb": "møterom", "pos": "subst", "g": "n", "forms": ["møterommet", "møterom", "møterommene"], "de": "Besprechungsraum", "en": "meeting room", "ex": ["Hvor er møterommet?", "Wo ist der Besprechungsraum?"] },
+        { "nb": "skrivebord", "pos": "subst", "g": "n", "forms": ["skrivebordet", "skrivebord", "skrivebordene"], "de": "Schreibtisch", "en": "desk", "ex": ["Skrivebordet ditt er ved vinduet.", "Dein Schreibtisch ist am Fenster."] },
+        { "nb": "skjerm", "pos": "subst", "g": "m", "forms": ["skjermen", "skjermer", "skjermene"], "de": "Bildschirm", "en": "screen", "ex": ["Jeg har to skjermer på jobben.", "Ich habe bei der Arbeit zwei Bildschirme."] },
+        { "nb": "passord", "pos": "subst", "g": "n", "forms": ["passordet", "passord", "passordene"], "de": "Passwort", "en": "password", "ex": ["Jeg har glemt passordet mitt.", "Ich habe mein Passwort vergessen."] },
+        { "nb": "adgangskort", "pos": "subst", "g": "n", "forms": ["adgangskortet", "adgangskort", "adgangskortene"], "de": "Zugangskarte, Ausweis", "en": "access card", "ex": ["Husk adgangskortet!", "Denk an deine Zugangskarte!"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har glemt passordet mitt.", "de": "Ich habe mein Passwort vergessen." },
+        { "nb": "Skal vi spise lunsj sammen?", "de": "Wollen wir zusammen Mittag essen?" },
+        { "nb": "Hvor er møterommet?", "de": "Wo ist der Besprechungsraum?" }
+      ]
+    },
+    {
+      "title": "Aufgaben",
+      "words": [
+        { "nb": "oppgave", "pos": "subst", "g": "m", "forms": ["oppgaven", "oppgaver", "oppgavene"], "de": "Aufgabe", "en": "task", "ex": ["Kan du forklare oppgaven en gang til?", "Kannst du die Aufgabe noch einmal erklären?"] },
+        { "nb": "prosjekt", "pos": "subst", "g": "n", "forms": ["prosjektet", "prosjekter", "prosjektene"], "de": "Projekt", "en": "project", "ex": ["Prosjektet skal være ferdig i juni.", "Das Projekt soll im Juni fertig sein."] },
+        { "nb": "frist", "pos": "subst", "g": "m", "forms": ["fristen", "frister", "fristene"], "de": "Frist", "en": "deadline", "ex": ["Sjefen sa at fristen var på fredag.", "Die Chefin sagte, die Frist sei am Freitag."] },
+        { "nb": "ansvar", "pos": "subst", "g": "n", "forms": ["ansvaret", "-", "-"], "de": "Verantwortung", "en": "responsibility", "ex": ["Hvem har ansvaret for prosjektet?", "Wer ist für das Projekt verantwortlich?"] },
+        { "nb": "rapport", "pos": "subst", "g": "m", "forms": ["rapporten", "rapporter", "rapportene"], "de": "Bericht", "en": "report", "ex": ["Hun spurte om jeg hadde lest rapporten.", "Sie fragte, ob ich den Bericht gelesen hätte."] },
+        { "nb": "presentasjon", "pos": "subst", "g": "m", "forms": ["presentasjonen", "presentasjoner", "presentasjonene"], "de": "Präsentation", "en": "presentation", "ex": ["Presentasjonen gikk bra.", "Die Präsentation lief gut."] },
+        { "nb": "forklare", "pos": "verb", "forms": ["forklarer", "forklarte", "forklart"], "de": "erklären", "en": "to explain", "ex": ["Hun forklarte alt veldig godt.", "Sie hat alles sehr gut erklärt."] },
+        { "nb": "vise", "pos": "verb", "forms": ["viser", "viste", "vist"], "de": "zeigen", "en": "to show", "note": "„vise rundt“ = herumführen.", "ex": ["Sjefen viste meg rundt.", "Der Chef hat mich herumgeführt."] }
+      ],
+      "sentences": [
+        { "nb": "Sjefen sa at fristen var på fredag.", "de": "Die Chefin sagte, die Frist sei am Freitag." },
+        { "nb": "Hun spurte om jeg hadde lest rapporten.", "de": "Sie fragte, ob ich den Bericht gelesen hätte." },
+        { "nb": "Han sa at han ikke kunne komme.", "de": "Er sagte, er könne nicht kommen." }
+      ]
+    },
+    {
+      "title": "Fragen und Antworten",
+      "words": [
+        { "nb": "lure", "pos": "verb", "forms": ["lurer", "lurte", "lurt"], "de": "sich fragen (lure på); reinlegen", "en": "to wonder; to trick", "ex": ["Jeg lurer på om du kan hjelpe meg.", "Ich wollte fragen, ob du mir helfen kannst."] },
+        { "nb": "om", "pos": "konj", "de": "ob", "en": "whether, if", "note": "Als Präposition: über, um, in (om sommeren, om en uke).", "ex": ["Vet du om hun kommer?", "Weißt du, ob sie kommt?"] },
+        { "nb": "svare", "pos": "verb", "forms": ["svarer", "svarte", "svart"], "de": "antworten", "en": "to answer", "ex": ["Hun svarte ikke på e-posten.", "Sie hat nicht auf die E-Mail geantwortet."] },
+        { "nb": "hjelpsom", "pos": "adj", "forms": ["hjelpsomt", "hjelpsomme"], "de": "hilfsbereit", "en": "helpful", "ex": ["Kollegene er veldig hjelpsomme.", "Die Kollegen sind sehr hilfsbereit."] },
+        { "nb": "opptatt", "pos": "adj", "forms": ["opptatt", "opptatte"], "de": "beschäftigt; besetzt", "en": "busy; occupied", "ex": ["Hun er opptatt akkurat nå.", "Sie ist gerade beschäftigt."] },
+        { "nb": "ringe", "pos": "verb", "forms": ["ringer", "ringte", "ringt"], "de": "anrufen; klingeln", "en": "to call; to ring", "ex": ["Kan du ringe meg i morgen?", "Kannst du mich morgen anrufen?"] },
+        { "nb": "avtale", "pos": "subst", "g": "m", "forms": ["avtalen", "avtaler", "avtalene"], "de": "Vereinbarung, Termin", "en": "agreement, appointment", "ex": ["Jeg har en avtale klokka to.", "Ich habe um zwei einen Termin."] },
+        { "nb": "spørsmål", "pos": "subst", "g": "n", "forms": ["spørsmålet", "spørsmål", "spørsmålene"], "de": "Frage", "en": "question", "ex": ["Har du noen spørsmål?", "Hast du Fragen?"] },
+        { "nb": "med en gang", "pos": "uttr", "de": "sofort", "en": "at once", "ex": ["Jeg kommer med en gang!", "Ich komme sofort!"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg lurer på om du kan hjelpe meg.", "de": "Ich wollte fragen, ob du mir helfen kannst." },
+        { "nb": "Vet du hvem som har nøkkelen?", "de": "Weißt du, wer den Schlüssel hat?" },
+        { "nb": "Kan du si meg hvor kantinen er?", "de": "Kannst du mir sagen, wo die Kantine ist?" },
+        { "nb": "Jeg lurer på hva som skjedde.", "de": "Ich frage mich, was passiert ist." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Første dag i banken",
+    "nb": [
+      "Anna begynte i den nye jobben sin på mandag. Klokka åtte møtte hun sjefen sin, Erik, i resepsjonen. Han ga henne et adgangskort og viste henne rundt.",
+      "Først hilste hun på kollegene i avdelingen. Alle var hyggelige og hjelpsomme. En kollega spurte om hun ville spise lunsj sammen med dem i kantinen.",
+      "Etter lunsj fikk Anna sin første oppgave: Hun skulle lese en rapport og lage en kort presentasjon. Erik sa at fristen var på fredag.",
+      "Om ettermiddagen skulle Anna logge på systemet. Men hun hadde glemt passordet! Heldigvis hjalp IT-avdelingen henne med en gang."
+    ],
+    "de": [
+      "Anna hat am Montag ihre neue Stelle angetreten. Um acht Uhr traf sie ihren Chef Erik am Empfang. Er gab ihr eine Zugangskarte und führte sie herum.",
+      "Zuerst begrüßte sie die Kollegen in der Abteilung. Alle waren nett und hilfsbereit. Eine Kollegin fragte, ob sie mit ihnen in der Kantine zu Mittag essen wolle.",
+      "Nach dem Mittagessen bekam Anna ihre erste Aufgabe: Sie sollte einen Bericht lesen und eine kurze Präsentation erstellen. Erik sagte, die Frist sei Freitag.",
+      "Am Nachmittag wollte Anna sich im System anmelden. Aber sie hatte das Passwort vergessen! Zum Glück half ihr die IT-Abteilung sofort."
+    ],
+    "q": [
+      { "q": "Hva fikk Anna av Erik?", "a": ["Et adgangskort.", "En rapport.", "En ny PC."] },
+      { "q": "Når er fristen for presentasjonen?", "a": ["På fredag.", "På mandag.", "Etter lunsj."] },
+      { "q": "Hvilket problem hadde Anna om ettermiddagen?", "a": ["Hun hadde glemt passordet.", "Hun fant ikke kantinen.", "Hun var syk."] }
+    ]
+  }
+}

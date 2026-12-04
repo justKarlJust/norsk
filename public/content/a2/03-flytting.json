@@ -1,0 +1,107 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "nr": 3,
+  "title": "Flytting",
+  "titleDe": "Umzug",
+  "intro": "Kisten packen, Mietvertrag unterschreiben, ankommen – mit Plusquamperfekt und Zeitsätzen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Plusquamperfekt: hadde + Partizip",
+      "md": [
+        "Was **vor** einem anderen Ereignis in der Vergangenheit passiert ist: [[hadde]] + Partizip.",
+        "- [[Da vi kom fram, hadde flyttebilen allerede kommet.]] – Als wir ankamen, war der Umzugswagen schon gekommen.",
+        "- [[Hun hadde aldri vært i Norge før.]] – Sie war noch nie in Norwegen gewesen.",
+        "> Anders als im Deutschen (war gekommen, hatte gepackt) gibt es nur ein Hilfsverb: [[hadde]]. Bei Bewegungsverben hört man manchmal auch [[var]] ([[Hun var reist.]]) – [[hadde]] ist immer richtig."
+      ]
+    },
+    {
+      "title": "Zeitsätze: før, etter at, mens",
+      "md": [
+        "- [[før]] – bevor: [[Før vi flyttet, solgte vi bilen.]]",
+        "- [[etter at]] – nachdem (oft mit Plusquamperfekt): [[Etter at vi hadde pakket ut, spiste vi pizza.]]",
+        "- [[mens]] – während: [[Mens jeg pakket, laget han mat.]]",
+        "> Steht der Nebensatz vorne, folgt im Hauptsatz sofort das Verb: Før vi flyttet, **solgte** vi …"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Packen",
+      "words": [
+        { "nb": "flytting", "pos": "subst", "g": "m", "forms": ["flyttingen", "flyttinger", "flyttingene"], "de": "Umzug", "en": "move, moving", "ex": ["Flyttingen tok hele dagen.", "Der Umzug hat den ganzen Tag gedauert."] },
+        { "nb": "eske", "pos": "subst", "g": "f", "forms": ["eska", "esker", "eskene"], "de": "Karton, Schachtel", "en": "box", "ex": ["Vi har pakket alle eskene.", "Wir haben alle Kartons gepackt."] },
+        { "nb": "pakke", "pos": "verb", "forms": ["pakker", "pakket", "pakket"], "de": "packen", "en": "to pack", "ex": ["Har du pakket kofferten?", "Hast du den Koffer gepackt?"] },
+        { "nb": "flyttebil", "pos": "subst", "g": "m", "forms": ["flyttebilen", "flyttebiler", "flyttebilene"], "de": "Umzugswagen", "en": "moving van", "ex": ["Flyttebilen kommer klokka åtte.", "Der Umzugswagen kommt um acht Uhr."] },
+        { "nb": "møbel", "pos": "subst", "g": "n", "forms": ["møbelet", "møbler", "møblene"], "de": "Möbelstück; Plural: Möbel", "en": "piece of furniture", "ex": ["Vi solgte nesten alle møblene.", "Wir haben fast alle Möbel verkauft."] },
+        { "nb": "bære", "pos": "verb", "forms": ["bærer", "bar", "båret"], "de": "tragen", "en": "to carry", "ex": ["Kan du hjelpe meg å bære sofaen?", "Kannst du mir helfen, das Sofa zu tragen?"] },
+        { "nb": "tom", "pos": "adj", "forms": ["tomt", "tomme"], "de": "leer", "en": "empty", "ex": ["Leiligheten er helt tom nå.", "Die Wohnung ist jetzt ganz leer."] },
+        { "nb": "full", "pos": "adj", "forms": ["fullt", "fulle"], "de": "voll", "en": "full", "ex": ["Bilen er full av esker.", "Das Auto ist voller Kartons."] }
+      ],
+      "sentences": [
+        { "nb": "Vi har pakket alle eskene.", "de": "Wir haben alle Kartons gepackt." },
+        { "nb": "Kan du hjelpe meg å bære sofaen?", "de": "Kannst du mir helfen, das Sofa zu tragen?" },
+        { "nb": "Leiligheten er helt tom nå.", "de": "Die Wohnung ist jetzt ganz leer." }
+      ]
+    },
+    {
+      "title": "Die neue Wohnung",
+      "words": [
+        { "nb": "utleier", "pos": "subst", "g": "m", "forms": ["utleieren", "utleiere", "utleierne"], "de": "Vermieter", "en": "landlord", "ex": ["Utleieren bor i første etasje.", "Der Vermieter wohnt im Erdgeschoss."] },
+        { "nb": "husleie", "pos": "subst", "g": "f", "forms": ["husleia", "husleier", "husleiene"], "de": "Miete", "en": "rent", "ex": ["Husleia er 14 000 kroner i måneden.", "Die Miete beträgt 14 000 Kronen im Monat."] },
+        { "nb": "depositum", "pos": "subst", "g": "n", "forms": ["depositumet", "depositum", "depositumene"], "de": "Kaution", "en": "deposit", "note": "Höchstens sechs Monatsmieten, auf einem eigenen Konto (Husleieloven § 3-5).", "ex": ["Depositumet er tre månedsleier.", "Die Kaution beträgt drei Monatsmieten."] },
+        { "nb": "kontrakt", "pos": "subst", "g": "m", "forms": ["kontrakten", "kontrakter", "kontraktene"], "de": "Vertrag", "en": "contract", "ex": ["Vi har skrevet under kontrakten.", "Wir haben den Vertrag unterschrieben."] },
+        { "nb": "leie", "pos": "verb", "forms": ["leier", "leide", "leid"], "de": "mieten; vermieten (leie ut)", "en": "to rent", "ex": ["Vi leier en leilighet i Knarvik.", "Wir mieten eine Wohnung in Knarvik."] },
+        { "nb": "strøm", "pos": "subst", "g": "m", "forms": ["strømmen", "strømmer", "strømmene"], "de": "Strom; Strömung", "en": "electricity; current", "ex": ["Strømmen er ikke med i husleia.", "Der Strom ist nicht in der Miete enthalten."] },
+        { "nb": "bod", "pos": "subst", "g": "m", "forms": ["boden", "boder", "bodene"], "de": "Abstellraum, Kellerabteil", "en": "storage room", "ex": ["Syklene står i boden.", "Die Fahrräder stehen im Abstellraum."] },
+        { "nb": "flytte inn", "pos": "verb", "forms": ["flytter inn", "flyttet inn", "flyttet inn"], "de": "einziehen", "en": "to move in", "ex": ["Når kan vi flytte inn?", "Wann können wir einziehen?"] }
+      ],
+      "sentences": [
+        { "nb": "Når kan vi flytte inn?", "de": "Wann können wir einziehen?" },
+        { "nb": "Strømmen er ikke med i husleia.", "de": "Der Strom ist nicht in der Miete enthalten." },
+        { "nb": "Vi har skrevet under kontrakten.", "de": "Wir haben den Vertrag unterschrieben." }
+      ]
+    },
+    {
+      "title": "Ankommen",
+      "words": [
+        { "nb": "allerede", "pos": "adv", "de": "schon, bereits", "en": "already", "ex": ["Utleieren hadde allerede gått.", "Der Vermieter war schon gegangen."] },
+        { "nb": "fortsatt", "pos": "adv", "de": "immer noch", "en": "still", "ex": ["Det er fortsatt mye rot her.", "Hier ist immer noch viel Unordnung."] },
+        { "nb": "pakke ut", "pos": "verb", "forms": ["pakker ut", "pakket ut", "pakket ut"], "de": "auspacken", "en": "to unpack", "ex": ["Vi har ikke pakket ut ennå.", "Wir haben noch nicht ausgepackt."] },
+        { "nb": "hjemlengsel", "pos": "subst", "g": "m", "forms": ["hjemlengselen", "-", "-"], "de": "Heimweh", "en": "homesickness", "ex": ["Har du hjemlengsel?", "Hast du Heimweh?"] },
+        { "nb": "ordne", "pos": "verb", "forms": ["ordner", "ordnet", "ordnet"], "de": "regeln, erledigen, ordnen", "en": "to arrange, sort out", "ex": ["Vi må ordne mye den første uka.", "Wir müssen in der ersten Woche viel erledigen."] },
+        { "nb": "rot", "pos": "subst", "g": "n", "forms": ["rotet", "-", "-"], "de": "Unordnung, Durcheinander", "en": "mess", "note": "Nicht verwechseln mit „rot“ (m) = Wurzel.", "ex": ["Unnskyld rotet!", "Entschuldige die Unordnung!"] },
+        { "nb": "slitsom", "pos": "adj", "forms": ["slitsomt", "slitsomme"], "de": "anstrengend", "en": "tiring", "ex": ["De første ukene var slitsomme.", "Die ersten Wochen waren anstrengend."] },
+        { "nb": "før", "pos": "konj", "de": "bevor; vorher, früher", "en": "before", "ex": ["Før vi flyttet, solgte vi bilen.", "Bevor wir umgezogen sind, haben wir das Auto verkauft."] },
+        { "nb": "etter at", "pos": "konj", "de": "nachdem", "en": "after", "ex": ["Etter at vi hadde pakket ut, spiste vi pizza.", "Nachdem wir ausgepackt hatten, aßen wir Pizza."] }
+      ],
+      "sentences": [
+        { "nb": "Da vi kom fram, hadde utleieren allerede gått.", "de": "Als wir ankamen, war der Vermieter schon gegangen." },
+        { "nb": "Etter at vi hadde pakket ut, spiste vi pizza.", "de": "Nachdem wir ausgepackt hatten, aßen wir Pizza." },
+        { "nb": "Det er fortsatt mye rot her.", "de": "Hier ist immer noch viel Unordnung." },
+        { "nb": "Mens jeg pakket, laget han middag.", "de": "Während ich gepackt habe, hat er gekocht." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Ny i Norge",
+    "nb": [
+      "Markus og Julia flyttet fra München til Knarvik i mars. Knarvik ligger i Alver kommune, omtrent en halvtime nord for Bergen.",
+      "Før de flyttet, hadde de solgt nesten alle møblene. De tok bare med seg tjue esker med klær, bøker og kjøkkenting.",
+      "Leiligheten leier de av en eldre dame. Husleia er 13 500 kroner i måneden, og strømmen kommer i tillegg. Depositumet var tre månedsleier.",
+      "De første ukene var slitsomme. De måtte ordne mye: adresse, bankkonto og skattekort. Men nå føler de seg hjemme. «Vi har ikke hjemlengsel – ennå», sier Julia og ler."
+    ],
+    "de": [
+      "Markus und Julia sind im März von München nach Knarvik gezogen. Knarvik liegt in der Gemeinde Alver, etwa eine halbe Stunde nördlich von Bergen.",
+      "Bevor sie umzogen, hatten sie fast alle Möbel verkauft. Sie nahmen nur zwanzig Kartons mit Kleidung, Büchern und Küchensachen mit.",
+      "Die Wohnung mieten sie von einer älteren Dame. Die Miete beträgt 13 500 Kronen im Monat, Strom kommt dazu. Die Kaution betrug drei Monatsmieten.",
+      "Die ersten Wochen waren anstrengend. Sie mussten viel erledigen: Adresse, Bankkonto und Steuerkarte. Aber jetzt fühlen sie sich zu Hause. „Wir haben kein Heimweh – noch nicht“, sagt Julia und lacht."
+    ],
+    "q": [
+      { "q": "Hvor bor Markus og Julia nå?", "a": ["I Knarvik.", "I München.", "I sentrum av Bergen."] },
+      { "q": "Hva gjorde de før de flyttet?", "a": ["De solgte nesten alle møblene.", "De kjøpte et hus i Norge.", "De leide en stor flyttebil."] },
+      { "q": "Hvordan var de første ukene?", "a": ["Slitsomme.", "Kjedelige.", "Veldig rolige."] }
+    ]
+  }
+}

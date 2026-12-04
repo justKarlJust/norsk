@@ -32,7 +32,18 @@
       "id": "A2",
       "title": "Grundlagen",
       "desc": "Vergangenheit erzählen, Pläne, Wohnen und Arbeiten in Norwegen, erste Lesetexte – ca. 500 Wörter",
-      "lessons": []
+      "lessons": [
+        "a2/01-hva-gjorde-du-i-helgen.json",
+        "a2/02-da-jeg-var-liten.json",
+        "a2/03-flytting.json",
+        "a2/04-hverdagen.json",
+        "a2/05-bolig.json",
+        "a2/06-naboer-og-dugnad.json",
+        "a2/07-jobbsoknad.json",
+        "a2/08-forste-dag-pa-jobben.json",
+        "a2/09-hos-legen.json",
+        "a2/10-pa-tur.json"
+      ]
     },
     {
       "id": "B1",

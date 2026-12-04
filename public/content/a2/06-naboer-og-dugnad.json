@@ -1,0 +1,118 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "nr": 6,
+  "title": "Naboer og dugnad",
+  "titleDe": "Nachbarn, Müll und Hausregeln",
+  "intro": "Gemeinschaftsarbeit, Mülltrennung, Hausordnung – und das Passiv: wird gemacht.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Passiv mit „bli“",
+      "md": [
+        "Deutsch **werden** = [[bli]]. Passiv: [[bli]] + Partizip.",
+        "| Zeit | Norwegisch | Deutsch |",
+        "|---|---|---|",
+        "| Präsens | [[Søppelet blir hentet.]] | Der Müll wird abgeholt. |",
+        "| Präteritum | [[Huset ble bygget i 1950.]] | Das Haus wurde 1950 gebaut. |",
+        "| Perfekt | [[Huset har blitt malt.]] | Das Haus ist gestrichen worden. |",
+        "- Wer es tut, steht mit [[av]]: [[Plenen ble klippet av naboen.]] – … vom Nachbarn."
+      ]
+    },
+    {
+      "title": "s-Passiv: sorteres, selges",
+      "md": [
+        "Nach Modalverben und in Regeln, Schildern und Anzeigen hängt man einfach **-s** an den Infinitiv:",
+        "- [[Papp og plast må sorteres.]] – Pappe und Plastik müssen getrennt werden.",
+        "- [[Leiligheten selges.]] – Die Wohnung wird verkauft. (Anzeige)",
+        "- [[Hunder skal holdes i bånd.]] – Hunde sind an der Leine zu führen.",
+        "> Das s-Passiv klingt formell und steht fast nur im Präsens und Infinitiv. Im Gespräch nimmt man meist [[bli]]."
+      ]
+    },
+    {
+      "title": "Dugnad",
+      "md": [
+        "Ein [[dugnad]] ist unbezahlte Gemeinschaftsarbeit: Nachbarn räumen zusammen den Hof auf, Eltern streichen den Kindergartenzaun. Mitmachen wird erwartet – danach gibt es oft Würstchen und Kaffee.",
+        "> Wer neu ist, lernt bei der [[dugnad]] am schnellsten die Nachbarn kennen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Nachbarn",
+      "words": [
+        { "nb": "nabo", "pos": "subst", "g": "m", "forms": ["naboen", "naboer", "naboene"], "de": "Nachbar", "en": "neighbour", "ex": ["Naboen vår er veldig vennlig.", "Unser Nachbar ist sehr freundlich."] },
+        { "nb": "nabolag", "pos": "subst", "g": "n", "forms": ["nabolaget", "nabolag", "nabolagene"], "de": "Nachbarschaft, Viertel", "en": "neighbourhood", "ex": ["Det er et rolig nabolag.", "Das ist eine ruhige Gegend."] },
+        { "nb": "dugnad", "pos": "subst", "g": "m", "forms": ["dugnaden", "dugnader", "dugnadene"], "de": "Gemeinschaftsarbeit", "en": "voluntary community work", "ex": ["Det er dugnad i borettslaget på lørdag.", "Am Samstag ist Gemeinschaftsarbeit in der Wohnanlage."] },
+        { "nb": "bråk", "pos": "subst", "g": "n", "forms": ["bråket", "-", "-"], "de": "Lärm; Ärger", "en": "noise; trouble", "ex": ["Det var mye bråk i går kveld.", "Gestern Abend war es sehr laut."] },
+        { "nb": "støy", "pos": "subst", "g": "m", "forms": ["støyen", "-", "-"], "de": "Lärm", "en": "noise", "ex": ["Naboen klaget på støyen.", "Der Nachbar hat sich über den Lärm beschwert."] },
+        { "nb": "klage", "pos": "verb", "forms": ["klager", "klaget", "klaget"], "de": "sich beschweren, klagen", "en": "to complain", "note": "„klage på“ = sich über etwas beschweren.", "ex": ["Vi har aldri klaget på naboene.", "Wir haben uns nie über die Nachbarn beschwert."] },
+        { "nb": "hensyn", "pos": "subst", "g": "n", "forms": ["hensynet", "hensyn", "hensynene"], "de": "Rücksicht", "en": "consideration", "note": "„ta hensyn til“ = Rücksicht nehmen auf.", "ex": ["Vi må ta hensyn til naboene.", "Wir müssen auf die Nachbarn Rücksicht nehmen."] },
+        { "nb": "vennlig", "pos": "adj", "forms": ["vennlig", "vennlige"], "de": "freundlich", "en": "friendly", "ex": ["Alle i huset er vennlige.", "Alle im Haus sind freundlich."] }
+      ],
+      "sentences": [
+        { "nb": "Naboen vår er veldig vennlig.", "de": "Unser Nachbar ist sehr freundlich." },
+        { "nb": "Vi må ta hensyn til naboene.", "de": "Wir müssen auf die Nachbarn Rücksicht nehmen." },
+        { "nb": "Naboen klaget på støyen.", "de": "Der Nachbar hat sich über den Lärm beschwert." }
+      ]
+    },
+    {
+      "title": "Müll und Recycling",
+      "words": [
+        { "nb": "søppel", "pos": "subst", "g": "n", "forms": ["søppelet", "-", "-"], "de": "Müll", "en": "rubbish, trash", "note": "Gesprochen oft „søpla“. In Bergen: „boss“.", "ex": ["Søppelet blir hentet hver tirsdag.", "Der Müll wird jeden Dienstag abgeholt."] },
+        { "nb": "sortere", "pos": "verb", "forms": ["sorterer", "sorterte", "sortert"], "de": "sortieren, trennen", "en": "to sort", "ex": ["Vi sorterer alt søppel.", "Wir trennen den ganzen Müll."] },
+        { "nb": "papp", "pos": "subst", "g": "m", "forms": ["pappen", "-", "-"], "de": "Pappe", "en": "cardboard", "ex": ["Pappen skal i den blå dunken.", "Die Pappe kommt in die blaue Tonne."] },
+        { "nb": "plast", "pos": "subst", "g": "m", "forms": ["plasten", "-", "-"], "de": "Plastik, Kunststoff", "en": "plastic", "ex": ["Plasten må vaskes før den kastes.", "Das Plastik muss vor dem Wegwerfen ausgespült werden."] },
+        { "nb": "glass", "pos": "subst", "g": "n", "forms": ["glasset", "glass", "glassene"], "de": "Glas", "en": "glass", "ex": ["Hvor kaster jeg glass?", "Wo werfe ich Glas weg?"] },
+        { "nb": "pant", "pos": "subst", "g": "m", "forms": ["panten", "-", "-"], "de": "Pfand", "en": "deposit (on bottles)", "ex": ["Det er pant på flaskene.", "Auf den Flaschen ist Pfand."] },
+        { "nb": "hente", "pos": "verb", "forms": ["henter", "hentet", "hentet"], "de": "holen, abholen", "en": "to fetch, collect", "ex": ["Jeg henter barna i barnehagen.", "Ich hole die Kinder im Kindergarten ab."] },
+        { "nb": "kaste", "pos": "verb", "forms": ["kaster", "kastet", "kastet"], "de": "werfen; wegwerfen", "en": "to throw (away)", "ex": ["Hun kastet de gamle avisene.", "Sie hat die alten Zeitungen weggeworfen."] }
+      ],
+      "sentences": [
+        { "nb": "Søppelet blir hentet hver tirsdag.", "de": "Der Müll wird jeden Dienstag abgeholt." },
+        { "nb": "Papp og plast må sorteres.", "de": "Pappe und Plastik müssen getrennt werden." },
+        { "nb": "Hvor kaster jeg glass?", "de": "Wo werfe ich Glas weg?" }
+      ]
+    },
+    {
+      "title": "Regeln",
+      "words": [
+        { "nb": "regel", "pos": "subst", "g": "m", "forms": ["regelen", "regler", "reglene"], "de": "Regel", "en": "rule", "ex": ["Husk reglene i borettslaget.", "Denk an die Regeln der Wohnanlage."] },
+        { "nb": "forbudt", "pos": "adj", "forms": ["forbudt", "forbudte"], "de": "verboten", "en": "forbidden", "ex": ["Røyking er forbudt på balkongen.", "Rauchen ist auf dem Balkon verboten."] },
+        { "nb": "tillatt", "pos": "adj", "forms": ["tillatt", "tillatte"], "de": "erlaubt", "en": "allowed", "ex": ["Det er ikke tillatt å parkere her.", "Parken ist hier nicht erlaubt."] },
+        { "nb": "røyke", "pos": "verb", "forms": ["røyker", "røykte", "røykt"], "de": "rauchen", "en": "to smoke", "ex": ["Han røyker ikke lenger.", "Er raucht nicht mehr."] },
+        { "nb": "parkere", "pos": "verb", "forms": ["parkerer", "parkerte", "parkert"], "de": "parken", "en": "to park", "ex": ["Hvor kan jeg parkere?", "Wo kann ich parken?"] },
+        { "nb": "styre", "pos": "subst", "g": "n", "forms": ["styret", "styrer", "styrene"], "de": "Vorstand", "en": "board", "ex": ["Styret har sendt ut en beskjed.", "Der Vorstand hat eine Mitteilung verschickt."] },
+        { "nb": "felles", "pos": "adj", "forms": ["felles", "felles"], "de": "gemeinsam", "en": "common, shared", "ex": ["Vi har felles vaskerom.", "Wir haben eine gemeinsame Waschküche."] },
+        { "nb": "gjenvinning", "pos": "subst", "g": "m", "forms": ["gjenvinningen", "-", "-"], "de": "Recycling, Wiederverwertung", "en": "recycling", "ex": ["Glass og metall går til gjenvinning.", "Glas und Metall gehen ins Recycling."] },
+        { "nb": "beskjed", "pos": "subst", "g": "m", "forms": ["beskjeden", "beskjeder", "beskjedene"], "de": "Nachricht, Bescheid", "en": "message, notice", "note": "„gi beskjed“ = Bescheid geben.", "ex": ["Gi beskjed hvis du ikke kan komme.", "Gib Bescheid, wenn du nicht kommen kannst."] }
+      ],
+      "sentences": [
+        { "nb": "Røyking er forbudt på balkongen.", "de": "Rauchen ist auf dem Balkon verboten." },
+        { "nb": "Huset ble bygget i 1950.", "de": "Das Haus wurde 1950 gebaut." },
+        { "nb": "Det er ikke tillatt å parkere her.", "de": "Parken ist hier nicht erlaubt." },
+        { "nb": "Plenen ble klippet av naboen.", "de": "Der Rasen wurde vom Nachbarn gemäht." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Beskjed fra styret",
+    "nb": [
+      "Hei, alle sammen! Lørdag 24. april er det vårdugnad i borettslaget. Vi starter klokka 10 og holder på til klokka 14.",
+      "Det er mye som skal gjøres: Plenen skal klippes, vinduene i trappeoppgangen skal vaskes, og fellesarealene skal ryddes. Barna kan hjelpe til med å plukke søppel.",
+      "Etter dugnaden blir det grilling og kaffe på plenen. Styret kjøper inn pølser og kaker.",
+      "Husk også: Fra 1. mai blir matavfallet hentet på onsdager, ikke på tirsdager. Har du spørsmål, kan du sende en e-post til styret. Hilsen styret"
+    ],
+    "de": [
+      "Hallo zusammen! Am Samstag, dem 24. April, ist Frühjahrs-Gemeinschaftsarbeit in der Wohnanlage. Wir fangen um 10 Uhr an und machen bis 14 Uhr.",
+      "Es gibt viel zu tun: Der Rasen muss gemäht, die Fenster im Treppenhaus müssen geputzt und die Gemeinschaftsflächen aufgeräumt werden. Die Kinder können beim Müllsammeln helfen.",
+      "Nach der Arbeit wird auf dem Rasen gegrillt und es gibt Kaffee. Der Vorstand kauft Würstchen und Kuchen.",
+      "Bitte beachtet auch: Ab dem 1. Mai wird der Biomüll mittwochs abgeholt, nicht dienstags. Wenn ihr Fragen habt, könnt ihr dem Vorstand eine E-Mail schicken. Gruß, der Vorstand"
+    ],
+    "q": [
+      { "q": "Når slutter dugnaden?", "a": ["Klokka 14.", "Klokka 10.", "Klokka 12."] },
+      { "q": "Hva kan barna gjøre?", "a": ["Plukke søppel.", "Vaske vinduene.", "Klippe plenen."] },
+      { "q": "Hva er nytt fra 1. mai?", "a": ["Matavfallet blir hentet på onsdager.", "Dugnaden starter klokka 10.", "Styret kjøper pølser."] }
+    ]
+  }
+}

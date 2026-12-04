@@ -1,0 +1,117 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "nr": 4,
+  "title": "Stå opp og legg deg",
+  "titleDe": "Alltag mit Partikelverben",
+  "intro": "Aufstehen, anziehen, Licht aus: Partikelverben – und wo das Pronomen hinkommt.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Partikelverben",
+      "md": [
+        "Wie deutsche trennbare Verben (aufstehen, ausmachen) – nur steht die Partikel **immer hinter** dem Verb, auch im Infinitiv:",
+        "| Deutsch | Norwegisch |",
+        "|---|---|",
+        "| aufstehen | [[å stå opp]] |",
+        "| das Licht ausmachen | [[å slå av lyset]] |",
+        "| auspacken | [[å pakke ut]] |",
+        "| aufgeben | [[å gi opp]] |",
+        "- Die Partikel ist **betont** und ändert oft die Bedeutung: [[se]] (sehen) – [[se ut]] (aussehen); [[finne]] (finden) – [[finne ut]] (herausfinden).",
+        "- Ein **Nomen** als Objekt steht meist hinter der Partikel: [[Slå av lyset!]]",
+        "- Ein **Pronomen** steht davor: [[Slå det av!]] – nie *Slå av det.*"
+      ]
+    },
+    {
+      "title": "Reflexiv: kle på seg, legge seg",
+      "md": [
+        "| | |",
+        "|---|---|",
+        "| [[jeg kler på meg]] | [[vi kler på oss]] |",
+        "| [[du kler på deg]] | [[dere kler på dere]] |",
+        "| [[han / hun kler på seg]] | [[de kler på seg]] |",
+        "- [[Jeg legger meg klokka elleve.]] – Ich gehe um elf ins Bett.",
+        "- [[Ta på deg jakka!]] – Zieh dir die Jacke an!",
+        "> Imperativ = Infinitiv ohne -e: [[legg deg]], [[skynd deg]], [[ta på deg]]."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Morgens",
+      "words": [
+        { "nb": "stå opp", "pos": "verb", "forms": ["står opp", "sto opp", "stått opp"], "de": "aufstehen", "en": "to get up", "note": "Präteritum auch „stod opp“.", "ex": ["Jeg står opp klokka halv sju.", "Ich stehe um halb sieben auf."] },
+        { "nb": "kle på seg", "pos": "verb", "forms": ["kler på seg", "kledde på seg", "kledd på seg"], "de": "sich anziehen", "en": "to get dressed", "ex": ["Barna kler på seg.", "Die Kinder ziehen sich an."] },
+        { "nb": "ta på seg", "pos": "verb", "forms": ["tar på seg", "tok på seg", "tatt på seg"], "de": "(sich etwas) anziehen", "en": "to put on", "ex": ["Ta på deg jakka, det er kaldt!", "Zieh dir die Jacke an, es ist kalt!"] },
+        { "nb": "vekkerklokke", "pos": "subst", "g": "f", "forms": ["vekkerklokka", "vekkerklokker", "vekkerklokkene"], "de": "Wecker", "en": "alarm clock", "ex": ["Vekkerklokka ringer klokka seks.", "Der Wecker klingelt um sechs."] },
+        { "nb": "tannbørste", "pos": "subst", "g": "m", "forms": ["tannbørsten", "tannbørster", "tannbørstene"], "de": "Zahnbürste", "en": "toothbrush", "ex": ["Jeg har glemt tannbørsten.", "Ich habe die Zahnbürste vergessen."] },
+        { "nb": "pusse", "pos": "verb", "forms": ["pusser", "pusset", "pusset"], "de": "putzen, polieren", "en": "to brush, polish", "note": "„pusse tennene“ = Zähne putzen.", "ex": ["Har du pusset tennene?", "Hast du die Zähne geputzt?"] },
+        { "nb": "skynde seg", "pos": "verb", "forms": ["skynder seg", "skyndte seg", "skyndt seg"], "de": "sich beeilen", "en": "to hurry", "ex": ["Vi må skynde oss!", "Wir müssen uns beeilen!"] },
+        { "nb": "matpakke", "pos": "subst", "g": "f", "forms": ["matpakka", "matpakker", "matpakkene"], "de": "Pausenbrot, Brotzeit", "en": "packed lunch", "note": "Typisch norwegisch: belegte Brote in Butterbrotpapier, für Schule und Büro.", "ex": ["Har du smurt matpakka?", "Hast du dein Pausenbrot geschmiert?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg står opp klokka halv sju.", "de": "Ich stehe um halb sieben auf." },
+        { "nb": "Ta på deg jakka, det er kaldt!", "de": "Zieh dir die Jacke an, es ist kalt!" },
+        { "nb": "Vi må skynde oss!", "de": "Wir müssen uns beeilen!" }
+      ]
+    },
+    {
+      "title": "Im Haushalt",
+      "words": [
+        { "nb": "slå på", "pos": "verb", "forms": ["slår på", "slo på", "slått på"], "de": "einschalten", "en": "to switch on", "ex": ["Kan du slå på radioen?", "Kannst du das Radio einschalten?"] },
+        { "nb": "slå av", "pos": "verb", "forms": ["slår av", "slo av", "slått av"], "de": "ausschalten", "en": "to switch off", "ex": ["Husk å slå av lyset!", "Denk daran, das Licht auszumachen!"] },
+        { "nb": "vaske opp", "pos": "verb", "forms": ["vasker opp", "vasket opp", "vasket opp"], "de": "abspülen, abwaschen", "en": "to do the dishes", "ex": ["Hvem vasker opp i dag?", "Wer spült heute ab?"] },
+        { "nb": "henge opp", "pos": "verb", "forms": ["henger opp", "hengte opp", "hengt opp"], "de": "aufhängen", "en": "to hang up", "ex": ["Jeg henger opp klesvasken.", "Ich hänge die Wäsche auf."] },
+        { "nb": "klesvask", "pos": "subst", "g": "m", "forms": ["klesvasken", "-", "-"], "de": "Wäsche (zum Waschen)", "en": "laundry", "ex": ["Klesvasken er tørr.", "Die Wäsche ist trocken."] },
+        { "nb": "oppvaskmaskin", "pos": "subst", "g": "m", "forms": ["oppvaskmaskinen", "oppvaskmaskiner", "oppvaskmaskinene"], "de": "Spülmaschine", "en": "dishwasher", "ex": ["Oppvaskmaskinen er full.", "Die Spülmaschine ist voll."] },
+        { "nb": "lys", "pos": "subst", "g": "n", "forms": ["lyset", "lys", "lysene"], "de": "Licht; Kerze", "en": "light; candle", "ex": ["Slå av lyset, er du snill.", "Mach bitte das Licht aus."] },
+        { "nb": "støvsuge", "pos": "verb", "forms": ["støvsuger", "støvsugde", "støvsugd"], "de": "staubsaugen", "en": "to vacuum", "ex": ["Jeg støvsuger stua hver lørdag.", "Ich sauge jeden Samstag das Wohnzimmer."] }
+      ],
+      "sentences": [
+        { "nb": "Slå det av, er du snill.", "de": "Mach es bitte aus." },
+        { "nb": "Hvem vasker opp i dag?", "de": "Wer spült heute ab?" },
+        { "nb": "Oppvaskmaskinen er full.", "de": "Die Spülmaschine ist voll." }
+      ]
+    },
+    {
+      "title": "Abends",
+      "words": [
+        { "nb": "legge seg", "pos": "verb", "forms": ["legger seg", "la seg", "lagt seg"], "de": "sich hinlegen, ins Bett gehen", "en": "to go to bed", "ex": ["Barna legger seg klokka åtte.", "Die Kinder gehen um acht ins Bett."] },
+        { "nb": "sovne", "pos": "verb", "forms": ["sovner", "sovnet", "sovnet"], "de": "einschlafen", "en": "to fall asleep", "ex": ["Jeg sovnet foran TV-en.", "Ich bin vor dem Fernseher eingeschlafen."] },
+        { "nb": "finne ut", "pos": "verb", "forms": ["finner ut", "fant ut", "funnet ut"], "de": "herausfinden", "en": "to find out", "ex": ["Jeg skal finne ut av det.", "Ich werde das herausfinden."] },
+        { "nb": "gi opp", "pos": "verb", "forms": ["gir opp", "ga opp", "gitt opp"], "de": "aufgeben", "en": "to give up", "ex": ["Ikke gi opp!", "Gib nicht auf!"] },
+        { "nb": "se ut", "pos": "verb", "forms": ["ser ut", "så ut", "sett ut"], "de": "aussehen", "en": "to look (like)", "ex": ["Du ser trøtt ut.", "Du siehst müde aus."] },
+        { "nb": "holde på", "pos": "verb", "forms": ["holder på", "holdt på", "holdt på"], "de": "mit etwas beschäftigt sein, dabei sein", "en": "to be busy with", "note": "„holde på med“ = gerade an etwas arbeiten.", "ex": ["Hva holder du på med?", "Was machst du gerade?"] },
+        { "nb": "rolig", "pos": "adj", "forms": ["rolig", "rolige"], "de": "ruhig", "en": "calm, quiet", "ex": ["Vi hadde en rolig kveld.", "Wir hatten einen ruhigen Abend."] },
+        { "nb": "dyne", "pos": "subst", "g": "f", "forms": ["dyna", "dyner", "dynene"], "de": "Bettdecke", "en": "duvet", "ex": ["Dyna er varm og god.", "Die Bettdecke ist schön warm."] },
+        { "nb": "pute", "pos": "subst", "g": "f", "forms": ["puta", "puter", "putene"], "de": "Kissen", "en": "pillow", "ex": ["Jeg trenger en pute til.", "Ich brauche noch ein Kissen."] }
+      ],
+      "sentences": [
+        { "nb": "Barna legger seg klokka åtte.", "de": "Die Kinder gehen um acht ins Bett." },
+        { "nb": "Du ser trøtt ut.", "de": "Du siehst müde aus." },
+        { "nb": "Hva holder du på med?", "de": "Was machst du gerade?" },
+        { "nb": "Jeg sovnet med en gang.", "de": "Ich bin sofort eingeschlafen." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "En vanlig morgen",
+    "nb": [
+      "Klokka er seks. Vekkerklokka ringer, men Kari vil ikke stå opp. Hun slår den av og sovner igjen.",
+      "Ti minutter senere kommer Per inn på soverommet. «Du må stå opp nå, ellers rekker du ikke bussen!» Kari skynder seg. Hun dusjer, pusser tennene og kler på seg.",
+      "På kjøkkenet har Per laget frokost og smurt matpakker til barna. Barna sitter ved bordet og ser trøtte ut.",
+      "Klokka sju skal alle gå. Per slår av lyset. Men hvor er nøklene? De ligger på kjøkkenbordet – igjen!"
+    ],
+    "de": [
+      "Es ist sechs Uhr. Der Wecker klingelt, aber Kari will nicht aufstehen. Sie macht ihn aus und schläft wieder ein.",
+      "Zehn Minuten später kommt Per ins Schlafzimmer. „Du musst jetzt aufstehen, sonst erwischst du den Bus nicht!“ Kari beeilt sich. Sie duscht, putzt sich die Zähne und zieht sich an.",
+      "In der Küche hat Per Frühstück gemacht und den Kindern Pausenbrote geschmiert. Die Kinder sitzen am Tisch und sehen müde aus.",
+      "Um sieben wollen alle los. Per macht das Licht aus. Aber wo sind die Schlüssel? Sie liegen auf dem Küchentisch – schon wieder!"
+    ],
+    "q": [
+      { "q": "Hva gjør Kari når vekkerklokka ringer?", "a": ["Hun slår den av og sovner igjen.", "Hun står opp med en gang.", "Hun lager frokost."] },
+      { "q": "Hvem har smurt matpakker?", "a": ["Per.", "Kari.", "Barna."] },
+      { "q": "Hvor er nøklene?", "a": ["På kjøkkenbordet.", "I jakka til Per.", "På soverommet."] }
+    ]
+  }
+}

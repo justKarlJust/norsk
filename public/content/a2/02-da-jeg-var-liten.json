@@ -1,0 +1,120 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "nr": 2,
+  "title": "Da jeg var liten",
+  "titleDe": "Kindheit und Erinnerungen",
+  "intro": "Von früher erzählen: starke Verben, „da“ oder „når“ und „pleide å“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Die wichtigsten starken Verben",
+      "md": [
+        "Starke Verben ändern den Vokal – oft wie im Deutschen (finden – fand – gefunden):",
+        "| Infinitiv | Präteritum | Perfekt |",
+        "|---|---|---|",
+        "| [[gå]] | [[gikk]] | [[har gått]] |",
+        "| [[komme]] | [[kom]] | [[har kommet]] |",
+        "| [[se]] | [[så]] | [[har sett]] |",
+        "| [[ta]] | [[tok]] | [[har tatt]] |",
+        "| [[få]] | [[fikk]] | [[har fått]] |",
+        "| [[gi]] | [[ga]] | [[har gitt]] |",
+        "| [[finne]] | [[fant]] | [[har funnet]] |",
+        "| [[sitte]] | [[satt]] | [[har sittet]] |",
+        "| [[ligge]] | [[lå]] | [[har ligget]] |",
+        "| [[drikke]] | [[drakk]] | [[har drukket]] |",
+        "| [[bli]] | [[ble]] | [[har blitt]] |",
+        "| [[være]] | [[var]] | [[har vært]] |",
+        "> Unregelmäßig, aber schwach: [[si – sa – har sagt]], [[gjøre – gjorde – har gjort]], [[selge – solgte – har solgt]], [[fortelle – fortalte – har fortalt]]."
+      ]
+    },
+    {
+      "title": "„da“ oder „når“? – und „pleide å“",
+      "md": [
+        "Das Deutsche unterscheidet **als** und **wenn** – das Norwegische genauso:",
+        "- [[da]] = **als** (einmal, in der Vergangenheit): [[Da jeg var liten, bodde vi på landet.]]",
+        "- [[når]] = **wenn / immer wenn** (wiederholt, oder Gegenwart/Zukunft): [[Når det snødde, gikk vi på ski.]] · [[Når jeg kommer hjem, ringer jeg deg.]]",
+        "- Gewohnheiten von früher: [[pleide å]] + Infinitiv = *used to*: [[Vi pleide å bade i sjøen.]] – Früher badeten wir immer im Meer.",
+        "> Nach einem vorangestellten Nebensatz kommt im Hauptsatz zuerst das Verb (Inversion): Da jeg var liten, **bodde** vi …"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kindheit",
+      "words": [
+        { "nb": "barndom", "pos": "subst", "g": "m", "forms": ["barndommen", "barndommer", "barndommene"], "de": "Kindheit", "en": "childhood", "ex": ["Jeg hadde en fin barndom.", "Ich hatte eine schöne Kindheit."] },
+        { "nb": "minne", "pos": "subst", "g": "n", "forms": ["minnet", "minner", "minnene"], "de": "Erinnerung", "en": "memory", "ex": ["Jeg har mange gode minner fra den tiden.", "Ich habe viele gute Erinnerungen an diese Zeit."] },
+        { "nb": "leke", "pos": "verb", "forms": ["leker", "lekte", "lekt"], "de": "spielen (Kinder)", "en": "to play", "note": "leke = Kinderspiel; spille = Spiel mit Regeln, Instrument, Sport.", "ex": ["Vi pleide å leke ute hele dagen.", "Wir haben früher immer den ganzen Tag draußen gespielt."] },
+        { "nb": "lekeplass", "pos": "subst", "g": "m", "forms": ["lekeplassen", "lekeplasser", "lekeplassene"], "de": "Spielplatz", "en": "playground", "ex": ["Barna er på lekeplassen.", "Die Kinder sind auf dem Spielplatz."] },
+        { "nb": "pleie", "pos": "verb", "forms": ["pleier", "pleide", "pleid"], "de": "pflegen; gewöhnlich etwas tun", "en": "to usually do; to care for", "note": "„pleide å“ + Infinitiv = früher immer …", "ex": ["Jeg pleier å sykle til jobben.", "Ich fahre normalerweise mit dem Rad zur Arbeit."] },
+        { "nb": "vokse opp", "pos": "verb", "forms": ["vokser opp", "vokste opp", "vokst opp"], "de": "aufwachsen", "en": "to grow up", "ex": ["Hvor vokste du opp?", "Wo bist du aufgewachsen?"] },
+        { "nb": "på landet", "pos": "uttr", "de": "auf dem Land", "en": "in the countryside", "ex": ["Vi bodde på landet.", "Wir wohnten auf dem Land."] },
+        { "nb": "savne", "pos": "verb", "forms": ["savner", "savnet", "savnet"], "de": "vermissen", "en": "to miss", "ex": ["Jeg savner familien min.", "Ich vermisse meine Familie."] }
+      ],
+      "sentences": [
+        { "nb": "Da jeg var liten, bodde vi på landet.", "de": "Als ich klein war, wohnten wir auf dem Land." },
+        { "nb": "Vi pleide å leke ute hele dagen.", "de": "Wir haben früher immer den ganzen Tag draußen gespielt." },
+        { "nb": "Hvor vokste du opp?", "de": "Wo bist du aufgewachsen?" }
+      ]
+    },
+    {
+      "title": "Schule früher",
+      "words": [
+        { "nb": "klasserom", "pos": "subst", "g": "n", "forms": ["klasserommet", "klasserom", "klasserommene"], "de": "Klassenzimmer", "en": "classroom", "ex": ["Klasserommet var lite og kaldt.", "Das Klassenzimmer war klein und kalt."] },
+        { "nb": "lekse", "pos": "subst", "g": "f", "forms": ["leksa", "lekser", "leksene"], "de": "Hausaufgabe", "en": "homework", "ex": ["Har du gjort leksene?", "Hast du die Hausaufgaben gemacht?"] },
+        { "nb": "streng", "pos": "adj", "forms": ["strengt", "strenge"], "de": "streng", "en": "strict", "ex": ["Læreren var streng.", "Der Lehrer war streng."] },
+        { "nb": "snill", "pos": "adj", "forms": ["snilt", "snille"], "de": "lieb, nett", "en": "kind", "note": "„… er du snill“ = bitte (wörtlich: bist du lieb).", "ex": ["Bestemor var alltid snill.", "Oma war immer lieb."] },
+        { "nb": "slem", "pos": "adj", "forms": ["slemt", "slemme"], "de": "böse, gemein", "en": "mean, naughty", "ex": ["Ikke vær slem mot broren din!", "Sei nicht gemein zu deinem Bruder!"] },
+        { "nb": "erte", "pos": "verb", "forms": ["erter", "ertet", "ertet"], "de": "necken, ärgern", "en": "to tease", "ex": ["Storebroren min ertet meg hele tiden.", "Mein großer Bruder hat mich ständig geärgert."] },
+        { "nb": "krangle", "pos": "verb", "forms": ["krangler", "kranglet", "kranglet"], "de": "streiten", "en": "to quarrel", "ex": ["Barna krangler om leketøyet.", "Die Kinder streiten um das Spielzeug."] },
+        { "nb": "friminutt", "pos": "subst", "g": "n", "forms": ["friminuttet", "friminutter", "friminuttene"], "de": "Schulpause", "en": "break (at school)", "ex": ["I friminuttet spilte vi fotball.", "In der Pause haben wir Fußball gespielt."] }
+      ],
+      "sentences": [
+        { "nb": "Læreren vår var streng, men snill.", "de": "Unser Lehrer war streng, aber nett." },
+        { "nb": "Vi hadde mange lekser.", "de": "Wir hatten viele Hausaufgaben." },
+        { "nb": "Når det snødde, gikk vi på ski.", "de": "Wenn es schneite, sind wir Ski gefahren." }
+      ]
+    },
+    {
+      "title": "Erinnern und erzählen",
+      "words": [
+        { "nb": "aldri", "pos": "adv", "de": "nie", "en": "never", "ex": ["Jeg har aldri vært i Tromsø.", "Ich war noch nie in Tromsø."] },
+        { "nb": "en gang", "pos": "uttr", "de": "einmal", "en": "once", "ex": ["Jeg har vært der en gang.", "Ich war einmal dort."] },
+        { "nb": "noen gang", "pos": "uttr", "de": "jemals, schon einmal", "en": "ever", "ex": ["Har du noen gang sett nordlyset?", "Hast du schon einmal das Nordlicht gesehen?"] },
+        { "nb": "fortelle", "pos": "verb", "forms": ["forteller", "fortalte", "fortalt"], "de": "erzählen", "en": "to tell", "ex": ["Han fortalte om barndommen sin.", "Er hat von seiner Kindheit erzählt."] },
+        { "nb": "skje", "pos": "verb", "forms": ["skjer", "skjedde", "skjedd"], "de": "geschehen, passieren", "en": "to happen", "ex": ["Hva skjedde da?", "Was ist dann passiert?"] },
+        { "nb": "lykkelig", "pos": "adj", "forms": ["lykkelig", "lykkelige"], "de": "glücklich", "en": "happy", "ex": ["Vi var en lykkelig familie.", "Wir waren eine glückliche Familie."] },
+        { "nb": "trist", "pos": "adj", "forms": ["trist", "triste"], "de": "traurig", "en": "sad", "ex": ["Det var en trist dag.", "Das war ein trauriger Tag."] },
+        { "nb": "flink", "pos": "adj", "forms": ["flinkt", "flinke"], "de": "tüchtig, gut in etwas", "en": "good at, clever", "note": "„flink til å …“ = gut darin, … zu", "ex": ["Hun er flink til å tegne.", "Sie kann gut zeichnen."] },
+        { "nb": "som barn", "pos": "uttr", "de": "als Kind", "en": "as a child", "ex": ["Som barn var jeg veldig sjenert.", "Als Kind war ich sehr schüchtern."] }
+      ],
+      "sentences": [
+        { "nb": "Har du noen gang vært i Nord-Norge?", "de": "Warst du schon einmal in Nordnorwegen?" },
+        { "nb": "Hva skjedde da?", "de": "Was ist dann passiert?" },
+        { "nb": "Som barn var jeg flink til å svømme.", "de": "Als Kind konnte ich gut schwimmen." },
+        { "nb": "Bestefar fortalte mange historier.", "de": "Opa hat viele Geschichten erzählt." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Bestefar forteller",
+    "nb": [
+      "Bestefar Nils vokste opp på en liten gård på Osterøy, ikke langt fra Bergen. Han hadde fire søsken.",
+      "«Da jeg var liten, hadde vi ikke TV», forteller han. «Om sommeren hjalp vi til på gården, og om kvelden badet vi i sjøen. Når det regnet, satt vi inne og spilte kort.»",
+      "Skolen lå fem kilometer unna, og barna gikk dit hver dag – også om vinteren. «Læreren var streng, men vi lærte mye», sier Nils.",
+      "I dag bor han i en leilighet i Bergen. «Jeg savner gården», sier han. «Men jeg har mange gode minner.»"
+    ],
+    "de": [
+      "Opa Nils ist auf einem kleinen Hof auf Osterøy aufgewachsen, nicht weit von Bergen. Er hatte vier Geschwister.",
+      "„Als ich klein war, hatten wir keinen Fernseher“, erzählt er. „Im Sommer haben wir auf dem Hof mitgeholfen, und abends haben wir im Meer gebadet. Wenn es regnete, saßen wir drinnen und spielten Karten.“",
+      "Die Schule lag fünf Kilometer entfernt, und die Kinder gingen jeden Tag zu Fuß dorthin – auch im Winter. „Der Lehrer war streng, aber wir haben viel gelernt“, sagt Nils.",
+      "Heute wohnt er in einer Wohnung in Bergen. „Ich vermisse den Hof“, sagt er. „Aber ich habe viele gute Erinnerungen.“"
+    ],
+    "q": [
+      { "q": "Hvor vokste Nils opp?", "a": ["På en gård på Osterøy.", "I sentrum av Bergen.", "I Nord-Norge."] },
+      { "q": "Hva gjorde barna når det regnet?", "a": ["De satt inne og spilte kort.", "De badet i sjøen.", "De så på TV."] },
+      { "q": "Hvordan kom barna til skolen?", "a": ["De gikk.", "De tok bussen.", "De syklet."] }
+    ]
+  }
+}

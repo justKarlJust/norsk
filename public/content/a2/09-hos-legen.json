@@ -1,0 +1,114 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "nr": 9,
+  "title": "Hos legen",
+  "titleDe": "Beim Arzt",
+  "intro": "Symptome beschreiben, Krankschreibung, gute Besserung – und Modalverben in der Vergangenheit.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Modalverben in der Vergangenheit",
+      "md": [
+        "Das Präteritum der Modalverben sieht aus wie der Infinitiv (bis auf [[ville]] und [[skulle]], die gleich bleiben):",
+        "| Präsens | Präteritum | Perfekt |",
+        "|---|---|---|",
+        "| [[kan]] | [[kunne]] | [[har kunnet]] |",
+        "| [[vil]] | [[ville]] | [[har villet]] |",
+        "| [[må]] | [[måtte]] | [[har måttet]] |",
+        "| [[skal]] | [[skulle]] | [[har skullet]] |",
+        "| [[bør]] | [[burde]] | [[har burdet]] |",
+        "- [[Jeg måtte gå til legen.]] – Ich musste zum Arzt.",
+        "- [[Jeg har måttet jobbe mye.]] – Ich habe viel arbeiten **müssen**. (Deutsch: Infinitiv statt Partizip – Norwegisch: Partizip)"
+      ]
+    },
+    {
+      "title": "Hätte … sollen: burde ha, skulle ha",
+      "md": [
+        "- [[Du burde ha gått til legen.]] – Du hättest zum Arzt gehen sollen.",
+        "- [[Jeg skulle ha ringt deg.]] – Ich hätte dich anrufen sollen.",
+        "- [[Hun kunne ha blitt skadet.]] – Sie hätte verletzt werden können.",
+        "> Bauplan: Modalverb im Präteritum + [[ha]] + Partizip. Das [[ha]] wird oft verschluckt: „burde gått“.",
+        "> Notrufnummern: 113 Notarzt · 116 117 [[legevakt]] (ärztlicher Bereitschaftsdienst)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Symptome",
+      "words": [
+        { "nb": "feber", "pos": "subst", "g": "m", "forms": ["feberen", "-", "-"], "de": "Fieber", "en": "fever", "ex": ["Jeg har hatt feber i tre dager.", "Ich habe seit drei Tagen Fieber."] },
+        { "nb": "hoste", "pos": "subst", "g": "m", "forms": ["hosten", "-", "-"], "de": "Husten", "en": "cough", "ex": ["Hosten blir ikke bedre.", "Der Husten wird nicht besser."] },
+        { "nb": "svimmel", "pos": "adj", "forms": ["svimmelt", "svimle"], "de": "schwindlig", "en": "dizzy", "ex": ["Jeg er svimmel og kvalm.", "Mir ist schwindlig und übel."] },
+        { "nb": "kvalm", "pos": "adj", "forms": ["kvalmt", "kvalme"], "de": "übel (mir ist übel)", "en": "nauseous", "ex": ["Hun ble kvalm på båten.", "Ihr wurde auf dem Boot übel."] },
+        { "nb": "smerte", "pos": "subst", "g": "m", "forms": ["smerten", "smerter", "smertene"], "de": "Schmerz", "en": "pain", "ex": ["Hvor sitter smertene?", "Wo genau sind die Schmerzen?"] },
+        { "nb": "allergi", "pos": "subst", "g": "m", "forms": ["allergien", "allergier", "allergiene"], "de": "Allergie", "en": "allergy", "ex": ["Har du noen allergier?", "Hast du Allergien?"] },
+        { "nb": "symptom", "pos": "subst", "g": "n", "forms": ["symptomet", "symptomer", "symptomene"], "de": "Symptom", "en": "symptom", "ex": ["Hvilke symptomer har du?", "Welche Symptome hast du?"] },
+        { "nb": "influensa", "pos": "subst", "g": "m", "forms": ["influensaen", "-", "-"], "de": "Grippe", "en": "flu", "ex": ["Halve kontoret har influensa.", "Das halbe Büro hat Grippe."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har hatt feber i tre dager.", "de": "Ich habe seit drei Tagen Fieber." },
+        { "nb": "Jeg er svimmel og kvalm.", "de": "Mir ist schwindlig und übel." },
+        { "nb": "Har du noen allergier?", "de": "Hast du Allergien?" }
+      ]
+    },
+    {
+      "title": "Beim Arzt",
+      "words": [
+        { "nb": "fastlege", "pos": "subst", "g": "m", "forms": ["fastlegen", "fastleger", "fastlegene"], "de": "Hausarzt", "en": "GP", "ex": ["Jeg må bestille time hos fastlegen.", "Ich muss einen Termin beim Hausarzt machen."] },
+        { "nb": "undersøke", "pos": "verb", "forms": ["undersøker", "undersøkte", "undersøkt"], "de": "untersuchen", "en": "to examine", "ex": ["Legen undersøkte meg grundig.", "Die Ärztin hat mich gründlich untersucht."] },
+        { "nb": "blodprøve", "pos": "subst", "g": "m", "forms": ["blodprøven", "blodprøver", "blodprøvene"], "de": "Blutprobe, Bluttest", "en": "blood test", "ex": ["Vi tar en blodprøve.", "Wir machen einen Bluttest."] },
+        { "nb": "sykemelding", "pos": "subst", "g": "m", "forms": ["sykemeldingen", "sykemeldinger", "sykemeldingene"], "de": "Krankschreibung", "en": "sick note", "ex": ["Legen ga meg sykemelding i fem dager.", "Die Ärztin hat mich fünf Tage krankgeschrieben."] },
+        { "nb": "sykemeldt", "pos": "adj", "forms": ["sykemeldt", "sykemeldte"], "de": "krankgeschrieben", "en": "on sick leave", "ex": ["Jeg er sykemeldt denne uka.", "Ich bin diese Woche krankgeschrieben."] },
+        { "nb": "tannlege", "pos": "subst", "g": "m", "forms": ["tannlegen", "tannleger", "tannlegene"], "de": "Zahnarzt", "en": "dentist", "note": "Für Erwachsene meist selbst zu bezahlen.", "ex": ["Jeg skal til tannlegen i morgen.", "Ich gehe morgen zum Zahnarzt."] },
+        { "nb": "venterom", "pos": "subst", "g": "n", "forms": ["venterommet", "venterom", "venterommene"], "de": "Wartezimmer", "en": "waiting room", "ex": ["Jeg måtte vente lenge på venterommet.", "Ich musste lange im Wartezimmer warten."] },
+        { "nb": "behandling", "pos": "subst", "g": "m", "forms": ["behandlingen", "behandlinger", "behandlingene"], "de": "Behandlung", "en": "treatment", "ex": ["Behandlingen tar to uker.", "Die Behandlung dauert zwei Wochen."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg måtte vente lenge på venterommet.", "de": "Ich musste lange im Wartezimmer warten." },
+        { "nb": "Legen undersøkte meg.", "de": "Die Ärztin hat mich untersucht." },
+        { "nb": "Jeg er sykemeldt denne uka.", "de": "Ich bin diese Woche krankgeschrieben." }
+      ]
+    },
+    {
+      "title": "Gesund werden",
+      "words": [
+        { "nb": "hvile", "pos": "verb", "forms": ["hviler", "hvilte", "hvilt"], "de": "sich ausruhen", "en": "to rest", "ex": ["Du må hvile og drikke mye vann.", "Du musst dich ausruhen und viel Wasser trinken."] },
+        { "nb": "tablett", "pos": "subst", "g": "m", "forms": ["tabletten", "tabletter", "tablettene"], "de": "Tablette", "en": "tablet, pill", "ex": ["Ta en tablett mot smertene.", "Nimm eine Tablette gegen die Schmerzen."] },
+        { "nb": "sprøyte", "pos": "subst", "g": "f", "forms": ["sprøyta", "sprøyter", "sprøytene"], "de": "Spritze", "en": "injection", "ex": ["Barnet var redd for sprøyta.", "Das Kind hatte Angst vor der Spritze."] },
+        { "nb": "vaksine", "pos": "subst", "g": "m", "forms": ["vaksinen", "vaksiner", "vaksinene"], "de": "Impfung, Impfstoff", "en": "vaccine", "ex": ["Har du tatt vaksinen?", "Hast du dich impfen lassen?"] },
+        { "nb": "skade", "pos": "subst", "g": "m", "forms": ["skaden", "skader", "skadene"], "de": "Verletzung; Schaden", "en": "injury; damage", "ex": ["Skaden er ikke alvorlig.", "Die Verletzung ist nicht ernst."] },
+        { "nb": "brekke", "pos": "verb", "forms": ["brekker", "brakk", "brukket"], "de": "brechen", "en": "to break", "ex": ["Han brakk armen i går.", "Er hat sich gestern den Arm gebrochen."] },
+        { "nb": "alvorlig", "pos": "adj", "forms": ["alvorlig", "alvorlige"], "de": "ernst, schwer", "en": "serious", "ex": ["Det er ikke noe alvorlig.", "Es ist nichts Ernstes."] },
+        { "nb": "ta vare på", "pos": "uttr", "de": "auf etwas achten, sich kümmern um", "en": "to take care of", "ex": ["Ta vare på deg selv!", "Pass auf dich auf!"] },
+        { "nb": "god bedring", "pos": "uttr", "de": "gute Besserung", "en": "get well soon", "ex": ["God bedring!", "Gute Besserung!"] }
+      ],
+      "sentences": [
+        { "nb": "Du burde ha gått til legen tidligere.", "de": "Du hättest früher zum Arzt gehen sollen." },
+        { "nb": "Han brakk armen i går.", "de": "Er hat sich gestern den Arm gebrochen." },
+        { "nb": "Du må hvile og drikke mye vann.", "de": "Du musst dich ausruhen und viel Wasser trinken." },
+        { "nb": "Jeg skulle ha ringt deg.", "de": "Ich hätte dich anrufen sollen." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Hos fastlegen",
+    "nb": [
+      "Tobias har vært syk i nesten en uke. Han har feber og hoste, og i går ble han svimmel på jobben. Kona hans sa at han måtte ringe legen.",
+      "I dag fikk han time hos fastlegen klokka kvart over ti. Han måtte vente en halvtime på venterommet.",
+      "Legen undersøkte ham og tok en blodprøve. «Det er nok influensa», sa hun. «Det er ikke alvorlig, men du må hvile. Du burde ha kommet tidligere.»",
+      "Tobias fikk sykemelding resten av uka. «Drikk mye vann, og ta en tablett mot feberen hvis du trenger det», sa legen. «God bedring!»"
+    ],
+    "de": [
+      "Tobias ist seit fast einer Woche krank. Er hat Fieber und Husten, und gestern wurde ihm bei der Arbeit schwindlig. Seine Frau sagte, er müsse den Arzt anrufen.",
+      "Heute bekam er um Viertel nach zehn einen Termin beim Hausarzt. Er musste eine halbe Stunde im Wartezimmer warten.",
+      "Die Ärztin untersuchte ihn und nahm Blut ab. „Das ist wohl Grippe“, sagte sie. „Es ist nichts Ernstes, aber Sie müssen sich ausruhen. Sie hätten früher kommen sollen.“",
+      "Tobias wurde für den Rest der Woche krankgeschrieben. „Trinken Sie viel Wasser, und nehmen Sie eine Tablette gegen das Fieber, wenn Sie sie brauchen“, sagte die Ärztin. „Gute Besserung!“"
+    ],
+    "q": [
+      { "q": "Hvorfor måtte Tobias ringe legen?", "a": ["Han hadde feber og hoste og ble svimmel.", "Han brakk armen.", "Han trengte en vaksine."] },
+      { "q": "Hva tror legen at Tobias har?", "a": ["Influensa.", "En allergi.", "En alvorlig skade."] },
+      { "q": "Hva må Tobias gjøre nå?", "a": ["Hvile og drikke mye vann.", "Gå på jobb i morgen.", "Ta en ny blodprøve."] }
+    ]
+  }
+}

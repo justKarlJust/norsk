@@ -1,0 +1,111 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "nr": 5,
+  "title": "Leie eller kjøpe?",
+  "titleDe": "Wohnung mieten, Haus kaufen",
+  "intro": "Wohnungsanzeigen lesen, Besichtigung, Bieterrunde – und Relativsätze mit „som“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Relativsätze mit „som“",
+      "md": [
+        "[[som]] ersetzt der, die, das, welche – es ändert sich **nie**:",
+        "- [[Leiligheten som vi leier, er stor.]] – Die Wohnung, die wir mieten, ist groß.",
+        "- [[Megleren som ringte, het Kari.]] – Die Maklerin, die anrief, hieß Kari.",
+        "- Ist [[som]] **Objekt**, kann es wegfallen: [[Huset (som) vi så på, var flott.]]",
+        "- Ist [[som]] **Subjekt**, muss es stehen: [[Vi leter etter en leilighet som ligger sentralt.]]",
+        "- Bei Orten auch [[der]]: [[byen der jeg bor]] – die Stadt, in der ich wohne.",
+        "> Präposition ans Ende! [[huset som vi bor i]] – das Haus, in dem wir wohnen. (Englisch: *the house we live in*)",
+        "> Kein Komma vor [[som]]. Steht der Relativsatz mitten im Satz, kommt danach ein Komma."
+      ]
+    },
+    {
+      "title": "Wohnen in Norwegen",
+      "md": [
+        "- Die große Mehrheit der Norweger wohnt im **Eigentum** – Mieten ist eher eine Übergangslösung.",
+        "- Bei einer [[visning]] (Besichtigung) kann jeder ohne Anmeldung vorbeikommen.",
+        "- Danach folgt die [[budrunde]]: Gebote laufen über den [[megler]] (Makler), oft per SMS, mit kurzen Fristen. Ein Gebot ist **verbindlich**.",
+        "- Ein [[borettslag]] ist eine Wohnungsgenossenschaft: Man kauft einen Anteil und zahlt monatliche [[felleskostnader]] (Gemeinschaftskosten).",
+        "> Vor dem Bieten sollte die Finanzierungszusage ([[finansieringsbevis]]) der Bank vorliegen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Mieten",
+      "words": [
+        { "nb": "leietaker", "pos": "subst", "g": "m", "forms": ["leietakeren", "leietakere", "leietakerne"], "de": "Mieter", "en": "tenant", "ex": ["Leietakeren må betale strømmen.", "Der Mieter muss den Strom bezahlen."] },
+        { "nb": "annonse", "pos": "subst", "g": "m", "forms": ["annonsen", "annonser", "annonsene"], "de": "Anzeige, Inserat", "en": "advertisement", "ex": ["Jeg så annonsen på Finn.", "Ich habe die Anzeige auf Finn gesehen."] },
+        { "nb": "møblert", "pos": "adj", "forms": ["møblert", "møblerte"], "de": "möbliert", "en": "furnished", "ex": ["Hybelen er møblert.", "Das Zimmer ist möbliert."] },
+        { "nb": "hybel", "pos": "subst", "g": "m", "forms": ["hybelen", "hybler", "hyblene"], "de": "möbliertes Zimmer, Studentenbude", "en": "bedsit", "ex": ["Studenten leier en hybel i sentrum.", "Die Studentin mietet eine Bude im Zentrum."] },
+        { "nb": "kvadratmeter", "pos": "subst", "g": "m", "forms": ["kvadratmeteren", "kvadratmeter", "kvadratmeterne"], "de": "Quadratmeter", "en": "square metre", "note": "Abgekürzt m² oder kvm.", "ex": ["Hvor mange kvadratmeter er leiligheten?", "Wie viele Quadratmeter hat die Wohnung?"] },
+        { "nb": "balkong", "pos": "subst", "g": "m", "forms": ["balkongen", "balkonger", "balkongene"], "de": "Balkon", "en": "balcony", "ex": ["Vi spiser frokost på balkongen.", "Wir frühstücken auf dem Balkon."] },
+        { "nb": "utsikt", "pos": "subst", "g": "m", "forms": ["utsikten", "utsikter", "utsiktene"], "de": "Aussicht", "en": "view", "ex": ["Leiligheten har utsikt over fjorden.", "Die Wohnung hat Blick auf den Fjord."] },
+        { "nb": "sentral", "pos": "adj", "forms": ["sentralt", "sentrale"], "de": "zentral", "en": "central", "ex": ["Vi leter etter en leilighet som ligger sentralt.", "Wir suchen eine Wohnung, die zentral liegt."] }
+      ],
+      "sentences": [
+        { "nb": "Vi leter etter en leilighet som ligger sentralt.", "de": "Wir suchen eine Wohnung, die zentral liegt." },
+        { "nb": "Leiligheten som vi leier, er stor.", "de": "Die Wohnung, die wir mieten, ist groß." },
+        { "nb": "Leiligheten har utsikt over fjorden.", "de": "Die Wohnung hat Blick auf den Fjord." }
+      ]
+    },
+    {
+      "title": "Kaufen",
+      "words": [
+        { "nb": "eie", "pos": "verb", "forms": ["eier", "eide", "eid"], "de": "besitzen", "en": "to own", "ex": ["Vi eier huset sammen.", "Wir besitzen das Haus gemeinsam."] },
+        { "nb": "selge", "pos": "verb", "forms": ["selger", "solgte", "solgt"], "de": "verkaufen", "en": "to sell", "ex": ["De vil selge leiligheten.", "Sie wollen die Wohnung verkaufen."] },
+        { "nb": "megler", "pos": "subst", "g": "m", "forms": ["megleren", "meglere", "meglerne"], "de": "Makler", "en": "estate agent", "ex": ["Megleren ringte i går.", "Der Makler hat gestern angerufen."] },
+        { "nb": "visning", "pos": "subst", "g": "m", "forms": ["visningen", "visninger", "visningene"], "de": "Besichtigung", "en": "viewing", "ex": ["Det var mange folk på visningen.", "Bei der Besichtigung waren viele Leute."] },
+        { "nb": "bud", "pos": "subst", "g": "n", "forms": ["budet", "bud", "budene"], "de": "Gebot, Angebot", "en": "bid", "ex": ["Vi la inn et bud.", "Wir haben ein Gebot abgegeben."] },
+        { "nb": "boliglån", "pos": "subst", "g": "n", "forms": ["boliglånet", "boliglån", "boliglånene"], "de": "Immobilienkredit", "en": "mortgage", "ex": ["Vi har boliglån i banken.", "Wir haben einen Immobilienkredit bei der Bank."] },
+        { "nb": "egenkapital", "pos": "subst", "g": "m", "forms": ["egenkapitalen", "-", "-"], "de": "Eigenkapital", "en": "equity, down payment", "ex": ["Vi har ikke nok egenkapital ennå.", "Wir haben noch nicht genug Eigenkapital."] },
+        { "nb": "borettslag", "pos": "subst", "g": "n", "forms": ["borettslaget", "borettslag", "borettslagene"], "de": "Wohnungsgenossenschaft", "en": "housing cooperative", "ex": ["Leiligheten ligger i et borettslag.", "Die Wohnung gehört zu einer Wohnungsgenossenschaft."] }
+      ],
+      "sentences": [
+        { "nb": "Huset vi så på visningen, var flott.", "de": "Das Haus, das wir bei der Besichtigung gesehen haben, war toll." },
+        { "nb": "Vi la inn et bud.", "de": "Wir haben ein Gebot abgegeben." },
+        { "nb": "Megleren som ringte, het Kari.", "de": "Die Maklerin, die anrief, hieß Kari." }
+      ]
+    },
+    {
+      "title": "Das Haus",
+      "words": [
+        { "nb": "enebolig", "pos": "subst", "g": "m", "forms": ["eneboligen", "eneboliger", "eneboligene"], "de": "Einfamilienhaus", "en": "detached house", "ex": ["De bor i en enebolig med stor hage.", "Sie wohnen in einem Einfamilienhaus mit großem Garten."] },
+        { "nb": "rekkehus", "pos": "subst", "g": "n", "forms": ["rekkehuset", "rekkehus", "rekkehusene"], "de": "Reihenhaus", "en": "terraced house", "ex": ["Rekkehuset har tre soverom.", "Das Reihenhaus hat drei Schlafzimmer."] },
+        { "nb": "tomt", "pos": "subst", "g": "f", "forms": ["tomta", "tomter", "tomtene"], "de": "Grundstück", "en": "plot (of land)", "ex": ["Tomta er stor og flat.", "Das Grundstück ist groß und eben."] },
+        { "nb": "kjeller", "pos": "subst", "g": "m", "forms": ["kjelleren", "kjellere", "kjellerne"], "de": "Keller", "en": "basement", "ex": ["Kjelleren er mørk og kald.", "Der Keller ist dunkel und kalt."] },
+        { "nb": "loft", "pos": "subst", "g": "n", "forms": ["loftet", "loft", "loftene"], "de": "Dachboden", "en": "attic", "ex": ["Juletrepynten ligger på loftet.", "Der Weihnachtsschmuck liegt auf dem Dachboden."] },
+        { "nb": "pusse opp", "pos": "verb", "forms": ["pusser opp", "pusset opp", "pusset opp"], "de": "renovieren", "en": "to renovate", "ex": ["Vi skal pusse opp kjøkkenet.", "Wir wollen die Küche renovieren."] },
+        { "id": "lys-adj", "nb": "lys", "pos": "adj", "forms": ["lyst", "lyse"], "de": "hell", "en": "light, bright", "ex": ["Stua er lys og fin.", "Das Wohnzimmer ist hell und schön."] },
+        { "nb": "romslig", "pos": "adj", "forms": ["romslig", "romslige"], "de": "geräumig", "en": "spacious", "ex": ["Leiligheten er romslig.", "Die Wohnung ist geräumig."] },
+        { "nb": "praktisk", "pos": "adj", "forms": ["praktisk", "praktiske"], "de": "praktisch", "en": "practical", "ex": ["Kjøkkenet er lite, men praktisk.", "Die Küche ist klein, aber praktisch."] }
+      ],
+      "sentences": [
+        { "nb": "Vi skal pusse opp kjøkkenet.", "de": "Wir wollen die Küche renovieren." },
+        { "nb": "Huset som vi bor i, er gammelt.", "de": "Das Haus, in dem wir wohnen, ist alt." },
+        { "nb": "Kjelleren er mørk, men loftet er lyst.", "de": "Der Keller ist dunkel, aber der Dachboden ist hell." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Til leie: leilighet på Laksevåg",
+    "nb": [
+      "Lys og romslig treroms leilighet på Laksevåg, 70 kvadratmeter. Leiligheten ligger i andre etasje og har balkong med utsikt over fjorden.",
+      "Leiligheten er delvis møblert. Det er bod i kjelleren og parkering ved huset. Det tar ti minutter med buss til sentrum.",
+      "Husleie: 15 000 kroner per måned. Strøm og internett er ikke inkludert. Depositum: tre måneders husleie.",
+      "Visning søndag klokka 14. Ring eller send en melding til utleieren hvis du har spørsmål."
+    ],
+    "de": [
+      "Helle und geräumige Dreizimmerwohnung in Laksevåg, 70 Quadratmeter. Die Wohnung liegt im ersten Stock und hat einen Balkon mit Blick auf den Fjord.",
+      "Die Wohnung ist teilmöbliert. Es gibt ein Kellerabteil und einen Parkplatz am Haus. Mit dem Bus sind es zehn Minuten ins Zentrum.",
+      "Miete: 15 000 Kronen pro Monat. Strom und Internet sind nicht inbegriffen. Kaution: drei Monatsmieten.",
+      "Besichtigung Sonntag um 14 Uhr. Ruf den Vermieter an oder schick eine Nachricht, wenn du Fragen hast."
+    ],
+    "q": [
+      { "q": "Hvor stor er leiligheten?", "a": ["70 kvadratmeter.", "50 kvadratmeter.", "100 kvadratmeter."] },
+      { "q": "Hva er ikke inkludert i husleia?", "a": ["Strøm og internett.", "Parkering.", "Boden i kjelleren."] },
+      { "q": "Når er det visning?", "a": ["På søndag klokka 14.", "På lørdag klokka 12.", "Hver dag."] }
+    ]
+  }
+}

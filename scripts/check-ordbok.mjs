@@ -62,11 +62,14 @@ const MANUAL_OK = {
   'siste': 'bestimmte Form von sist',
   'penger': 'Plural von penge: penger / pengene',
   'kontanter': 'Plural von kontant (m): kontanter / kontantene',
-  bybane: 'Zusammensetzung by + bane (m): banen / baner / banene'
+  bybane: 'Zusammensetzung by + bane (m): banen / baner / banene',
+  tillatt: 'Partizip von tillate: tillatt / tillatte',
+  motivert: 'Partizip von motivere: motivert / motiverte'
 };
 
 const problems = [];
 const notFound = [];
+const compounds = [];
 let checked = 0;
 
 function report(at, w, msg) {
@@ -110,12 +113,43 @@ const skipped = [];
           if (!best || issues.length < best.length) best = issues;
           if (!issues.length) break;
         }
+        if (best === null && !MANUAL_OK[w.nb]) {
+          // Zusammensetzungen (flyttebil, boliglånsrente …) stehen oft nicht eigens im Wörterbuch: Grundwort prüfen
+          const c = await compound(w, lemma, dict);
+          if (c) {
+            compounds.push(`${at} „${w.nb}“ = ${c.pre}·${c.head}`);
+            best = c.best;
+          }
+        }
         if (best === null) {
           if (!MANUAL_OK[w.nb]) notFound.push(`${at} „${w.nb}“ (${w.pos})`);
         } else for (const msg of best) report(at, w, msg);
       }
     }
   }
+}
+
+/** Grundwort einer Zusammensetzung suchen (längstes zuerst) und die Formen ohne Bestimmungswort prüfen */
+async function compound(w, lemma, dict) {
+  for (let i = 2; i <= lemma.length - 3; i++) {
+    const pre = lemma.slice(0, i);
+    const head = lemma.slice(i);
+    const forms = (w.forms ?? []).map((f) => (f === '-' ? f : f.startsWith(pre) ? f.slice(pre.length) : null));
+    if (forms.includes(null)) continue;
+    const ps = await paradigms(head, dict);
+    if (!ps.length) continue;
+    const byArticle = new Map();
+    for (const p of ps) byArticle.set(p.id, [...(byArticle.get(p.id) ?? []), p]);
+    let best = null;
+    for (const group of byArticle.values()) {
+      const issues = evaluate({ ...w, nb: head, forms }, group);
+      if (issues === null) continue;
+      if (!best || issues.length < best.length) best = issues;
+      if (!issues.length) break;
+    }
+    if (best !== null) return { pre, head, best };
+  }
+  return null;
 }
 
 /** Liste der Abweichungen für einen Artikel, oder null wenn die Wortart dort nicht vorkommt */
@@ -168,6 +202,7 @@ function evaluate(w, ps) {
 
 console.log(`${checked} Wörter mit ordbokene.no abgeglichen.`);
 if (skipped.length) console.log(`Dialektlektionen ohne Schriftnorm (nicht automatisch prüfbar, Quellen in der Lektion): ${skipped.join(', ')}`);
+if (compounds.length) console.log(`\nAls Zusammensetzung über das Grundwort geprüft:\n  ${compounds.join("\n  ")}`);
 if (notFound.length) console.log(`\nNicht (in dieser Wortart) gefunden – manuell prüfen:\n  ${notFound.join('\n  ')}`);
 if (problems.length) {
   console.log(`\nAbweichungen (${problems.length}):\n  ${problems.join('\n  ')}`);

@@ -1,0 +1,114 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "nr": 1,
+  "title": "Hva gjorde du i helgen?",
+  "titleDe": "Wochenende und Freizeit",
+  "intro": "Erzählen, was du gemacht hast – und wann man Präteritum und wann Perfekt nimmt.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Präteritum oder Perfekt?",
+      "md": [
+        "Im Deutschen erzählt man mündlich fast alles im Perfekt. Im Norwegischen **nicht** – hier gilt dieselbe Regel wie im Englischen:",
+        "- **Präteritum**, wenn der Zeitpunkt genannt oder klar ist (i går, i helgen, i fjor, da jeg var liten): [[I helgen gikk vi på konsert.]] – *We went to a concert.*",
+        "- **Perfekt**, wenn der Zeitpunkt offen ist, für Erfahrungen und für etwas, das bis jetzt andauert: [[Har du sett filmen?]] – *Have you seen …?* · [[Jeg har bodd her i to år.]] – Ich wohne seit zwei Jahren hier.",
+        "> Falsch: *Jeg har sett filmen i går.* Richtig: [[Jeg så filmen i går.]] Faustregel: Wo du auf Englisch „did/went“ sagst, nimm Präteritum; wo „have done“, Perfekt."
+      ]
+    },
+    {
+      "title": "Die vier Gruppen der schwachen Verben",
+      "md": [
+        "| Gruppe | Infinitiv | Präteritum | Perfekt |",
+        "|---|---|---|---|",
+        "| 1: -et | [[å danse]] | [[danset]] | [[har danset]] |",
+        "| 2: -te | [[å lese]] | [[leste]] | [[har lest]] |",
+        "| 3: -de | [[å prøve]] | [[prøvde]] | [[har prøvd]] |",
+        "| 4: -dde | [[å bo]] | [[bodde]] | [[har bodd]] |",
+        "- Gruppe 1: meist mehrere Konsonanten vor -e (danse, snakke). Statt -et ist auch -a erlaubt: [[snakka]].",
+        "- Gruppe 2: meist ein Konsonant vor -e (lese, kjøpe, spise).",
+        "- Gruppe 3: Stamm auf -v, -g oder Diphthong (prøve, eie).",
+        "- Gruppe 4: Stamm endet auf Vokal (bo, tro, nå).",
+        "> Ob ein Verb in Gruppe 1 oder 2 gehört, sieht man nicht immer – Formen mitlernen. In der App stehen sie bei jedem Verb."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Kultur und Ausgehen",
+      "words": [
+        { "nb": "konsert", "pos": "subst", "g": "m", "forms": ["konserten", "konserter", "konsertene"], "de": "Konzert", "en": "concert", "ex": ["Vi gikk på konsert i Grieghallen.", "Wir waren in einem Konzert in der Grieghalle."] },
+        { "nb": "teater", "pos": "subst", "g": "n", "forms": ["teateret", "teatre", "teatrene"], "de": "Theater", "en": "theatre", "note": "„gå i teateret“ – ins Theater gehen.", "ex": ["Vi var i teateret på fredag.", "Wir waren am Freitag im Theater."] },
+        { "nb": "utstilling", "pos": "subst", "g": "m", "forms": ["utstillingen", "utstillinger", "utstillingene"], "de": "Ausstellung", "en": "exhibition", "ex": ["Utstillingen var veldig interessant.", "Die Ausstellung war sehr interessant."] },
+        { "nb": "museum", "pos": "subst", "g": "n", "forms": ["museet", "museer", "museene"], "de": "Museum", "en": "museum", "ex": ["Museet er stengt på mandag.", "Das Museum ist am Montag geschlossen."] },
+        { "nb": "film", "pos": "subst", "g": "m", "forms": ["filmen", "filmer", "filmene"], "de": "Film", "en": "film, movie", "ex": ["Filmen var veldig bra.", "Der Film war sehr gut."] },
+        { "nb": "fest", "pos": "subst", "g": "m", "forms": ["festen", "fester", "festene"], "de": "Fest, Party", "en": "party", "ex": ["Festen varte til klokka tre.", "Die Party ging bis drei Uhr."] },
+        { "nb": "invitere", "pos": "verb", "forms": ["inviterer", "inviterte", "invitert"], "de": "einladen", "en": "to invite", "ex": ["Vi inviterte naboene på middag.", "Wir haben die Nachbarn zum Essen eingeladen."] },
+        { "nb": "danse", "pos": "verb", "forms": ["danser", "danset", "danset"], "de": "tanzen", "en": "to dance", "ex": ["Vi danset hele natta.", "Wir haben die ganze Nacht getanzt."] }
+      ],
+      "sentences": [
+        { "nb": "Hva gjorde du i helgen?", "de": "Was hast du am Wochenende gemacht?" },
+        { "nb": "Vi gikk på konsert på lørdag.", "de": "Wir waren am Samstag in einem Konzert." },
+        { "nb": "Har du sett den nye filmen?", "de": "Hast du den neuen Film gesehen?" }
+      ]
+    },
+    {
+      "title": "Freizeit zu Hause",
+      "words": [
+        { "nb": "lese", "pos": "verb", "forms": ["leser", "leste", "lest"], "de": "lesen", "en": "to read", "ex": ["Jeg leste en god bok i går.", "Ich habe gestern ein gutes Buch gelesen."] },
+        { "nb": "bok", "pos": "subst", "g": "f", "forms": ["boka", "bøker", "bøkene"], "de": "Buch", "en": "book", "ex": ["Boka ligger på bordet.", "Das Buch liegt auf dem Tisch."] },
+        { "nb": "høre", "pos": "verb", "forms": ["hører", "hørte", "hørt"], "de": "hören", "en": "to hear", "note": "„høre på“ = zuhören, sich anhören.", "ex": ["Hører du på radio?", "Hörst du Radio?"] },
+        { "nb": "musikk", "pos": "subst", "g": "m", "forms": ["musikken", "-", "-"], "de": "Musik", "en": "music", "ex": ["Jeg hører på musikk hver dag.", "Ich höre jeden Tag Musik."] },
+        { "nb": "spille", "pos": "verb", "forms": ["spiller", "spilte", "spilt"], "de": "spielen", "en": "to play", "ex": ["Vi spilte kort hele kvelden.", "Wir haben den ganzen Abend Karten gespielt."] },
+        { "nb": "spill", "pos": "subst", "g": "n", "forms": ["spillet", "spill", "spillene"], "de": "Spiel", "en": "game", "ex": ["Barna elsker dette spillet.", "Die Kinder lieben dieses Spiel."] },
+        { "nb": "slappe av", "pos": "verb", "forms": ["slapper av", "slappet av", "slappet av"], "de": "sich entspannen", "en": "to relax", "ex": ["På søndag slappet jeg bare av.", "Am Sonntag habe ich mich nur entspannt."] },
+        { "nb": "gjest", "pos": "subst", "g": "m", "forms": ["gjesten", "gjester", "gjestene"], "de": "Gast", "en": "guest", "ex": ["Vi hadde gjester på lørdag.", "Wir hatten am Samstag Gäste."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg leste en spennende bok.", "de": "Ich habe ein spannendes Buch gelesen." },
+        { "nb": "Vi hadde gjester på lørdag.", "de": "Wir hatten am Samstag Gäste." },
+        { "nb": "På søndag slappet jeg bare av.", "de": "Am Sonntag habe ich mich nur entspannt." }
+      ]
+    },
+    {
+      "title": "Wie war's?",
+      "words": [
+        { "nb": "morsom", "pos": "adj", "forms": ["morsomt", "morsomme"], "de": "lustig, unterhaltsam", "en": "funny, fun", "ex": ["Festen var veldig morsom.", "Die Party war sehr lustig."] },
+        { "nb": "kjedelig", "pos": "adj", "forms": ["kjedelig", "kjedelige"], "de": "langweilig", "en": "boring", "ex": ["Filmen var litt kjedelig.", "Der Film war ein bisschen langweilig."] },
+        { "nb": "spennende", "pos": "adj", "forms": ["spennende", "spennende"], "de": "spannend", "en": "exciting", "ex": ["Det var en spennende kamp.", "Das war ein spannendes Spiel."] },
+        { "nb": "feire", "pos": "verb", "forms": ["feirer", "feiret", "feiret"], "de": "feiern", "en": "to celebrate", "ex": ["Vi feiret bursdagen til Ola.", "Wir haben Olas Geburtstag gefeiert."] },
+        { "nb": "forrige", "pos": "det", "de": "vorige(r/s), letzte(r/s)", "en": "last, previous", "ex": ["Forrige helg var vi på hytta.", "Letztes Wochenende waren wir in der Hütte."] },
+        { "nb": "i fjor", "pos": "uttr", "de": "letztes Jahr", "en": "last year", "ex": ["I fjor feiret vi jul i Tyskland.", "Letztes Jahr haben wir Weihnachten in Deutschland gefeiert."] },
+        { "nb": "endelig", "pos": "adv", "de": "endlich", "en": "finally", "ex": ["Endelig er det helg!", "Endlich ist Wochenende!"] },
+        { "nb": "dessverre", "pos": "adv", "de": "leider", "en": "unfortunately", "ex": ["Dessverre kan jeg ikke komme.", "Leider kann ich nicht kommen."] },
+        { "nb": "nesten", "pos": "adv", "de": "fast, beinahe", "en": "almost", "ex": ["Jeg har nesten ikke sovet.", "Ich habe fast gar nicht geschlafen."] }
+      ],
+      "sentences": [
+        { "nb": "Forrige helg var vi på hytta.", "de": "Letztes Wochenende waren wir in der Hütte." },
+        { "nb": "Dessverre var filmen litt kjedelig.", "de": "Leider war der Film ein bisschen langweilig." },
+        { "nb": "Har du noen gang vært på Fløyen?", "de": "Warst du schon einmal auf dem Fløyen?" },
+        { "nb": "Vi feiret bursdagen hennes i går.", "de": "Wir haben gestern ihren Geburtstag gefeiert." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "En helg i Bergen",
+    "nb": [
+      "Lisa er fra Tyskland, men hun har bodd i Bergen i ett år. På mandag spurte en kollega: «Hva gjorde du i helgen?»",
+      "«På fredag var jeg på konsert i Grieghallen sammen med noen venner. Det var veldig fint. Etterpå spiste vi på en restaurant på Bryggen.»",
+      "«På lørdag regnet det hele dagen, så jeg ble hjemme. Jeg leste en bok og hørte på musikk. På søndag var det endelig sol, og vi gikk opp på Fløyen. Utsikten var fantastisk!»",
+      "«Har du vært på Fløyen?» spurte Lisa. «Nei, aldri», svarte kollegaen. «Men jeg har bare bodd i Bergen i to måneder.»"
+    ],
+    "de": [
+      "Lisa kommt aus Deutschland, aber sie wohnt seit einem Jahr in Bergen. Am Montag fragte eine Kollegin: „Was hast du am Wochenende gemacht?“",
+      "„Am Freitag war ich mit ein paar Freunden in einem Konzert in der Grieghalle. Es war sehr schön. Danach haben wir in einem Restaurant auf Bryggen gegessen.“",
+      "„Am Samstag hat es den ganzen Tag geregnet, also bin ich zu Hause geblieben. Ich habe ein Buch gelesen und Musik gehört. Am Sonntag schien endlich die Sonne, und wir sind auf den Fløyen gestiegen. Die Aussicht war fantastisch!“",
+      "„Warst du schon auf dem Fløyen?“, fragte Lisa. „Nein, noch nie“, antwortete die Kollegin. „Aber ich wohne erst seit zwei Monaten in Bergen.“"
+    ],
+    "q": [
+      { "q": "Hvor var Lisa på fredag?", "a": ["På konsert.", "På Fløyen.", "Hjemme."] },
+      { "q": "Hva gjorde Lisa på lørdag?", "a": ["Hun leste og hørte på musikk.", "Hun gikk på tur.", "Hun jobbet."] },
+      { "q": "Hvorfor har kollegaen ikke vært på Fløyen?", "a": ["Kollegaen har bare bodd i Bergen i to måneder.", "Kollegaen liker ikke fjell.", "Det regnet hele tiden."] }
+    ]
+  }
+}
