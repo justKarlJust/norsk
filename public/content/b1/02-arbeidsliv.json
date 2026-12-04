@@ -1,0 +1,115 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "nr": 2,
+  "title": "Arbeidsliv i Norge",
+  "titleDe": "Arbeitskultur",
+  "intro": "Flache Hierarchien, Gleitzeit, Feedback – und Hervorhebung mit „Det er … som“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Hervorheben: Det er … som",
+      "md": [
+        "Wie englisch *It was the boss who …* – sehr häufig im Norwegischen:",
+        "- [[Det var sjefen som tok avgjørelsen.]] – Es war die Chefin, die entschieden hat.",
+        "- [[Det er Anna som har ansvaret.]] – Anna ist verantwortlich (nicht jemand anderes).",
+        "- Bei Ort und Zeit fällt [[som]] meist weg: [[Det var i 2019 vi flyttet.]] · [[Det er i Bergen jeg vil bo.]]",
+        "- In Fragen: [[Hvem er det som ringer?]] – Wer ruft denn da an?",
+        "> Im Deutschen betont man meist mit der Stimme („*Die Chefin* hat entschieden“). Norwegisch nimmt lieber [[det er … som]]."
+      ]
+    },
+    {
+      "title": "So arbeitet man in Norwegen",
+      "md": [
+        "- **Flache Hierarchie:** Alle duzen sich, auch die Chefin. Titel wie „Dr.“ benutzt kaum jemand.",
+        "- **Konsens:** Entscheidungen werden oft im Team vorbereitet; jeder darf und soll seine Meinung sagen.",
+        "- **Arbeitszeit:** Üblich sind 37,5 Stunden pro Woche, oft mit [[fleksitid]]. Um 16 Uhr leeren sich die Büros – Familie und Freizeit haben einen hohen Stellenwert.",
+        "- **Urlaub:** gesetzlich 25 Werktage, mit Tarifvertrag meist fünf Wochen.",
+        "> [[Janteloven]] – das ungeschriebene „Gesetz“, dass man sich nicht über andere stellt. Wer angibt, kommt schlecht an."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Arbeitskultur",
+      "words": [
+        { "nb": "arbeidstid", "pos": "subst", "g": "m", "forms": ["arbeidstiden", "arbeidstider", "arbeidstidene"], "de": "Arbeitszeit", "en": "working hours", "ex": ["Arbeidstiden er 37,5 timer i uka.", "Die Arbeitszeit beträgt 37,5 Stunden pro Woche."] },
+        { "nb": "fleksitid", "pos": "subst", "g": "m", "forms": ["fleksitiden", "-", "-"], "de": "Gleitzeit", "en": "flexitime", "ex": ["Vi har fleksitid, så jeg begynner klokka sju.", "Wir haben Gleitzeit, deshalb fange ich um sieben an."] },
+        { "nb": "hierarki", "pos": "subst", "g": "n", "forms": ["hierarkiet", "hierarkier", "hierarkiene"], "de": "Hierarchie", "en": "hierarchy", "ex": ["Hierarkiet er flatt.", "Die Hierarchie ist flach."] },
+        { "nb": "flat", "pos": "adj", "forms": ["flatt", "flate"], "de": "flach", "en": "flat", "ex": ["Norske bedrifter har ofte en flat struktur.", "Norwegische Firmen haben oft eine flache Struktur."] },
+        { "nb": "leder", "pos": "subst", "g": "m", "forms": ["lederen", "ledere", "lederne"], "de": "Führungskraft, Leiter(in)", "en": "manager, leader", "ex": ["Lederen min heter Kjersti.", "Meine Vorgesetzte heißt Kjersti."] },
+        { "nb": "medarbeider", "pos": "subst", "g": "m", "forms": ["medarbeideren", "medarbeidere", "medarbeiderne"], "de": "Mitarbeiter(in)", "en": "employee, co-worker", "ex": ["Firmaet har 50 medarbeidere.", "Die Firma hat 50 Mitarbeiter."] },
+        { "nb": "samarbeid", "pos": "subst", "g": "n", "forms": ["samarbeidet", "-", "-"], "de": "Zusammenarbeit", "en": "cooperation", "ex": ["Takk for et godt samarbeid!", "Danke für die gute Zusammenarbeit!"] },
+        { "nb": "selvstendig", "pos": "adj", "forms": ["selvstendig", "selvstendige"], "de": "selbstständig", "en": "independent", "ex": ["Vi forventer at du jobber selvstendig.", "Wir erwarten, dass du selbstständig arbeitest."] },
+        { "nb": "overtid", "pos": "subst", "g": "m", "forms": ["overtiden", "-", "-"], "de": "Überstunden", "en": "overtime", "ex": ["Jeg jobbet mye overtid i forrige måned.", "Ich habe letzten Monat viele Überstunden gemacht."] },
+        { "nb": "uformell", "pos": "adj", "forms": ["uformelt", "uformelle"], "de": "informell, locker", "en": "informal", "ex": ["Tonen på jobben er uformell.", "Der Ton bei der Arbeit ist locker."] }
+      ],
+      "sentences": [
+        { "nb": "Hierarkiet er flatt – alle sier du til sjefen.", "de": "Die Hierarchie ist flach – alle duzen die Chefin." },
+        { "nb": "Vi har fleksitid, så jeg begynner klokka sju.", "de": "Wir haben Gleitzeit, deshalb fange ich um sieben an." },
+        { "nb": "Takk for et godt samarbeid!", "de": "Danke für die gute Zusammenarbeit!" }
+      ]
+    },
+    {
+      "title": "Am Arbeitsplatz",
+      "words": [
+        { "nb": "arbeidsplass", "pos": "subst", "g": "m", "forms": ["arbeidsplassen", "arbeidsplasser", "arbeidsplassene"], "de": "Arbeitsplatz", "en": "workplace; job", "ex": ["Bedriften skaper nye arbeidsplasser.", "Das Unternehmen schafft neue Arbeitsplätze."] },
+        { "nb": "arbeidsmiljø", "pos": "subst", "g": "n", "forms": ["arbeidsmiljøet", "arbeidsmiljøer", "arbeidsmiljøene"], "de": "Arbeitsklima, Arbeitsumfeld", "en": "working environment", "ex": ["Vi har et godt arbeidsmiljø.", "Wir haben ein gutes Arbeitsklima."] },
+        { "nb": "hjemmekontor", "pos": "subst", "g": "n", "forms": ["hjemmekontoret", "hjemmekontorer", "hjemmekontorene"], "de": "Homeoffice", "en": "home office", "ex": ["Jeg har hjemmekontor på fredager.", "Freitags arbeite ich im Homeoffice."] },
+        { "nb": "pendle", "pos": "verb", "forms": ["pendler", "pendlet", "pendlet"], "de": "pendeln", "en": "to commute", "ex": ["Hun pendler fra Knarvik til Bergen.", "Sie pendelt von Knarvik nach Bergen."] },
+        { "nb": "trives", "pos": "verb", "forms": ["trives", "trivdes", "trivdes"], "de": "sich wohlfühlen", "en": "to thrive, be happy", "ex": ["Trives du på den nye jobben?", "Fühlst du dich in der neuen Stelle wohl?"] },
+        { "nb": "trivsel", "pos": "subst", "g": "m", "forms": ["trivselen", "-", "-"], "de": "Wohlbefinden, Zufriedenheit", "en": "well-being", "ex": ["Trivsel på jobben er viktig.", "Wohlbefinden bei der Arbeit ist wichtig."] },
+        { "nb": "sosial", "pos": "adj", "forms": ["sosialt", "sosiale"], "de": "sozial, gesellig", "en": "social", "ex": ["Vi har mange sosiale arrangementer.", "Wir haben viele gesellige Veranstaltungen."] },
+        { "nb": "julebord", "pos": "subst", "g": "n", "forms": ["julebordet", "julebord", "julebordene"], "de": "Weihnachtsfeier (mit Essen)", "en": "Christmas party", "ex": ["Julebordet er i begynnelsen av desember.", "Die Weihnachtsfeier ist Anfang Dezember."] },
+        { "nb": "tilbakemelding", "pos": "subst", "g": "m", "forms": ["tilbakemeldingen", "tilbakemeldinger", "tilbakemeldingene"], "de": "Rückmeldung, Feedback", "en": "feedback", "ex": ["Takk for tilbakemeldingen!", "Danke für das Feedback!"] },
+        { "nb": "stress", "pos": "subst", "g": "n", "forms": ["stresset", "-", "-"], "de": "Stress", "en": "stress", "ex": ["Det er mye stress før jul.", "Vor Weihnachten ist viel Stress."] }
+      ],
+      "sentences": [
+        { "nb": "Trives du på den nye arbeidsplassen?", "de": "Fühlst du dich am neuen Arbeitsplatz wohl?" },
+        { "nb": "Hun pendler fra Knarvik til Bergen hver dag.", "de": "Sie pendelt jeden Tag von Knarvik nach Bergen." },
+        { "nb": "Vi har et godt arbeidsmiljø.", "de": "Wir haben ein gutes Arbeitsklima." }
+      ]
+    },
+    {
+      "title": "Entscheiden",
+      "words": [
+        { "nb": "bestemme", "pos": "verb", "forms": ["bestemmer", "bestemte", "bestemt"], "de": "bestimmen, entscheiden", "en": "to decide", "ex": ["Det er ikke alltid sjefen som bestemmer.", "Es ist nicht immer die Chefin, die entscheidet."] },
+        { "nb": "avgjørelse", "pos": "subst", "g": "m", "forms": ["avgjørelsen", "avgjørelser", "avgjørelsene"], "de": "Entscheidung", "en": "decision", "ex": ["Det var sjefen som tok avgjørelsen.", "Es war die Chefin, die die Entscheidung traf."] },
+        { "nb": "beslutning", "pos": "subst", "g": "m", "forms": ["beslutningen", "beslutninger", "beslutningene"], "de": "Beschluss, Entscheidung", "en": "decision", "ex": ["Styret tok en viktig beslutning.", "Der Vorstand hat einen wichtigen Beschluss gefasst."] },
+        { "nb": "delegere", "pos": "verb", "forms": ["delegerer", "delegerte", "delegert"], "de": "delegieren", "en": "to delegate", "ex": ["En god leder delegerer oppgaver.", "Eine gute Führungskraft delegiert Aufgaben."] },
+        { "nb": "initiativ", "pos": "subst", "g": "n", "forms": ["initiativet", "initiativ", "initiativene"], "de": "Initiative", "en": "initiative", "ex": ["Hun tar ofte initiativ.", "Sie ergreift oft die Initiative."] },
+        { "nb": "lojal", "pos": "adj", "forms": ["lojalt", "lojale"], "de": "loyal", "en": "loyal", "ex": ["Han er lojal mot firmaet.", "Er ist der Firma gegenüber loyal."] },
+        { "nb": "effektiv", "pos": "adj", "forms": ["effektivt", "effektive"], "de": "effizient, wirksam", "en": "efficient", "ex": ["Møtet var kort og effektivt.", "Die Besprechung war kurz und effizient."] },
+        { "nb": "pålitelig", "pos": "adj", "forms": ["pålitelig", "pålitelige"], "de": "zuverlässig", "en": "reliable", "ex": ["Hun er en pålitelig kollega.", "Sie ist eine zuverlässige Kollegin."] },
+        { "nb": "konflikt", "pos": "subst", "g": "m", "forms": ["konflikten", "konflikter", "konfliktene"], "de": "Konflikt", "en": "conflict", "ex": ["Konflikten ble løst raskt.", "Der Konflikt wurde schnell gelöst."] },
+        { "nb": "løsning", "pos": "subst", "g": "m", "forms": ["løsningen", "løsninger", "løsningene"], "de": "Lösung", "en": "solution", "ex": ["Vi trenger en løsning, ikke en ny konflikt.", "Wir brauchen eine Lösung, keinen neuen Konflikt."] }
+      ],
+      "sentences": [
+        { "nb": "Det var sjefen som tok avgjørelsen.", "de": "Es war die Chefin, die die Entscheidung traf." },
+        { "nb": "Hvem er det som har ansvaret?", "de": "Wer ist denn verantwortlich?" },
+        { "nb": "Det var i 2019 vi flyttet til Bergen.", "de": "2019 sind wir nach Bergen gezogen." },
+        { "nb": "Hun tar ofte initiativ.", "de": "Sie ergreift oft die Initiative." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Norsk arbeidskultur – sett med tyske øyne",
+    "nb": [
+      "Da Michael begynte i et ingeniørfirma i Bergen, ble han overrasket. Lederen het Kjersti, og alle sa du til henne. Ingen brukte titler som «doktor» eller «direktør».",
+      "«I Tyskland var hierarkiet mye tydeligere», forteller han. «Her diskuterer vi problemene sammen, og alle kan si hva de mener. Det er ikke alltid sjefen som bestemmer – ofte er det teamet.»",
+      "Arbeidstiden er 37,5 timer i uka, og mange har fleksitid. Klokka fire er kontoret nesten tomt. «Familie og fritid er viktig for nordmenn», sier Michael. «Men det betyr ikke at de jobber mindre effektivt.»",
+      "Det var likevel én ting han måtte venne seg til: lunsjen. «Vi spiser matpakke klokka halv tolv, og etter tjue minutter er lunsjen over!»"
+    ],
+    "de": [
+      "Als Michael bei einem Ingenieurbüro in Bergen anfing, war er überrascht. Die Chefin hieß Kjersti, und alle duzten sie. Niemand benutzte Titel wie „Doktor“ oder „Direktor“.",
+      "„In Deutschland war die Hierarchie viel deutlicher“, erzählt er. „Hier besprechen wir Probleme gemeinsam, und alle können sagen, was sie denken. Es ist nicht immer der Chef, der entscheidet – oft ist es das Team.“",
+      "Die Arbeitszeit beträgt 37,5 Stunden pro Woche, und viele haben Gleitzeit. Um vier Uhr ist das Büro fast leer. „Familie und Freizeit sind Norwegern wichtig“, sagt Michael. „Aber das heißt nicht, dass sie weniger effizient arbeiten.“",
+      "Eines musste er sich trotzdem angewöhnen: die Mittagspause. „Wir essen um halb zwölf unsere Brote, und nach zwanzig Minuten ist die Pause vorbei!“"
+    ],
+    "q": [
+      { "q": "Hva overrasket Michael da han begynte?", "a": ["At alle sa du til lederen.", "At arbeidstiden var lang.", "At kantinen var dyr."] },
+      { "q": "Hvem tar ofte avgjørelsene i firmaet?", "a": ["Teamet.", "Bare sjefen.", "Kundene."] },
+      { "q": "Hva måtte Michael venne seg til?", "a": ["Den korte lunsjen.", "Å jobbe mye overtid.", "Å ha hjemmekontor."] }
+    ]
+  }
+}

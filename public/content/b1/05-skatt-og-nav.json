@@ -1,0 +1,119 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "nr": 5,
+  "title": "Skatt og NAV",
+  "titleDe": "Steuern und Sozialleistungen",
+  "intro": "Steuerkarte, Steuererklärung, Arbeitslosengeld – und Bedingungen mit „med mindre“, „forutsatt at“, „i tilfelle“.",
+  "grammarAt": 2,
+  "grammar": [
+    {
+      "title": "Steuern in Norwegen",
+      "md": [
+        "- **Skattekort:** Wer neu nach Norwegen zieht, beantragt es bei der Skatteetaten. Der Arbeitgeber holt es dann automatisch ab. Ohne Steuerkarte werden 50 % vom Lohn abgezogen.",
+        "- **Skattetrekk:** Der Arbeitgeber zieht jeden Monat Steuern ab. Im Juni wird bei den meisten nichts abgezogen, im Dezember nur die Hälfte.",
+        "- **Skattemelding:** Kommt im März, fast alles ist schon ausgefüllt. Frist: 30. April. Musst du nichts ändern, gilt sie automatisch als abgegeben.",
+        "- **Skatteoppgjør:** Ab Juni erfährst du, ob du Geld zurückbekommst oder [[restskatt]] nachzahlen musst.",
+        "- **NAV** (Arbeids- og velferdsforvaltningen) zahlt u. a. Arbeitslosengeld ([[dagpenger]]), Krankengeld und Elterngeld.",
+        "> Regeln und Prozentsätze ändern sich jedes Jahr. Verbindlich sind skatteetaten.no und nav.no."
+      ]
+    },
+    {
+      "title": "Bedingungen und Absichten",
+      "md": [
+        "| Bokmål | Deutsch | Beispiel |",
+        "|---|---|---|",
+        "| [[med mindre]] | es sei denn | [[Du trenger ikke gjøre noe, med mindre noe er feil.]] |",
+        "| [[forutsatt at]] | vorausgesetzt, dass | [[Du får dagpenger, forutsatt at du søker jobb.]] |",
+        "| [[i tilfelle]] | falls, für den Fall, dass | [[Ta med kvitteringen i tilfelle du må dokumentere utgiftene.]] |",
+        "| [[for at]] | damit (Absicht) | [[Vi forklarer det sakte, for at alle skal forstå.]] |",
+        "| [[slik at]] | sodass (Folge) | [[Han betalte for lite skatt, slik at han fikk restskatt.]] |",
+        "- Alle leiten einen Nebensatz ein: **ikke** und andere Satzadverbien stehen **vor** dem Verb: [[… slik at vi ikke får restskatt]].",
+        "- Nach [[for at]] steht oft [[skal]]: [[for at alle skal forstå]] – wie englisch *so that everyone will understand*."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Steuern",
+      "words": [
+        { "nb": "skattekort", "pos": "subst", "g": "n", "forms": ["skattekortet", "skattekort", "skattekortene"], "de": "Steuerkarte", "en": "tax deduction card", "ex": ["Har du søkt om skattekort?", "Hast du eine Steuerkarte beantragt?"] },
+        { "nb": "skattemelding", "pos": "subst", "g": "m", "forms": ["skattemeldingen", "skattemeldinger", "skattemeldingene"], "de": "Steuererklärung", "en": "tax return", "ex": ["Skattemeldingen kommer i mars.", "Die Steuererklärung kommt im März."] },
+        { "nb": "skatteoppgjør", "pos": "subst", "g": "n", "forms": ["skatteoppgjøret", "skatteoppgjør", "skatteoppgjørene"], "de": "Steuerbescheid", "en": "tax assessment", "ex": ["Skatteoppgjøret viser at jeg får penger tilbake.", "Der Steuerbescheid zeigt, dass ich Geld zurückbekomme."] },
+        { "nb": "restskatt", "pos": "subst", "g": "m", "forms": ["restskatten", "-", "-"], "de": "Steuernachzahlung", "en": "back tax", "ex": ["Vi fikk 8000 kroner i restskatt.", "Wir mussten 8000 Kronen Steuern nachzahlen."] },
+        { "nb": "fradrag", "pos": "subst", "g": "n", "forms": ["fradraget", "fradrag", "fradragene"], "de": "Abzug, Freibetrag", "en": "deduction", "ex": ["Renter på boliglån gir fradrag.", "Zinsen für Wohnkredite sind abzugsfähig."] },
+        { "nb": "skattetrekk", "pos": "subst", "g": "n", "forms": ["skattetrekket", "skattetrekk", "skattetrekkene"], "de": "Steuerabzug (vom Lohn)", "en": "tax withholding", "ex": ["Skattetrekket er 30 prosent.", "Der Steuerabzug beträgt 30 Prozent."] },
+        { "nb": "bruttolønn", "pos": "subst", "g": "m", "forms": ["bruttolønnen", "-", "-"], "de": "Bruttolohn", "en": "gross pay", "ex": ["Bruttolønnen er 50 000 kroner i måneden.", "Der Bruttolohn beträgt 50 000 Kronen im Monat."] },
+        { "nb": "nettolønn", "pos": "subst", "g": "m", "forms": ["nettolønnen", "-", "-"], "de": "Nettolohn", "en": "net pay", "ex": ["Nettolønnen er mye lavere enn bruttolønnen.", "Der Nettolohn ist viel niedriger als der Bruttolohn."] },
+        { "nb": "skattepliktig", "pos": "adj", "forms": ["skattepliktig", "skattepliktige"], "de": "steuerpflichtig", "en": "taxable, liable to tax", "ex": ["Er bonusen skattepliktig?", "Ist der Bonus steuerpflichtig?"] },
+        { "nb": "trekke", "pos": "verb", "forms": ["trekker", "trakk", "trukket"], "de": "ziehen; abziehen", "en": "to pull; to deduct", "ex": ["Arbeidsgiveren trekker skatt hver måned.", "Der Arbeitgeber zieht jeden Monat Steuern ab."] }
+      ],
+      "sentences": [
+        { "nb": "Skattemeldingen kommer i mars.", "de": "Die Steuererklärung kommt im März." },
+        { "nb": "Arbeidsgiveren trekker skatt hver måned.", "de": "Der Arbeitgeber zieht jeden Monat Steuern ab." },
+        { "nb": "Har du søkt om skattekort?", "de": "Hast du eine Steuerkarte beantragt?" }
+      ]
+    },
+    {
+      "title": "NAV",
+      "words": [
+        { "nb": "dagpenger", "pos": "subst", "plOnly": true, "forms": ["-", "dagpenger", "dagpengene"], "de": "Arbeitslosengeld", "en": "unemployment benefit", "ex": ["Hun får dagpenger fra NAV.", "Sie bekommt Arbeitslosengeld von NAV."] },
+        { "nb": "arbeidsledig", "pos": "adj", "forms": ["arbeidsledig", "arbeidsledige"], "de": "arbeitslos", "en": "unemployed", "ex": ["Han har vært arbeidsledig i tre måneder.", "Er ist seit drei Monaten arbeitslos."] },
+        { "nb": "stønad", "pos": "subst", "g": "m", "forms": ["stønaden", "stønader", "stønadene"], "de": "Unterstützung, Beihilfe", "en": "benefit, allowance", "ex": ["Du kan søke om stønad til barnepass.", "Du kannst Unterstützung für die Kinderbetreuung beantragen."] },
+        { "nb": "ytelse", "pos": "subst", "g": "m", "forms": ["ytelsen", "ytelser", "ytelsene"], "de": "Leistung (Sozialleistung)", "en": "benefit; performance", "ex": ["NAV betaler mange ulike ytelser.", "NAV zahlt viele verschiedene Leistungen."] },
+        { "nb": "vedtak", "pos": "subst", "g": "n", "forms": ["vedtaket", "vedtak", "vedtakene"], "de": "Bescheid, Beschluss", "en": "decision (official)", "ex": ["Du får vedtaket i posten.", "Du bekommst den Bescheid per Post."] },
+        { "id": "klage-subst", "nb": "klage", "pos": "subst", "g": "m", "forms": ["klagen", "klager", "klagene"], "de": "Beschwerde, Widerspruch", "en": "complaint, appeal", "ex": ["Du kan sende en klage innen seks uker.", "Du kannst innerhalb von sechs Wochen Widerspruch einlegen."] },
+        { "nb": "saksbehandler", "pos": "subst", "g": "m", "forms": ["saksbehandleren", "saksbehandlere", "saksbehandlerne"], "de": "Sachbearbeiter(in)", "en": "caseworker", "ex": ["Saksbehandleren ringer deg i neste uke.", "Die Sachbearbeiterin ruft dich nächste Woche an."] },
+        { "nb": "dokumentasjon", "pos": "subst", "g": "m", "forms": ["dokumentasjonen", "-", "-"], "de": "Nachweis(e), Unterlagen", "en": "documentation", "ex": ["Vi trenger dokumentasjon på inntekten din.", "Wir brauchen Nachweise über dein Einkommen."] },
+        { "nb": "innvilge", "pos": "verb", "forms": ["innvilger", "innvilget", "innvilget"], "de": "bewilligen", "en": "to grant", "ex": ["Søknaden din er innvilget.", "Dein Antrag ist bewilligt."] },
+        { "nb": "avslag", "pos": "subst", "g": "n", "forms": ["avslaget", "avslag", "avslagene"], "de": "Ablehnung, Absage", "en": "rejection, refusal", "ex": ["Han fikk avslag på søknaden.", "Sein Antrag wurde abgelehnt."] }
+      ],
+      "sentences": [
+        { "nb": "Søknaden din er innvilget.", "de": "Dein Antrag ist bewilligt." },
+        { "nb": "Han fikk avslag på søknaden.", "de": "Sein Antrag wurde abgelehnt." },
+        { "nb": "Du kan sende en klage innen seks uker.", "de": "Du kannst innerhalb von sechs Wochen Widerspruch einlegen." }
+      ]
+    },
+    {
+      "title": "Bedingungen",
+      "words": [
+        { "nb": "med mindre", "pos": "uttr", "de": "es sei denn", "en": "unless", "ex": ["Du trenger ikke gjøre noe, med mindre noe er feil.", "Du musst nichts tun, es sei denn, etwas ist falsch."] },
+        { "nb": "forutsatt at", "pos": "uttr", "de": "vorausgesetzt, dass", "en": "provided that", "ex": ["Du får dagpenger, forutsatt at du søker jobb.", "Du bekommst Arbeitslosengeld, vorausgesetzt, du suchst Arbeit."] },
+        { "nb": "i tilfelle", "pos": "uttr", "de": "falls, für den Fall, dass", "en": "in case", "ex": ["Ta vare på kvitteringen i tilfelle du må dokumentere utgiften.", "Heb die Quittung auf, falls du die Ausgabe nachweisen musst."] },
+        { "nb": "for at", "pos": "uttr", "de": "damit", "en": "so that", "ex": ["Vi forklarer det sakte, for at alle skal forstå.", "Wir erklären es langsam, damit alle es verstehen."] },
+        { "nb": "slik at", "pos": "uttr", "de": "sodass", "en": "so that", "ex": ["Han betalte for lite skatt, slik at han fikk restskatt.", "Er zahlte zu wenig Steuern, sodass er nachzahlen musste."] },
+        { "nb": "uansett", "pos": "adv", "de": "jedenfalls, egal (wie/was)", "en": "anyway, regardless", "ex": ["Du må uansett levere skattemeldingen innen fristen.", "Du musst die Steuererklärung jedenfalls fristgerecht abgeben."] },
+        { "nb": "nemlig", "pos": "adv", "de": "nämlich", "en": "namely, you see", "ex": ["Jeg fikk penger tilbake. Jeg hadde nemlig betalt for mye.", "Ich bekam Geld zurück. Ich hatte nämlich zu viel gezahlt."] },
+        { "nb": "ifølge", "pos": "prep", "de": "laut, zufolge", "en": "according to", "ex": ["Ifølge NAV er arbeidsledigheten lav.", "Laut NAV ist die Arbeitslosigkeit niedrig."] },
+        { "nb": "hovedsakelig", "pos": "adv", "de": "hauptsächlich", "en": "mainly", "ex": ["Fradraget gjelder hovedsakelig renter.", "Der Abzug betrifft hauptsächlich Zinsen."] },
+        { "nb": "korrekt", "pos": "adj", "forms": ["korrekt", "korrekte"], "de": "korrekt, richtig", "en": "correct", "ex": ["Sjekk at opplysningene er korrekte.", "Prüfe, ob die Angaben korrekt sind."] }
+      ],
+      "sentences": [
+        { "nb": "Du trenger ikke gjøre noe, med mindre noe er feil.", "de": "Du musst nichts tun, es sei denn, etwas ist falsch." },
+        { "nb": "Vi forklarer det sakte, for at alle skal forstå.", "de": "Wir erklären es langsam, damit alle es verstehen." },
+        { "nb": "Han betalte for lite skatt, slik at han fikk restskatt.", "de": "Er zahlte zu wenig Steuern, sodass er nachzahlen musste." },
+        { "nb": "Ifølge NAV er arbeidsledigheten lav.", "de": "Laut NAV ist die Arbeitslosigkeit niedrig." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Skattemeldingen",
+    "nb": [
+      "Hvert år i mars får alle som bor og jobber i Norge, skattemeldingen fra Skatteetaten. Den viser hva du tjente i fjor, hva du eier, og hva du skylder – for eksempel på boliglånet.",
+      "Det meste er allerede fylt ut, fordi arbeidsgiveren og banken sender opplysningene direkte. Du må likevel sjekke at alt er korrekt. Har du for eksempel lang reisevei til jobben, kan du ha rett til fradrag.",
+      "Fristen er 30. april. Dersom du ikke trenger å endre noe, blir skattemeldingen levert automatisk.",
+      "Senere kommer skatteoppgjøret. Har du betalt for mye skatt, får du penger tilbake – mange allerede i juni. Har du betalt for lite, får du restskatt. Det er nemlig ikke alltid at skattetrekket passer helt."
+    ],
+    "de": [
+      "Jedes Jahr im März bekommen alle, die in Norwegen wohnen und arbeiten, die Steuererklärung von der Steuerverwaltung. Sie zeigt, was du im letzten Jahr verdient hast, was du besitzt und was du schuldest – zum Beispiel beim Wohnkredit.",
+      "Das meiste ist schon ausgefüllt, weil Arbeitgeber und Bank die Angaben direkt übermitteln. Du musst trotzdem prüfen, ob alles korrekt ist. Hast du zum Beispiel einen langen Arbeitsweg, kannst du Anspruch auf einen Abzug haben.",
+      "Die Frist ist der 30. April. Wenn du nichts ändern musst, gilt die Steuererklärung automatisch als abgegeben.",
+      "Später kommt der Steuerbescheid. Hast du zu viel Steuern gezahlt, bekommst du Geld zurück – viele schon im Juni. Hast du zu wenig gezahlt, musst du nachzahlen. Der Steuerabzug passt nämlich nicht immer ganz genau."
+    ],
+    "q": [
+      { "q": "Når må skattemeldingen være levert?", "a": ["Innen 30. april.", "Innen 1. mars.", "I juni."] },
+      { "q": "Hvem sender opplysningene til Skatteetaten?", "a": ["Arbeidsgiveren og banken.", "NAV.", "Kommunen."] },
+      { "q": "Hva skjer hvis du har betalt for lite skatt?", "a": ["Du får restskatt.", "Du får penger tilbake.", "Du må sende en klage."] }
+    ]
+  }
+}

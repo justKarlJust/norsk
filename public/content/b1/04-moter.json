@@ -1,0 +1,125 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "nr": 4,
+  "title": "Møter og samarbeid",
+  "titleDe": "Besprechungen und Teamarbeit",
+  "intro": "Tagesordnung, Protokoll, Fristen – und höflich formulieren mit „kunne“, „ville“ und „gjerne“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Höflich bitten und vorschlagen",
+      "md": [
+        "Wie im Deutschen („Könnten Sie …?“) macht die Vergangenheitsform der Modalverben eine Bitte höflicher:",
+        "- [[Kan du sende referatet?]] → [[Kunne du sende referatet?]] – Könntest du das Protokoll schicken?",
+        "- [[Jeg vil ha kaffe.]] → [[Jeg vil gjerne ha kaffe.]] – Ich hätte gern einen Kaffee.",
+        "- [[Jeg skulle gjerne hatt mer tid.]] – Ich hätte gern mehr Zeit gehabt (Wunsch, der sich nicht erfüllt).",
+        "- [[Det hadde vært fint om du kunne utdype det.]] – Es wäre schön, wenn du das ausführen könntest.",
+        "**gjerne** hat drei Bedeutungen:",
+        "- gern: [[Ja, gjerne!]]",
+        "- gewöhnlich, oft: [[Vi spiser gjerne lunsj klokka elleve.]]",
+        "- ruhig, bitte: [[Si gjerne fra hvis noe er uklart.]] – Sag ruhig Bescheid, wenn etwas unklar ist.",
+        "> Norweger sind im Ton direkt, aber selten fordernd: [[Si gjerne fra]] klingt freundlicher als ein Imperativ allein."
+      ]
+    },
+    {
+      "title": "Sätze für Besprechungen",
+      "md": [
+        "- [[La oss sette i gang.]] – Lasst uns anfangen.",
+        "- [[Første punkt på dagsorden er budsjettet.]] – Erster Punkt der Tagesordnung ist das Budget.",
+        "- [[Har noen innspill?]] – Hat jemand Anmerkungen?",
+        "- [[Kan du utdype det?]] – Kannst du das näher erklären?",
+        "- [[Jeg vil bare påpeke at …]] – Ich möchte nur darauf hinweisen, dass …",
+        "- [[Hvem følger opp dette?]] – Wer kümmert sich darum?",
+        "- [[Eventuelt]] – Verschiedenes (letzter Punkt jeder Tagesordnung)."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Die Besprechung",
+      "words": [
+        { "nb": "dagsorden", "pos": "subst", "g": "m", "forms": ["dagsordenen", "dagsordener", "dagsordenene"], "de": "Tagesordnung", "en": "agenda", "ex": ["Hva står på dagsordenen i dag?", "Was steht heute auf der Tagesordnung?"] },
+        { "nb": "agenda", "pos": "subst", "g": "m", "forms": ["agendaen", "agendaer", "agendaene"], "de": "Agenda, Tagesordnung", "en": "agenda", "ex": ["Agendaen kommer på e-post.", "Die Agenda kommt per E-Mail."] },
+        { "nb": "referat", "pos": "subst", "g": "n", "forms": ["referatet", "referater", "referatene"], "de": "Protokoll", "en": "minutes", "ex": ["Hvem skriver referat i dag?", "Wer schreibt heute Protokoll?"] },
+        { "nb": "deltaker", "pos": "subst", "g": "m", "forms": ["deltakeren", "deltakere", "deltakerne"], "de": "Teilnehmer(in)", "en": "participant", "ex": ["Møtet hadde tolv deltakere.", "Die Besprechung hatte zwölf Teilnehmer."] },
+        { "nb": "innkalling", "pos": "subst", "g": "m", "forms": ["innkallingen", "innkallinger", "innkallingene"], "de": "Einladung (zu einer Sitzung)", "en": "notice of meeting", "ex": ["Har du fått innkallingen til møtet?", "Hast du die Einladung zur Sitzung bekommen?"] },
+        { "nb": "sette i gang", "pos": "verb", "forms": ["setter i gang", "satte i gang", "satt i gang"], "de": "anfangen, in Gang setzen", "en": "to get started", "ex": ["Skal vi sette i gang?", "Sollen wir anfangen?"] },
+        { "nb": "oppsummere", "pos": "verb", "forms": ["oppsummerer", "oppsummerte", "oppsummert"], "de": "zusammenfassen", "en": "to sum up", "ex": ["Kan du oppsummere de viktigste punktene?", "Kannst du die wichtigsten Punkte zusammenfassen?"] },
+        { "nb": "utsette", "pos": "verb", "forms": ["utsetter", "utsatte", "utsatt"], "de": "verschieben", "en": "to postpone", "ex": ["Vi utsetter saken til neste møte.", "Wir verschieben die Sache auf die nächste Sitzung."] },
+        { "nb": "avlyse", "pos": "verb", "forms": ["avlyser", "avlyste", "avlyst"], "de": "absagen", "en": "to cancel", "ex": ["Møtet i morgen er avlyst.", "Die Besprechung morgen ist abgesagt."] },
+        { "nb": "punkt", "pos": "subst", "g": "n", "forms": ["punktet", "punkter", "punktene"], "de": "Punkt", "en": "point, item", "ex": ["Neste punkt er budsjettet.", "Nächster Punkt ist das Budget."] }
+      ],
+      "sentences": [
+        { "nb": "Skal vi sette i gang?", "de": "Sollen wir anfangen?" },
+        { "nb": "Hvem skriver referat i dag?", "de": "Wer schreibt heute Protokoll?" },
+        { "nb": "Møtet i morgen er avlyst.", "de": "Die Besprechung morgen ist abgesagt." }
+      ]
+    },
+    {
+      "title": "Projektarbeit",
+      "words": [
+        { "nb": "samarbeide", "pos": "verb", "forms": ["samarbeider", "samarbeidet", "samarbeidet"], "de": "zusammenarbeiten", "en": "to cooperate", "ex": ["Vi samarbeider tett med IT-avdelingen.", "Wir arbeiten eng mit der IT-Abteilung zusammen."] },
+        { "nb": "team", "pos": "subst", "g": "n", "forms": ["teamet", "team", "teamene"], "de": "Team", "en": "team", "ex": ["Teamet består av fem personer.", "Das Team besteht aus fünf Personen."] },
+        { "nb": "forslag", "pos": "subst", "g": "n", "forms": ["forslaget", "forslag", "forslagene"], "de": "Vorschlag", "en": "proposal, suggestion", "ex": ["Har du et bedre forslag?", "Hast du einen besseren Vorschlag?"] },
+        { "nb": "foreslå", "pos": "verb", "forms": ["foreslår", "foreslo", "foreslått"], "de": "vorschlagen", "en": "to suggest", "ex": ["Jeg foreslår at vi tar en pause.", "Ich schlage vor, dass wir eine Pause machen."] },
+        { "nb": "følge opp", "pos": "verb", "forms": ["følger opp", "fulgte opp", "fulgt opp"], "de": "sich um etwas kümmern, nachverfolgen", "en": "to follow up", "ex": ["Hvem følger opp kunden?", "Wer kümmert sich um den Kunden?"] },
+        { "nb": "prioritere", "pos": "verb", "forms": ["prioriterer", "prioriterte", "prioritert"], "de": "priorisieren", "en": "to prioritize", "ex": ["Vi må prioritere de viktigste oppgavene.", "Wir müssen die wichtigsten Aufgaben priorisieren."] },
+        { "nb": "ressurs", "pos": "subst", "g": "m", "forms": ["ressursen", "ressurser", "ressursene"], "de": "Ressource", "en": "resource", "ex": ["Vi har ikke ressurser til et nytt prosjekt.", "Wir haben keine Ressourcen für ein neues Projekt."] },
+        { "nb": "kunde", "pos": "subst", "g": "m", "forms": ["kunden", "kunder", "kundene"], "de": "Kunde, Kundin", "en": "customer, client", "ex": ["Kunden ringte i morges.", "Der Kunde hat heute Morgen angerufen."] },
+        { "nb": "leveranse", "pos": "subst", "g": "m", "forms": ["leveransen", "leveranser", "leveransene"], "de": "Lieferung, Ergebnis", "en": "delivery, deliverable", "ex": ["Leveransen er forsinket med en uke.", "Die Lieferung verzögert sich um eine Woche."] },
+        { "nb": "fremdrift", "pos": "subst", "g": "m", "forms": ["fremdriften", "-", "-"], "de": "Fortschritt (eines Projekts)", "en": "progress", "ex": ["Hvordan er fremdriften i prosjektet?", "Wie ist der Fortschritt im Projekt?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg foreslår at vi tar en pause.", "de": "Ich schlage vor, dass wir eine Pause machen." },
+        { "nb": "Hvem følger opp kunden?", "de": "Wer kümmert sich um den Kunden?" },
+        { "nb": "Vi må prioritere de viktigste oppgavene.", "de": "Wir müssen die wichtigsten Aufgaben priorisieren." }
+      ]
+    },
+    {
+      "title": "Sich einbringen",
+      "words": [
+        { "nb": "innspill", "pos": "subst", "g": "n", "forms": ["innspillet", "innspill", "innspillene"], "de": "Beitrag, Anregung", "en": "input, suggestion", "ex": ["Takk for gode innspill!", "Danke für die guten Anregungen!"] },
+        { "nb": "utdype", "pos": "verb", "forms": ["utdyper", "utdypet", "utdypet"], "de": "näher ausführen", "en": "to elaborate", "ex": ["Kan du utdype det litt?", "Kannst du das etwas näher ausführen?"] },
+        { "nb": "nevne", "pos": "verb", "forms": ["nevner", "nevnte", "nevnt"], "de": "erwähnen", "en": "to mention", "ex": ["Hun nevnte at budsjettet er for lite.", "Sie erwähnte, dass das Budget zu klein ist."] },
+        { "nb": "påpeke", "pos": "verb", "forms": ["påpeker", "påpekte", "påpekt"], "de": "hinweisen auf", "en": "to point out", "ex": ["Jeg vil bare påpeke at fristen er fredag.", "Ich möchte nur darauf hinweisen, dass die Frist am Freitag endet."] },
+        { "nb": "referent", "pos": "subst", "g": "m", "forms": ["referenten", "referenter", "referentene"], "de": "Protokollführer(in)", "en": "minute-taker", "ex": ["Michael er referent på møtet i dag.", "Michael führt heute in der Sitzung Protokoll."] },
+        { "nb": "akseptere", "pos": "verb", "forms": ["aksepterer", "aksepterte", "akseptert"], "de": "akzeptieren", "en": "to accept", "ex": ["Kunden aksepterte tilbudet.", "Der Kunde hat das Angebot akzeptiert."] },
+        { "nb": "avvise", "pos": "verb", "forms": ["avviser", "avviste", "avvist"], "de": "ablehnen, zurückweisen", "en": "to reject", "ex": ["Styret avviste forslaget.", "Der Vorstand lehnte den Vorschlag ab."] },
+        { "nb": "godkjenne", "pos": "verb", "forms": ["godkjenner", "godkjente", "godkjent"], "de": "genehmigen, freigeben", "en": "to approve", "ex": ["Lederen må godkjenne reisen.", "Die Führungskraft muss die Reise genehmigen."] },
+        { "nb": "oppfølging", "pos": "subst", "g": "m", "forms": ["oppfølgingen", "oppfølginger", "oppfølgingene"], "de": "Nachverfolgung, Betreuung", "en": "follow-up", "ex": ["Oppfølgingen av kundene er viktig.", "Die Betreuung der Kunden ist wichtig."] },
+        { "nb": "konkret", "pos": "adj", "forms": ["konkret", "konkrete"], "de": "konkret", "en": "concrete, specific", "ex": ["Har du et konkret forslag?", "Hast du einen konkreten Vorschlag?"] }
+      ],
+      "sentences": [
+        { "nb": "Kan du utdype det litt?", "de": "Kannst du das etwas näher ausführen?" },
+        { "nb": "Kunne du sende referatet i dag?", "de": "Könntest du das Protokoll heute schicken?" },
+        { "nb": "Si gjerne fra hvis noe er uklart.", "de": "Sag ruhig Bescheid, wenn etwas unklar ist." },
+        { "nb": "Takk for gode innspill!", "de": "Danke für die guten Anregungen!" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Referat fra avdelingsmøte",
+    "nb": [
+      "Avdeling: Treasury. Dato: tirsdag 12. mars. Deltakere: Kari Nilsen (leder), Ole Berg, Sofie Haugland og Michael Weber. Forfall: Jonas Lie.",
+      "Sak 1: Likviditetsrapporten. Ole oppsummerte rapporten for februar. Likviditeten er god. Michael påpekte at to tall i tabellen var feil. Ole retter tallene før fredag.",
+      "Sak 2: Nytt rapporteringssystem. Sofie foreslo å utsette innføringen til etter sommeren, fordi teamet mangler ressurser i vår. Forslaget ble godkjent.",
+      "Sak 3: Eventuelt. Kari minnet alle om at fristen for å søke om sommerferie er 1. april.",
+      "Oppfølging: Ole retter tabellen (frist: fredag). Sofie lager en ny plan for prosjektet (frist: 1. mai).",
+      "Neste møte: tirsdag 26. mars klokka 9. Referent: Michael Weber."
+    ],
+    "de": [
+      "Abteilung: Treasury. Datum: Dienstag, 12. März. Teilnehmende: Kari Nilsen (Leitung), Ole Berg, Sofie Haugland und Michael Weber. Entschuldigt: Jonas Lie.",
+      "Punkt 1: Liquiditätsbericht. Ole fasste den Bericht für Februar zusammen. Die Liquidität ist gut. Michael wies darauf hin, dass zwei Zahlen in der Tabelle falsch waren. Ole korrigiert die Zahlen bis Freitag.",
+      "Punkt 2: Neues Berichtssystem. Sofie schlug vor, die Einführung auf nach dem Sommer zu verschieben, weil dem Team im Frühjahr Ressourcen fehlen. Der Vorschlag wurde angenommen.",
+      "Punkt 3: Verschiedenes. Kari erinnerte alle daran, dass die Frist für Sommerurlaubsanträge der 1. April ist.",
+      "Aufgaben: Ole korrigiert die Tabelle (Frist: Freitag). Sofie erstellt einen neuen Projektplan (Frist: 1. Mai).",
+      "Nächste Sitzung: Dienstag, 26. März, 9 Uhr. Protokoll: Michael Weber."
+    ],
+    "q": [
+      { "q": "Hva påpekte Michael?", "a": ["At to tall i tabellen var feil.", "At likviditeten var dårlig.", "At møtet var for langt."] },
+      { "q": "Hvorfor blir det nye systemet utsatt?", "a": ["Fordi teamet mangler ressurser.", "Fordi systemet er for dyrt.", "Fordi Kari er syk."] },
+      { "q": "Hvem skrev referatet?", "a": ["Michael Weber.", "Kari Nilsen.", "Jonas Lie."] }
+    ]
+  }
+}

@@ -59,7 +59,13 @@
       "id": "B1",
       "title": "Selbstständig",
       "desc": "Meinungen begründen, Behörden, Arbeitsleben, Bank & Finanzen – ca. 600 Wörter",
-      "lessons": []
+      "lessons": [
+        "b1/01-hva-mener-du.json",
+        "b1/02-arbeidsliv.json",
+        "b1/03-arbeidskontrakt.json",
+        "b1/04-moter.json",
+        "b1/05-skatt-og-nav.json"
+      ]
     },
     {
       "id": "B2",

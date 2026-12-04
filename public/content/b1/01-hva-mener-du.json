@@ -1,0 +1,119 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "nr": 1,
+  "title": "Hva mener du?",
+  "titleDe": "Meinungen begründen",
+  "intro": "Standpunkte vertreten, begründen, höflich widersprechen – und „soll angeblich“ mit „skal“.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Meinung, Begründung, Widerspruch",
+      "md": [
+        "| Absicht | Norwegisch |",
+        "|---|---|",
+        "| Meinung | [[Etter min mening …]] · [[Jeg er overbevist om at …]] |",
+        "| Vorsicht | [[Jeg er ikke helt sikker på om …]] · [[Det kommer an på …]] |",
+        "| Begründung | [[fordi]] · [[ettersom]] (formeller) · [[på grunn av]] + Nomen |",
+        "| Folge | [[derfor]] · [[dermed]] |",
+        "| Gegensatz | [[derimot]] · [[samtidig]] |",
+        "| Widerspruch | [[Jeg forstår hva du mener, men …]] · [[Det er jeg ikke helt enig i.]] |",
+        "- [[på grunn av]] steht mit einem Nomen, [[fordi]] mit einem Satz: [[på grunn av snøen]] – [[fordi det snødde]].",
+        "> [[Det er jeg ikke enig i.]] – das Objekt steht vorne zur Betonung, danach V2 und die Präposition am Ende. Sehr typisch im Gespräch!"
+      ]
+    },
+    {
+      "title": "Hörensagen: skal + Infinitiv",
+      "md": [
+        "Wie deutsch **sollen** im Sinne von „angeblich“:",
+        "- [[Han skal ha sagt opp jobben.]] – Er soll gekündigt haben.",
+        "- [[Det skal være billig der.]] – Dort soll es billig sein.",
+        "- Gleiche Bedeutung: [[visstnok]] – [[Det er visstnok billig der.]]",
+        "> Nicht verwechseln mit [[skal]] als Zukunft oder Plan: [[Jeg skal til Oslo.]]"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Standpunkte",
+      "words": [
+        { "nb": "argument", "pos": "subst", "g": "n", "forms": ["argumentet", "argumenter", "argumentene"], "de": "Argument", "en": "argument", "ex": ["Det er et sterkt argument.", "Das ist ein starkes Argument."] },
+        { "nb": "påstand", "pos": "subst", "g": "m", "forms": ["påstanden", "påstander", "påstandene"], "de": "Behauptung", "en": "claim", "ex": ["Påstanden stemmer ikke.", "Die Behauptung stimmt nicht."] },
+        { "nb": "synspunkt", "pos": "subst", "g": "n", "forms": ["synspunktet", "synspunkter", "synspunktene"], "de": "Standpunkt, Sichtweise", "en": "point of view", "ex": ["Jeg respekterer synspunktet ditt.", "Ich respektiere deinen Standpunkt."] },
+        { "nb": "standpunkt", "pos": "subst", "g": "n", "forms": ["standpunktet", "standpunkter", "standpunktene"], "de": "Standpunkt, Position", "en": "position, stance", "ex": ["Hva er ditt standpunkt?", "Was ist deine Position?"] },
+        { "nb": "holdning", "pos": "subst", "g": "m", "forms": ["holdningen", "holdninger", "holdningene"], "de": "Haltung, Einstellung", "en": "attitude", "ex": ["Hun har en positiv holdning til endringer.", "Sie hat eine positive Einstellung zu Veränderungen."] },
+        { "nb": "debatt", "pos": "subst", "g": "m", "forms": ["debatten", "debatter", "debattene"], "de": "Debatte", "en": "debate", "ex": ["Saken har skapt en stor debatt.", "Die Sache hat eine große Debatte ausgelöst."] },
+        { "nb": "diskutere", "pos": "verb", "forms": ["diskuterer", "diskuterte", "diskutert"], "de": "diskutieren", "en": "to discuss", "ex": ["Vi diskuterte saken i over en time.", "Wir haben die Sache über eine Stunde lang diskutiert."] },
+        { "nb": "begrunne", "pos": "verb", "forms": ["begrunner", "begrunnet", "begrunnet"], "de": "begründen", "en": "to justify", "ex": ["Kan du begrunne det?", "Kannst du das begründen?"] },
+        { "nb": "kritisk", "pos": "adj", "forms": ["kritisk", "kritiske"], "de": "kritisch", "en": "critical", "ex": ["Mange er kritiske til forslaget.", "Viele stehen dem Vorschlag kritisch gegenüber."] },
+        { "nb": "visstnok", "pos": "adv", "de": "angeblich, wie es heißt", "en": "reportedly", "ex": ["Det er visstnok billigere i Sverige.", "In Schweden ist es angeblich billiger."] }
+      ],
+      "sentences": [
+        { "nb": "Etter min mening er det for dyrt.", "de": "Meiner Meinung nach ist das zu teuer." },
+        { "nb": "Hva er ditt standpunkt?", "de": "Was ist deine Position?" },
+        { "nb": "Han skal ha sagt opp jobben.", "de": "Er soll seine Stelle gekündigt haben." }
+      ]
+    },
+    {
+      "title": "Gründe und Folgen",
+      "words": [
+        { "nb": "ettersom", "pos": "konj", "de": "da, weil (formeller)", "en": "since, as", "ex": ["Jeg tar bussen, ettersom bilen er på verksted.", "Ich nehme den Bus, da das Auto in der Werkstatt ist."] },
+        { "nb": "på grunn av", "pos": "uttr", "de": "wegen", "en": "because of", "ex": ["Toget var forsinket på grunn av snøen.", "Der Zug hatte wegen des Schnees Verspätung."] },
+        { "nb": "grunn", "pos": "subst", "g": "m", "forms": ["grunnen", "grunner", "grunnene"], "de": "Grund", "en": "reason", "ex": ["Hva er grunnen til det?", "Was ist der Grund dafür?"] },
+        { "nb": "årsak", "pos": "subst", "g": "m", "forms": ["årsaken", "årsaker", "årsakene"], "de": "Ursache", "en": "cause", "ex": ["Årsaken til ulykken er ukjent.", "Die Unfallursache ist unbekannt."] },
+        { "nb": "konsekvens", "pos": "subst", "g": "m", "forms": ["konsekvensen", "konsekvenser", "konsekvensene"], "de": "Konsequenz, Folge", "en": "consequence", "ex": ["Det kan få store konsekvenser.", "Das kann große Folgen haben."] },
+        { "nb": "fordel", "pos": "subst", "g": "m", "forms": ["fordelen", "fordeler", "fordelene"], "de": "Vorteil", "en": "advantage", "ex": ["Hva er fordelene og ulempene?", "Was sind die Vor- und Nachteile?"] },
+        { "nb": "ulempe", "pos": "subst", "g": "m", "forms": ["ulempen", "ulemper", "ulempene"], "de": "Nachteil", "en": "disadvantage", "ex": ["Den største ulempen er prisen.", "Der größte Nachteil ist der Preis."] },
+        { "nb": "derimot", "pos": "adv", "de": "dagegen, hingegen", "en": "on the other hand", "ex": ["Oslo er tørt. Bergen, derimot, er vått.", "Oslo ist trocken. Bergen dagegen ist nass."] },
+        { "nb": "dermed", "pos": "adv", "de": "somit, damit", "en": "thus", "ex": ["Renten steg, og dermed ble lånet dyrere.", "Der Zins stieg, und damit wurde der Kredit teurer."] },
+        { "nb": "samtidig", "pos": "adv", "de": "gleichzeitig; zugleich", "en": "at the same time", "ex": ["Det er dyrt, men samtidig veldig praktisk.", "Es ist teuer, aber zugleich sehr praktisch."] }
+      ],
+      "sentences": [
+        { "nb": "Toget var forsinket på grunn av snøen.", "de": "Der Zug hatte wegen des Schnees Verspätung." },
+        { "nb": "Hva er fordelene og ulempene?", "de": "Was sind die Vor- und Nachteile?" },
+        { "nb": "Renten steg, og dermed ble lånet dyrere.", "de": "Der Zins stieg, und damit wurde der Kredit teurer." }
+      ]
+    },
+    {
+      "title": "Diskutieren",
+      "words": [
+        { "nb": "overbevise", "pos": "verb", "forms": ["overbeviser", "overbeviste", "overbevist"], "de": "überzeugen", "en": "to convince", "note": "„Jeg er overbevist om at …“ = Ich bin überzeugt, dass …", "ex": ["Du har overbevist meg.", "Du hast mich überzeugt."] },
+        { "nb": "innvende", "pos": "verb", "forms": ["innvender", "innvendte", "innvendt"], "de": "einwenden", "en": "to object", "ex": ["Hun innvendte at det var for dyrt.", "Sie wandte ein, es sei zu teuer."] },
+        { "nb": "kompromiss", "pos": "subst", "g": "n", "forms": ["kompromisset", "kompromisser", "kompromissene"], "de": "Kompromiss", "en": "compromise", "ex": ["Vi må finne et kompromiss.", "Wir müssen einen Kompromiss finden."] },
+        { "nb": "enighet", "pos": "subst", "g": "m", "forms": ["enigheten", "-", "-"], "de": "Einigkeit, Einigung", "en": "agreement", "ex": ["Det er bred enighet om saken.", "In der Sache herrscht breite Einigkeit."] },
+        { "nb": "uenighet", "pos": "subst", "g": "m", "forms": ["uenigheten", "uenigheter", "uenighetene"], "de": "Uneinigkeit, Meinungsverschiedenheit", "en": "disagreement", "ex": ["Det er uenighet i styret.", "Im Vorstand gibt es Meinungsverschiedenheiten."] },
+        { "nb": "poeng", "pos": "subst", "g": "n", "forms": ["poenget", "poeng", "poengene"], "de": "Punkt, Pointe; Punkt (Sport)", "en": "point", "ex": ["Det er et godt poeng.", "Das ist ein guter Punkt."] },
+        { "nb": "tvile", "pos": "verb", "forms": ["tviler", "tvilte", "tvilt"], "de": "zweifeln", "en": "to doubt", "note": "„tvile på“ = an etwas zweifeln.", "ex": ["Jeg tviler på at det stemmer.", "Ich bezweifle, dass das stimmt."] },
+        { "nb": "sikker", "pos": "adj", "forms": ["sikkert", "sikre"], "de": "sicher", "en": "sure; safe", "ex": ["Er du sikker?", "Bist du sicher?"] },
+        { "nb": "usikker", "pos": "adj", "forms": ["usikkert", "usikre"], "de": "unsicher", "en": "unsure", "ex": ["Jeg er usikker på hva jeg skal velge.", "Ich bin unsicher, was ich wählen soll."] },
+        { "nb": "riktignok", "pos": "adv", "de": "zwar", "en": "admittedly", "note": "Meist mit „men“: riktignok …, men … = zwar …, aber …", "ex": ["Det er riktignok dyrt, men det er verdt det.", "Es ist zwar teuer, aber es lohnt sich."] }
+      ],
+      "sentences": [
+        { "nb": "Det er jeg ikke helt enig i.", "de": "Da bin ich nicht ganz einverstanden." },
+        { "nb": "Jeg forstår hva du mener, men jeg er uenig.", "de": "Ich verstehe, was du meinst, aber ich bin anderer Meinung." },
+        { "nb": "Jeg tviler på at det stemmer.", "de": "Ich bezweifle, dass das stimmt." },
+        { "nb": "Vi må finne et kompromiss.", "de": "Wir müssen einen Kompromiss finden." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Bilfritt sentrum?",
+    "nb": [
+      "Lokalavisa har spurt to bergensere om sentrum bør bli bilfritt. Spørsmålet har skapt en stor debatt i byen.",
+      "Ingrid (34), sykepleier: «Jeg er overbevist om at det er riktig. Lufta blir renere, og det blir tryggere for barna. Dessuten har vi bybanen og gode bussforbindelser, så de fleste trenger ikke bil i sentrum. I mange europeiske byer fungerer det utmerket.»",
+      "Per (58), butikkeier: «Jeg forstår argumentene, men jeg er ikke enig. Mange av kundene mine kommer fra Osterøy og Askøy. Hvis de ikke kan parkere, handler de heller på kjøpesentre utenfor byen. Det vil være en stor ulempe for små butikker som min.»",
+      "Kommunen skal visstnok ta en avgjørelse før sommeren. Begge er enige om én ting: Man må finne et kompromiss som tar hensyn til både miljøet og næringslivet."
+    ],
+    "de": [
+      "Die Lokalzeitung hat zwei Bergenser gefragt, ob das Zentrum autofrei werden soll. Die Frage hat in der Stadt eine große Debatte ausgelöst.",
+      "Ingrid (34), Krankenpflegerin: „Ich bin überzeugt, dass es richtig ist. Die Luft wird sauberer, und es wird sicherer für die Kinder. Außerdem haben wir die Stadtbahn und gute Busverbindungen, sodass die meisten im Zentrum kein Auto brauchen. In vielen europäischen Städten funktioniert das hervorragend.“",
+      "Per (58), Ladenbesitzer: „Ich verstehe die Argumente, aber ich bin nicht einverstanden. Viele meiner Kunden kommen von Osterøy und Askøy. Wenn sie nicht parken können, kaufen sie lieber in Einkaufszentren außerhalb der Stadt ein. Das wäre ein großer Nachteil für kleine Läden wie meinen.“",
+      "Die Gemeinde soll angeblich vor dem Sommer entscheiden. In einem sind sich beide einig: Man muss einen Kompromiss finden, der sowohl die Umwelt als auch die Wirtschaft berücksichtigt."
+    ],
+    "q": [
+      { "q": "Hvorfor er Ingrid for et bilfritt sentrum?", "a": ["Lufta blir renere, og det blir tryggere.", "Hun har ikke bil selv.", "Hun jobber i sentrum."] },
+      { "q": "Hva er Per redd for?", "a": ["At kundene handler utenfor byen.", "At bussene blir dyrere.", "At lufta blir dårligere."] },
+      { "q": "Hva er Ingrid og Per enige om?", "a": ["At man må finne et kompromiss.", "At sentrum bør bli bilfritt.", "At bybanen er for dyr."] }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "nr": 3,
+  "title": "Arbeidsavtale og rettigheter",
+  "titleDe": "Arbeitsvertrag und Rechte",
+  "intro": "Was im Vertrag steht, was dir zusteht – und warum Amtsnorwegisch so viele Substantive hat.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Nominalstil in Verträgen und Behördenbriefen",
+      "md": [
+        "Wie im deutschen Amtsdeutsch werden in formellen Texten Verben gern zu Substantiven:",
+        "| Alltag | formell | Deutsch |",
+        "|---|---|---|",
+        "| [[Hvis du blir syk …]] | [[Ved sykdom …]] | bei Krankheit |",
+        "| [[Når du slutter …]] | [[Ved oppsigelse …]] | bei Kündigung |",
+        "| [[som det står i avtalen]] | [[i henhold til avtalen]] | gemäß dem Vertrag |",
+        "| [[fordi vi flytter]] | [[i forbindelse med flyttingen]] | im Zusammenhang mit dem Umzug |",
+        "- Typisch ist auch das s-Passiv: [[Arbeidstakeren ansettes som rådgiver.]] – Der Arbeitnehmer wird als Berater eingestellt.",
+        "> Selbst schreibst du besser einfach – aber lesen musst du diesen Stil können."
+      ]
+    },
+    {
+      "title": "Deine Rechte im Arbeitsleben",
+      "md": [
+        "- **Probezeit** ([[prøvetid]]): höchstens sechs Monate. Kündigungsfrist darin: 14 Tage, wenn nichts anderes vereinbart ist.",
+        "- **Kündigungsfrist** ([[oppsigelsestid]]): gesetzlich mindestens ein Monat, in Verträgen oft drei Monate.",
+        "- **Urlaubsgeld** ([[feriepenger]]): Statt des normalen Lohns gibt es im Urlaubsjahr 10,2 % des Bruttolohns aus dem Vorjahr, bei fünf Wochen Urlaub per Tarifvertrag 12 %. Ausgezahlt meist im Juni.",
+        "- **Krankheit:** Ein paar Tage darfst du dich selbst krankmelden ([[egenmelding]], meist bis zu drei Tage). Die ersten 16 Tage zahlt der Arbeitgeber, danach NAV ([[sykepenger]]).",
+        "- **Gewerkschaft** ([[fagforening]]): In Norwegen ist etwa jeder zweite Beschäftigte Mitglied. Für Banken ist das [[Finansforbundet]].",
+        "> Genaue Regeln: arbeidstilsynet.no und nav.no. Zahlen ändern sich – im Zweifel dort nachsehen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Der Vertrag",
+      "words": [
+        { "nb": "arbeidsavtale", "pos": "subst", "g": "m", "forms": ["arbeidsavtalen", "arbeidsavtaler", "arbeidsavtalene"], "de": "Arbeitsvertrag", "en": "employment contract", "ex": ["Alle ansatte skal ha en skriftlig arbeidsavtale.", "Alle Angestellten müssen einen schriftlichen Arbeitsvertrag haben."] },
+        { "nb": "ansettelse", "pos": "subst", "g": "m", "forms": ["ansettelsen", "ansettelser", "ansettelsene"], "de": "Anstellung, Einstellung", "en": "employment, hiring", "ex": ["Ansettelsen gjelder fra 1. mars.", "Die Anstellung gilt ab dem 1. März."] },
+        { "nb": "stillingsprosent", "pos": "subst", "g": "m", "forms": ["stillingsprosenten", "stillingsprosenter", "stillingsprosentene"], "de": "Stellenumfang (in Prozent)", "en": "percentage of full-time", "ex": ["Hvilken stillingsprosent har du? – 80 prosent.", "Wie viel Prozent arbeitest du? – 80 Prozent."] },
+        { "nb": "oppsigelsestid", "pos": "subst", "g": "m", "forms": ["oppsigelsestiden", "oppsigelsestider", "oppsigelsestidene"], "de": "Kündigungsfrist", "en": "notice period", "ex": ["Oppsigelsestiden er tre måneder.", "Die Kündigungsfrist beträgt drei Monate."] },
+        { "nb": "lønnsslipp", "pos": "subst", "g": "m", "forms": ["lønnsslippen", "lønnsslipper", "lønnsslippene"], "de": "Gehaltsabrechnung", "en": "payslip", "ex": ["Sjekk lønnsslippen hver måned.", "Prüf jeden Monat deine Gehaltsabrechnung."] },
+        { "nb": "årslønn", "pos": "subst", "g": "m", "forms": ["årslønnen", "årslønner", "årslønnene"], "de": "Jahresgehalt", "en": "annual salary", "ex": ["Årslønnen er 650 000 kroner.", "Das Jahresgehalt beträgt 650 000 Kronen."] },
+        { "nb": "timelønn", "pos": "subst", "g": "m", "forms": ["timelønnen", "timelønner", "timelønnene"], "de": "Stundenlohn", "en": "hourly wage", "ex": ["Timelønnen er 230 kroner.", "Der Stundenlohn beträgt 230 Kronen."] },
+        { "nb": "tariffavtale", "pos": "subst", "g": "m", "forms": ["tariffavtalen", "tariffavtaler", "tariffavtalene"], "de": "Tarifvertrag", "en": "collective agreement", "ex": ["Banken har en tariffavtale med Finansforbundet.", "Die Bank hat einen Tarifvertrag mit dem Finanzverband."] },
+        { "nb": "vilkår", "pos": "subst", "g": "n", "forms": ["vilkåret", "vilkår", "vilkårene"], "de": "Bedingung, Kondition", "en": "condition, term", "ex": ["Vilkårene står i kontrakten.", "Die Bedingungen stehen im Vertrag."] },
+        { "nb": "underskrive", "pos": "verb", "forms": ["underskriver", "underskrev", "underskrevet"], "de": "unterschreiben", "en": "to sign", "ex": ["Du må underskrive kontrakten før du begynner.", "Du musst den Vertrag unterschreiben, bevor du anfängst."] }
+      ],
+      "sentences": [
+        { "nb": "Prøvetiden er seks måneder.", "de": "Die Probezeit beträgt sechs Monate." },
+        { "nb": "Oppsigelsestiden er tre måneder.", "de": "Die Kündigungsfrist beträgt drei Monate." },
+        { "nb": "Du må underskrive kontrakten før du begynner.", "de": "Du musst den Vertrag unterschreiben, bevor du anfängst." }
+      ]
+    },
+    {
+      "title": "Rechte",
+      "words": [
+        { "nb": "feriepenger", "pos": "subst", "plOnly": true, "forms": ["-", "feriepenger", "feriepengene"], "de": "Urlaubsgeld", "en": "holiday pay", "note": "Ersetzt in Norwegen den Lohn im Urlaub.", "ex": ["Feriepengene kommer i juni.", "Das Urlaubsgeld kommt im Juni."] },
+        { "nb": "sykepenger", "pos": "subst", "plOnly": true, "forms": ["-", "sykepenger", "sykepengene"], "de": "Krankengeld, Lohnfortzahlung", "en": "sick pay", "ex": ["Fra dag 17 betaler NAV sykepenger.", "Ab Tag 17 zahlt NAV das Krankengeld."] },
+        { "nb": "egenmelding", "pos": "subst", "g": "m", "forms": ["egenmeldingen", "egenmeldinger", "egenmeldingene"], "de": "Krankmeldung ohne Arzt", "en": "self-certified sick leave", "ex": ["Jeg var syk i to dager og leverte egenmelding.", "Ich war zwei Tage krank und habe mich selbst krankgemeldet."] },
+        { "nb": "fagforening", "pos": "subst", "g": "m", "forms": ["fagforeningen", "fagforeninger", "fagforeningene"], "de": "Gewerkschaft", "en": "trade union", "ex": ["Er du medlem av en fagforening?", "Bist du Mitglied einer Gewerkschaft?"] },
+        { "nb": "permisjon", "pos": "subst", "g": "m", "forms": ["permisjonen", "permisjoner", "permisjonene"], "de": "Freistellung, Elternzeit", "en": "leave (of absence)", "ex": ["Han har permisjon i ti uker.", "Er ist zehn Wochen freigestellt."] },
+        { "nb": "pensjon", "pos": "subst", "g": "m", "forms": ["pensjonen", "pensjoner", "pensjonene"], "de": "Rente, Pension", "en": "pension", "ex": ["Hvor mye får jeg i pensjon?", "Wie viel Rente bekomme ich?"] },
+        { "nb": "tjenestepensjon", "pos": "subst", "g": "m", "forms": ["tjenestepensjonen", "tjenestepensjoner", "tjenestepensjonene"], "de": "Betriebsrente", "en": "occupational pension", "ex": ["Banken betaler sju prosent av lønnen til tjenestepensjon.", "Die Bank zahlt sieben Prozent des Lohns in die Betriebsrente."] },
+        { "nb": "verneombud", "pos": "subst", "g": "n", "forms": ["verneombudet", "verneombud", "verneombudene"], "de": "Sicherheits- und Arbeitsschutzbeauftragte(r)", "en": "safety representative", "ex": ["Snakk med verneombudet hvis arbeidsmiljøet er dårlig.", "Sprich mit dem Arbeitsschutzbeauftragten, wenn das Arbeitsklima schlecht ist."] },
+        { "nb": "streik", "pos": "subst", "g": "m", "forms": ["streiken", "streiker", "streikene"], "de": "Streik", "en": "strike", "ex": ["Det er streik i barnehagene.", "In den Kindergärten wird gestreikt."] },
+        { "nb": "krav", "pos": "subst", "g": "n", "forms": ["kravet", "krav", "kravene"], "de": "Forderung, Anforderung", "en": "demand, requirement", "ex": ["Fagforeningen har krav om høyere lønn.", "Die Gewerkschaft fordert höhere Löhne."] }
+      ],
+      "sentences": [
+        { "nb": "Feriepengene kommer i juni.", "de": "Das Urlaubsgeld kommt im Juni." },
+        { "nb": "Er du medlem av en fagforening?", "de": "Bist du Mitglied einer Gewerkschaft?" },
+        { "nb": "Jeg var syk i to dager og leverte egenmelding.", "de": "Ich war zwei Tage krank und habe mich selbst krankgemeldet." }
+      ]
+    },
+    {
+      "title": "Amtssprache",
+      "words": [
+        { "nb": "i henhold til", "pos": "uttr", "de": "gemäß, laut", "en": "according to", "ex": ["I henhold til kontrakten er oppsigelsestiden tre måneder.", "Laut Vertrag beträgt die Kündigungsfrist drei Monate."] },
+        { "nb": "i forbindelse med", "pos": "uttr", "de": "im Zusammenhang mit, anlässlich", "en": "in connection with", "ex": ["Jeg tok fri i forbindelse med flyttingen.", "Ich habe mir wegen des Umzugs freigenommen."] },
+        { "nb": "gjelde", "pos": "verb", "forms": ["gjelder", "gjaldt", "gjeldt"], "de": "gelten; betreffen", "en": "to apply, be valid; concern", "ex": ["Avtalen gjelder fra 1. januar.", "Der Vertrag gilt ab dem 1. Januar."] },
+        { "nb": "innebære", "pos": "verb", "forms": ["innebærer", "innebar", "innebåret"], "de": "bedeuten, mit sich bringen", "en": "to involve, imply", "ex": ["Hva innebærer jobben?", "Was gehört zu der Stelle?"] },
+        { "nb": "forplikte seg", "pos": "verb", "forms": ["forplikter seg", "forpliktet seg", "forpliktet seg"], "de": "sich verpflichten", "en": "to commit oneself", "ex": ["Firmaet forplikter seg til å betale kurset.", "Die Firma verpflichtet sich, den Kurs zu bezahlen."] },
+        { "nb": "behov", "pos": "subst", "g": "n", "forms": ["behovet", "behov", "behovene"], "de": "Bedarf, Bedürfnis", "en": "need", "ex": ["Vi har behov for flere medarbeidere.", "Wir brauchen mehr Mitarbeiter."] },
+        { "nb": "dersom", "pos": "konj", "de": "falls, sofern", "en": "if, provided", "note": "Formeller als „hvis“.", "ex": ["Dersom du blir syk, må du gi beskjed.", "Falls du krank wirst, musst du Bescheid geben."] },
+        { "nb": "gyldig", "pos": "adj", "forms": ["gyldig", "gyldige"], "de": "gültig", "en": "valid", "ex": ["Passet ditt er ikke gyldig lenger.", "Dein Pass ist nicht mehr gültig."] },
+        { "nb": "endring", "pos": "subst", "g": "m", "forms": ["endringen", "endringer", "endringene"], "de": "Änderung", "en": "change", "ex": ["Endringer i avtalen må være skriftlige.", "Änderungen am Vertrag müssen schriftlich sein."] },
+        { "nb": "skriftlig", "pos": "adj", "forms": ["skriftlig", "skriftlige"], "de": "schriftlich", "en": "written, in writing", "ex": ["Du får svaret skriftlig.", "Du bekommst die Antwort schriftlich."] }
+      ],
+      "sentences": [
+        { "nb": "Avtalen gjelder fra 1. januar.", "de": "Der Vertrag gilt ab dem 1. Januar." },
+        { "nb": "Dersom du blir syk, må du gi beskjed.", "de": "Falls du krank wirst, musst du Bescheid geben." },
+        { "nb": "Endringer i avtalen må være skriftlige.", "de": "Änderungen am Vertrag müssen schriftlich sein." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Arbeidsavtale (utdrag)",
+    "nb": [
+      "Arbeidsgiver: Fjellvik Sparebank (fiktiv bank). Arbeidstaker: Michael Weber.",
+      "1. Stilling. Arbeidstakeren ansettes som rådgiver i avdelingen for treasury. Stillingsprosenten er 100. Ansettelsen gjelder fra 1. mars.",
+      "2. Prøvetid og oppsigelse. Det gjelder en prøvetid på seks måneder. I prøvetiden er oppsigelsestiden 14 dager, deretter tre måneder.",
+      "3. Lønn og arbeidstid. Årslønnen er 680 000 kroner. Den ordinære arbeidstiden er 37,5 timer per uke. Overtid kompenseres i henhold til tariffavtalen.",
+      "4. Ferie og pensjon. Arbeidstakeren har rett til fem ukers ferie. Feriepengene er 12 prosent. Banken betaler tjenestepensjon i henhold til gjeldende ordning.",
+      "5. Sykdom. Ved sykdom må arbeidstakeren gi beskjed til nærmeste leder samme dag.",
+      "6. Endringer i avtalen må være skriftlige og underskrives av begge parter."
+    ],
+    "de": [
+      "Arbeitgeber: Fjellvik Sparebank (erfundene Bank). Arbeitnehmer: Michael Weber.",
+      "1. Stelle. Der Arbeitnehmer wird als Berater in der Treasury-Abteilung eingestellt. Der Stellenumfang beträgt 100 %. Die Anstellung gilt ab dem 1. März.",
+      "2. Probezeit und Kündigung. Es gilt eine Probezeit von sechs Monaten. In der Probezeit beträgt die Kündigungsfrist 14 Tage, danach drei Monate.",
+      "3. Lohn und Arbeitszeit. Das Jahresgehalt beträgt 680 000 Kronen. Die reguläre Arbeitszeit beträgt 37,5 Stunden pro Woche. Überstunden werden gemäß Tarifvertrag vergütet.",
+      "4. Urlaub und Rente. Der Arbeitnehmer hat Anspruch auf fünf Wochen Urlaub. Das Urlaubsgeld beträgt 12 %. Die Bank zahlt eine Betriebsrente nach der jeweils geltenden Regelung.",
+      "5. Krankheit. Bei Krankheit muss der Arbeitnehmer noch am selben Tag der direkten Führungskraft Bescheid geben.",
+      "6. Änderungen des Vertrags müssen schriftlich erfolgen und von beiden Parteien unterschrieben werden."
+    ],
+    "q": [
+      { "q": "Hvor lang er prøvetiden?", "a": ["Seks måneder.", "Tre måneder.", "Fjorten dager."] },
+      { "q": "Hvor mye får Michael i feriepenger?", "a": ["12 prosent.", "10,2 prosent.", "Fem uker."] },
+      { "q": "Hva må Michael gjøre ved sykdom?", "a": ["Gi beskjed til lederen samme dag.", "Ringe NAV.", "Sende en ny arbeidsavtale."] }
+    ]
+  }
+}
