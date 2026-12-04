@@ -56,9 +56,28 @@ export interface GrammarRaw {
   md: string[];
 }
 
+/** Lesetext mit Verständnisfragen (ab A2) */
+export interface TextRaw {
+  title: string;
+  /** Absätze auf Norwegisch */
+  nb: string[];
+  /** Übersetzung, Absatz für Absatz */
+  de: string[];
+  /** Fragen: a[0] ist die richtige Antwort */
+  q: { q: string; a: string[] }[];
+}
+
 export interface LessonRaw {
   id: string;
+  /** Niveau (bei Modulen: empfohlenes Niveau) */
   level: Level;
+  /** gehört zu einem Zusatzmodul statt zum Hauptpfad */
+  module?: string;
+  /** Dialekt/Nynorsk: keine Sprachausgabe (Henrik spricht Bokmål), nur Erkennen statt Schreiben */
+  dialect?: boolean;
+  /** Schriftnorm für den ordbokene-Abgleich: bm (Standard) oder nn */
+  norm?: 'bm' | 'nn';
+  text?: TextRaw;
   nr: number;
   title: string;
   titleDe: string;
@@ -76,9 +95,19 @@ export interface ManifestLevel {
   lessons: string[];
 }
 
+export interface ManifestModule {
+  id: string;
+  title: string;
+  desc?: string;
+  /** empfohlen ab */
+  from?: Level;
+  lessons: string[];
+}
+
 export interface Manifest {
   version: number;
   levels: ManifestLevel[];
+  modules?: ManifestModule[];
 }
 
 // ---------- normalisierte Inhalte (in der App) ----------
@@ -90,6 +119,8 @@ export interface Word extends WordRaw {
   lesson: string;
   unit: string;
   level: Level;
+  module?: string;
+  dialect?: boolean;
 }
 
 export interface Sentence extends SentenceRaw {
@@ -99,6 +130,8 @@ export interface Sentence extends SentenceRaw {
   lesson: string;
   unit: string;
   level: Level;
+  module?: string;
+  dialect?: boolean;
 }
 
 export type Item = Word | Sentence;
@@ -111,6 +144,9 @@ export interface Unit {
   words: Word[];
   sentences: Sentence[];
   showGrammar: boolean;
+  /** letzte Einheit der Lektion (dort kommt der Lesetext) */
+  last: boolean;
+  dialect?: boolean;
 }
 
 export interface Lesson {
@@ -122,6 +158,9 @@ export interface Lesson {
   intro?: string;
   grammar: GrammarRaw[];
   units: Unit[];
+  module?: string;
+  dialect?: boolean;
+  text?: TextRaw;
 }
 
 // ---------- Lernstand ----------

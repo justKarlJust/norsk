@@ -1,5 +1,6 @@
 // Mini-Markdown für Grammatik-Erklärungen:
-// ## Überschrift, - Liste, | Tabelle |, > Tipp, **fett**, *kursiv*, [[norwegisch]] (antippbar)
+// ## Überschrift, - Liste, | Tabelle |, > Tipp, **fett**, *kursiv*, [[norwegisch]] (antippbar),
+// {{dialekt}} (antippbar, ohne Vorlesen)
 
 import { esc, h } from './dom';
 import { nbText } from './nbtext';
@@ -7,14 +8,19 @@ import { nbText } from './nbtext';
 function inline(s: string): string {
   return esc(s)
     .replace(/\[\[(.+?)\]\]/g, (_, t) => `<span data-nb="${t}"></span>`)
+    .replace(/\{\{(.+?)\}\}/g, (_, t) => `<span data-dia="${t}"></span>`)
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/\*(.+?)\*/g, '<i>$1</i>');
 }
 
+const unesc = (t: string) => t.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+
 function hydrate(el: HTMLElement): HTMLElement {
   el.querySelectorAll<HTMLElement>('span[data-nb]').forEach((sp) => {
-    const t = sp.dataset.nb!.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
-    sp.replaceWith(nbText(t, { cls: 'nb-inline' }));
+    sp.replaceWith(nbText(unesc(sp.dataset.nb!), { cls: 'nb-inline', dialect: false }));
+  });
+  el.querySelectorAll<HTMLElement>('span[data-dia]').forEach((sp) => {
+    sp.replaceWith(nbText(unesc(sp.dataset.dia!), { cls: 'nb-inline', dialect: true }));
   });
   return el;
 }

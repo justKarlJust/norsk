@@ -33,12 +33,13 @@ async function cached(name, url) {
   }
 }
 
-async function paradigms(lemma) {
-  const search = await cached(`s-${lemma}`, `https://ord.uib.no/api/articles?w=${encodeURIComponent(lemma)}&dict=bm&scope=e`);
-  const ids = search?.articles?.bm ?? [];
+async function paradigms(lemma, dict = 'bm') {
+  const pre = dict === 'bm' ? '' : `${dict}-`;
+  const search = await cached(`s-${pre}${lemma}`, `https://ord.uib.no/api/articles?w=${encodeURIComponent(lemma)}&dict=${dict}&scope=e`);
+  const ids = search?.articles?.[dict] ?? [];
   const out = [];
   for (const id of ids) {
-    const a = await cached(`a-${id}`, `https://ord.uib.no/bm/article/${id}.json`);
+    const a = await cached(`a-${pre}${id}`, `https://ord.uib.no/${dict}/article/${id}.json`);
     for (const l of a.lemmas ?? []) {
       if (l.lemma !== lemma) continue;
       for (const p of l.paradigm_info ?? []) {
@@ -73,10 +74,18 @@ function report(at, w, msg) {
 }
 
 const manifest = JSON.parse(readFileSync(join(contentRoot, 'index.json'), 'utf8'));
-for (const lv of manifest.levels) {
-  for (const file of lv.lessons) {
+const allFiles = [...manifest.levels.flatMap((l) => l.lessons), ...(manifest.modules ?? []).flatMap((m) => m.lessons)];
+const skipped = [];
+{
+  for (const file of allFiles) {
     const L = JSON.parse(readFileSync(join(contentRoot, file), 'utf8'));
     if (only && !L.id.toLowerCase().includes(only)) continue;
+    // Dialekt ohne Schriftnorm lässt sich nicht gegen ein Wörterbuch prüfen; Nynorsk gegen Nynorskordboka
+    if (L.dialect && L.norm !== 'nn') {
+      skipped.push(L.id);
+      continue;
+    }
+    const dict = L.norm === 'nn' ? 'nn' : 'bm';
     for (const u of L.units) {
       for (const w of u.words) {
         if (!['subst', 'verb', 'adj'].includes(w.pos)) continue;
@@ -85,7 +94,7 @@ for (const lv of manifest.levels) {
         const at = L.id;
         let ps;
         try {
-          ps = await paradigms(lemma);
+          ps = await paradigms(lemma, dict);
         } catch (e) {
           report(at, w, `Abfrage fehlgeschlagen: ${e.message}`);
           continue;
@@ -158,6 +167,7 @@ function evaluate(w, ps) {
 }
 
 console.log(`${checked} Wörter mit ordbokene.no abgeglichen.`);
+if (skipped.length) console.log(`Dialektlektionen ohne Schriftnorm (nicht automatisch prüfbar, Quellen in der Lektion): ${skipped.join(', ')}`);
 if (notFound.length) console.log(`\nNicht (in dieser Wortart) gefunden – manuell prüfen:\n  ${notFound.join('\n  ')}`);
 if (problems.length) {
   console.log(`\nAbweichungen (${problems.length}):\n  ${problems.join('\n  ')}`);

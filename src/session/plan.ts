@@ -25,6 +25,12 @@ function weightedPick(opts: Weighted[]): ExType {
 
 export function exerciseForWord(w: Word, card: StoredCard | undefined, audio: boolean): ExType {
   const S = stability(card);
+  // Dialekt: nur erkennen und aktiv erinnern, nicht schreiben (Schreibweise ist nicht genormt)
+  if (w.dialect) {
+    return S < 3
+      ? weightedPick([['mc-nb-de', 3], ['mc-de-nb', 2], ['flash-nb-de', 1]])
+      : weightedPick([['flash-de-nb', 2], ['mc-de-nb', 2], ['flash-nb-de', 1]]);
+  }
   const noun = w.pos === 'subst' && !!w.g && !w.plOnly;
   const gap = !!findFormInSentence(w, w.ex[0]);
   if (S < 3) {
@@ -54,8 +60,9 @@ export function exerciseForWord(w: Word, card: StoredCard | undefined, audio: bo
   ]);
 }
 
-export function exerciseForSentence(_s: Sentence, card: StoredCard | undefined, audio: boolean): { type: ExType; hard: boolean } {
+export function exerciseForSentence(s: Sentence, card: StoredCard | undefined, audio: boolean): { type: ExType; hard: boolean } {
   const S = stability(card);
+  if (s.dialect) return { type: weightedPick([['mc-s', 2], ['bricks', 3]]), hard: S >= 5 };
   if (S < 3) return { type: weightedPick([['mc-s', 3], ['listen-mc-s', 2, audio], ['bricks', 3]]), hard: false };
   if (S < 10)
     return {
@@ -66,15 +73,17 @@ export function exerciseForSentence(_s: Sentence, card: StoredCard | undefined, 
 }
 
 function reviewTask(item: Item, card: StoredCard | undefined, audio: boolean, rate: boolean): Task[] {
-  if (item.kind === 'w') return [{ type: exerciseForWord(item, card, audio), item, rate }];
-  const { type, hard } = exerciseForSentence(item, card, audio);
+  const a = audio && !item.dialect;
+  if (item.kind === 'w') return [{ type: exerciseForWord(item, card, a), item, rate }];
+  const { type, hard } = exerciseForSentence(item, card, a);
   const out: Task[] = [{ type, item, rate, hard }];
-  if (audio && Math.random() < 0.2) out.push({ type: 'shadow', item, rate: false });
+  if (a && Math.random() < 0.2) out.push({ type: 'shadow', item, rate: false });
   return out;
 }
 
 /** Ablauf für eine neue Einheit */
 export function planUnit(unit: Unit, audio: boolean): Task[] {
+  if (unit.dialect) return planDialectUnit(unit);
   const t: Task[] = [];
   if (unit.showGrammar) t.push({ type: 'grammar', lessonId: unit.lesson, rate: false });
   const words = unit.words;
@@ -101,8 +110,31 @@ export function planUnit(unit: Unit, audio: boolean): Task[] {
     for (const s of rest.slice(0, 1)) t.push({ type: 'shadow', item: s, rate: false });
     if (!rest.length) t.push({ type: 'shadow', item: d, rate: false });
   }
-  // Sätze ohne eigene Einheit-Sätze: Beispielsätze bleiben über die Wortkarten präsent
+  // Lesetext am Ende der letzten Einheit einer Lektion
+  if (unit.last && C.lessonById.get(unit.lesson)?.text) t.push({ type: 'read', lessonId: unit.lesson, rate: false });
   return t;
+}
+
+/** Dialekt-Einheit: erkennen (MC), aktiv erinnern (Karteikarte), Sätze verstehen und bauen */
+function planDialectUnit(unit: Unit): Task[] {
+  const t: Task[] = [];
+  if (unit.showGrammar) t.push({ type: 'grammar', lessonId: unit.lesson, rate: false });
+  const words = unit.words;
+  for (let i = 0; i < words.length; i += 3) {
+    const batch = words.slice(i, i + 3);
+    for (const w of batch) t.push({ type: 'intro', item: w, rate: false });
+    for (const w of shuffle(batch)) t.push({ type: 'mc-nb-de', item: w, rate: false });
+  }
+  for (const w of shuffle(words)) t.push({ type: 'mc-de-nb', item: w, rate: true });
+  for (const w of sample(words, 3)) t.push({ type: 'flash-de-nb', item: w, rate: false });
+  for (const s of unit.sentences) t.push({ type: 'mc-s', item: s, rate: false });
+  for (const s of shuffle(unit.sentences)) t.push({ type: 'bricks', item: s, rate: true });
+  return t;
+}
+
+/** nur der Lesetext einer Lektion */
+export function planReading(lessonId: string): Task[] {
+  return C.lessonById.get(lessonId)?.text ? [{ type: 'read', lessonId, rate: false }] : [];
 }
 
 export function dueCards(): StoredCard[] {

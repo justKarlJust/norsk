@@ -23,6 +23,8 @@ export const tts = {
   how: '' as string,
   preferredURI: null as string | null,
   rate: 0.9,
+  /** Dialekt-/Nynorsk-Inhalte: nicht vorlesen (die Stimme spricht Bokmål) */
+  muted: false,
   listeners: new Set<() => void>()
 };
 
@@ -116,7 +118,7 @@ let current: SpeechSynthesisUtterance | null = null;
 
 /** Text vorlesen; resolved, wenn fertig (oder nach Timeout) */
 export async function speak(text: string, opts: { slow?: boolean; rate?: number } = {}): Promise<void> {
-  if (!synth || !text.trim()) return;
+  if (!synth || !text.trim() || tts.muted) return;
   if (synth.speaking || synth.pending) {
     synth.cancel();
     await sleep(60); // Safari verschluckt sonst die nächste Ausgabe

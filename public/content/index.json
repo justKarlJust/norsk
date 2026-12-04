@@ -31,19 +31,28 @@
     {
       "id": "A2",
       "title": "Grundlagen",
-      "desc": "Alltag sicher meistern, ab hier auch Bergensk",
+      "desc": "Vergangenheit erzählen, Pläne, Wohnen und Arbeiten in Norwegen, erste Lesetexte – ca. 500 Wörter",
       "lessons": []
     },
     {
       "id": "B1",
       "title": "Selbstständig",
-      "desc": "inkl. Fachwortschatz Bank & Finanzen",
+      "desc": "Meinungen begründen, Behörden, Arbeitsleben, Bank & Finanzen – ca. 600 Wörter",
       "lessons": []
     },
     {
       "id": "B2",
       "title": "Beruf",
-      "desc": "Arbeiten auf Norwegisch, Fixed Income & Treasury",
+      "desc": "Fixed Income & Treasury, Gesellschaft, formelle Sprache – ca. 600 Wörter",
+      "lessons": []
+    }
+  ],
+  "modules": [
+    {
+      "id": "bergensk",
+      "title": "Bergensk & Vestland",
+      "desc": "Bergen-Dialekt, Strilamål und Nynorsk im Alltag – verstehen, nicht nachsprechen",
+      "from": "A2",
       "lessons": []
     }
   ]

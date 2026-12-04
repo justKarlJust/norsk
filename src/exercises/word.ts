@@ -23,17 +23,18 @@ import { actions, bigPlay, choices, feedback, gradeFor, okFor, prompt, warnCheck
 const W = (t: Task) => t.item as Word;
 
 function wordCard(w: Word, opts: { showDe?: boolean } = {}): HTMLElement {
+  const dialect = !!w.dialect;
   return h(
     'div',
     { class: 'word-card' },
     h('div', { class: 'word-pos' }, POS_LABEL[w.pos], w.g && !w.plOnly ? ` · ${w.g === 'm' ? 'maskulin' : w.g === 'f' ? 'feminin' : 'neutrum'}` : ''),
-    h('div', { class: 'word-main' }, nbText(lemmaDisplay(w), { cls: 'word-big' }), speakButtons(lemmaDisplay(w))),
-    w.forms?.length ? h('div', { class: 'word-forms' }, nbText(formsLine(w))) : null,
+    h('div', { class: 'word-main' }, nbText(lemmaDisplay(w), { cls: 'word-big', dialect }), speakButtons(lemmaDisplay(w), { dialect })),
+    w.forms?.length ? h('div', { class: 'word-forms' }, nbText(formsLine(w), { dialect })) : null,
     femNote(w) ? h('div', { class: 'word-fem' }, femNote(w)) : null,
     opts.showDe !== false
       ? h('div', { class: 'word-de' }, w.de, w.en ? h('span', { class: 'word-en' }, ` · engl. ${w.en}`) : null)
       : null,
-    h('div', { class: 'word-ex' }, nbLine(w.ex[0]), h('div', { class: 'de-small' }, w.ex[1])),
+    h('div', { class: 'word-ex' }, nbLine(w.ex[0], { dialect }), h('div', { class: 'de-small' }, w.ex[1])),
     w.note ? h('div', { class: 'tip' }, w.note) : null,
     warnCheck(w.check)
   );

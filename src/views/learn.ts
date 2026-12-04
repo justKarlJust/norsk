@@ -2,7 +2,7 @@ import { h, svg } from '../ui/dom';
 import { I } from '../ui/icons';
 import { card, pageHead, ring } from '../ui/widgets';
 import { runSession, type SessionSummary } from '../session/engine';
-import { dueCards, planPractice, planReview, planUnit } from '../session/plan';
+import { dueCards, planPractice, planReading, planReview, planUnit } from '../session/plan';
 import { C } from '../core/content';
 import { putUnit, store } from '../core/db';
 import { streak, today } from '../core/stats';
@@ -89,6 +89,20 @@ export async function reviewSessionView(root: HTMLElement): Promise<void> {
     return;
   }
   summaryView(root, sum, sum.aborted ? 'Pause – gut gemacht!' : 'Wiederholung geschafft!', followUps());
+}
+
+export async function readingSessionView(root: HTMLElement, lessonId: string): Promise<void> {
+  const tasks = planReading(lessonId);
+  if (!tasks.length) {
+    location.hash = `#/lektion/${lessonId}`;
+    return;
+  }
+  const sum = await runSession(root, tasks, { title: 'Lesetext', mode: 'practice' });
+  if (sum.aborted) {
+    location.hash = `#/lektion/${lessonId}`;
+    return;
+  }
+  summaryView(root, sum, 'Text gelesen!', [link('Zur Lektion', `#/lektion/${lessonId}`, 'secondary'), ...followUps()]);
 }
 
 export async function practiceSessionView(root: HTMLElement, lessonId: string): Promise<void> {

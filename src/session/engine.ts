@@ -9,6 +9,7 @@ import { newCard, rate } from '../core/srs';
 import { recordActivity } from '../core/stats';
 import { stopSpeaking } from '../core/tts';
 import { retryTask, silentVariant } from './plan';
+import { setDialectMode } from '../ui/nbtext';
 
 export interface SessionSummary {
   tasks: number;
@@ -72,7 +73,10 @@ export async function runSession(root: HTMLElement, tasks: Task[], opts: Session
   try {
     while (queue.length) {
       let task = queue.shift()!;
-      const audio = !store.settings.silent;
+      // Dialekt (Bergensk/Nynorsk): Henrik spricht Bokmål – also nichts vorlesen, keine Hörübungen
+      const dialect = !!task.item?.dialect;
+      setDialectMode(dialect);
+      const audio = !store.settings.silent && !dialect;
       if (!audio && AUDIO_ONLY.includes(task.type)) {
         const alt = silentVariant(task);
         if (!alt) continue;
@@ -131,6 +135,7 @@ export async function runSession(root: HTMLElement, tasks: Task[], opts: Session
   } finally {
     document.body.classList.remove('in-session');
     hideKeybar();
+    setDialectMode(false);
   }
   bar.style.width = '100%';
   return sum;

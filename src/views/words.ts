@@ -15,7 +15,9 @@ export function wordsView(root: HTMLElement): void {
     { class: 'select' },
     h('option', { value: 'all' }, 'Alle'),
     h('option', { value: 'learned' }, 'Begonnen'),
-    h('option', { value: 'new' }, 'Noch nicht gelernt')
+    h('option', { value: 'new' }, 'Noch nicht gelernt'),
+    ...C.manifest.levels.filter((l) => l.lessons.length).map((l) => h('option', { value: `lv:${l.id}` }, `Niveau ${l.id}`)),
+    ...(C.manifest.modules ?? []).map((m) => h('option', { value: `mod:${m.id}` }, m.title))
   ) as HTMLSelectElement;
   const list = h('div', { class: 'card word-list' });
   const count = h('div', { class: 'muted small' });
@@ -27,6 +29,8 @@ export function wordsView(root: HTMLElement): void {
     const hits = C.words.filter((w) => {
       if (f === 'learned' && !store.cards.has(w.key)) return false;
       if (f === 'new' && store.cards.has(w.key)) return false;
+      if (f.startsWith('lv:') && (w.level !== f.slice(3) || w.module)) return false;
+      if (f.startsWith('mod:') && w.module !== f.slice(4)) return false;
       if (!q) return true;
       return [w.nb, w.de, w.en ?? '', ...(w.forms ?? [])].some((x) => fold(normalize(x)).includes(q));
     });

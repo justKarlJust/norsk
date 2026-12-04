@@ -1,16 +1,36 @@
 import { h, svg } from '../ui/dom';
 import { I } from '../ui/icons';
 import { bar, card, pageHead } from '../ui/widgets';
-import { C, lessonsOfLevel } from '../core/content';
+import { C, itemsOfModule, lessonsOfLevel, lessonsOfModule } from '../core/content';
 import { lessonProgress, levelProgress } from '../core/stats';
 import { store } from '../core/db';
-import type { Level } from '../types';
+import { isMastered } from '../core/srs';
+import type { Lesson, Level } from '../types';
 
-const UPCOMING = [
-  { title: 'Bergensk', desc: 'Hörverstehen & typische Unterschiede zum Ostnorwegischen – ab A2' },
-  { title: 'Bank & Finanzen', desc: 'Fachwortschatz Fixed Income / Treasury – ab B1' },
-  { title: 'Lesetexte', desc: 'Kurze Nachrichten- und Alltagstexte – ab A2' }
-];
+function lessonList(lessons: Lesson[]): HTMLElement {
+  const list = h('div', { class: 'lesson-list' });
+  const nextUnit = C.unitOrder.find((u) => !store.units.has(u.id));
+  for (const l of lessons) {
+    const lp = lessonProgress(l.id);
+    const done = lp.done === lp.units;
+    const current = nextUnit?.lesson === l.id;
+    list.append(
+      h(
+        'a',
+        { class: `lesson-row ${done ? 'done' : ''} ${current ? 'current' : ''}`, href: `#/lektion/${l.id}` },
+        h('span', { class: 'lesson-nr' }, done ? svg(I.check) : String(l.nr)),
+        h(
+          'span',
+          { class: 'lesson-txt' },
+          h('span', { class: 'nb', lang: l.dialect ? 'nn' : 'nb' }, l.title),
+          h('span', { class: 'muted small' }, l.titleDe, l.text ? ' · Lesetext' : '')
+        ),
+        h('span', { class: 'dots' }, ...l.units.map((u) => h('i', { class: store.units.has(u.id) ? 'on' : '' })))
+      )
+    );
+  }
+  return list;
+}
 
 export function pathView(root: HTMLElement): void {
   root.append(pageHead('Lernpfad', { sub: 'CEFR A1 → B2' }));
@@ -30,34 +50,27 @@ export function pathView(root: HTMLElement): void {
       bar(p.total ? p.started / p.total : 0),
       bar(p.total ? p.mastered / p.total : 0, 'ok')
     );
-    const list = h('div', { class: 'lesson-list' });
-    const nextUnit = C.unitOrder.find((u) => !store.units.has(u.id));
-    for (const l of lessons) {
-      const lp = lessonProgress(l.id);
-      const done = lp.done === lp.units;
-      const current = nextUnit?.lesson === l.id;
-      list.append(
-        h(
-          'a',
-          { class: `lesson-row ${done ? 'done' : ''} ${current ? 'current' : ''}`, href: `#/lektion/${l.id}` },
-          h('span', { class: 'lesson-nr' }, done ? svg(I.check) : String(l.nr)),
-          h(
-            'span',
-            { class: 'lesson-txt' },
-            h('span', { class: 'nb', lang: 'nb' }, l.title),
-            h('span', { class: 'muted small' }, l.titleDe)
-          ),
-          h('span', { class: 'dots' }, ...l.units.map((u) => h('i', { class: store.units.has(u.id) ? 'on' : '' })))
-        )
-      );
-    }
-    sec.append(list);
+    sec.append(lessonList(lessons));
     root.append(sec);
   }
-  root.append(
-    card(
-      h('div', { class: 'card-title' }, 'Geplante Module'),
-      ...UPCOMING.map((u) => h('div', { class: 'upcoming' }, svg(I.lock), h('div', null, h('b', null, u.title), h('div', { class: 'muted small' }, u.desc))))
-    )
-  );
+  for (const m of C.manifest.modules ?? []) {
+    const lessons = lessonsOfModule(m.id);
+    if (!lessons.length) continue;
+    const items = itemsOfModule(m.id);
+    const started = items.filter((i) => store.cards.has(i.key)).length;
+    const mastered = items.filter((i) => isMastered(store.cards.get(i.key))).length;
+    root.append(
+      card(
+        h(
+          'div',
+          { class: 'level-head' },
+          h('span', { class: 'lvl big mod' }, svg(I.path)),
+          h('div', null, h('div', { class: 'card-title' }, m.title), h('div', { class: 'muted small' }, m.desc ?? '', m.from ? ` · empfohlen ab ${m.from}` : ''))
+        ),
+        h('div', { class: 'small muted' }, `Zusatzmodul · ${started} von ${items.length} Einträgen begonnen · ${mastered} gefestigt`),
+        bar(items.length ? started / items.length : 0),
+        lessonList(lessons)
+      )
+    );
+  }
 }

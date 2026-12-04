@@ -17,7 +17,8 @@ export type ExType =
   | 'bricks'
   | 'gap-sent'
   | 'dictation'
-  | 'shadow';
+  | 'shadow'
+  | 'read';
 
 export const AUDIO_ONLY: ExType[] = ['listen-mc', 'listen-mc-s', 'dictation', 'shadow'];
 

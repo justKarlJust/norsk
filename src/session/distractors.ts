@@ -44,8 +44,10 @@ export function wordDistractors(w: Word, n: number, by: 'de' | 'nb'): Word[] {
   const used = new Set<string>([normalize(w[by])]);
   const mine = senses(w.de);
   const chosen: Set<string>[] = [];
-  const samePos = C.words.filter((x) => x.pos === w.pos);
-  const pool = samePos.length > n + 2 ? samePos : C.words;
+  // Dialekt nur mit Dialekt mischen, Bokmål nur mit Bokmål (sonst verrät die Schreibweise die Lösung)
+  const sameKind = C.words.filter((x) => !!x.dialect === !!w.dialect);
+  const samePos = sameKind.filter((x) => x.pos === w.pos);
+  const pool = samePos.length > n + 2 ? samePos : sameKind;
   return tiered(
     w,
     pool,
@@ -65,7 +67,7 @@ export function sentenceDistractors(s: Sentence, n: number): Sentence[] {
   const used = new Set<string>([normalize(s.de)]);
   return tiered(
     s,
-    C.sentences,
+    C.sentences.filter((x) => !!x.dialect === !!s.dialect),
     (x) => {
       const k = normalize(x.de);
       if (used.has(k)) return false;

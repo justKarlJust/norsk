@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "node scripts/validate-content.mjs",
-    "ordbok": "node scripts/check-ordbok.mjs"
+    "ordbok": "node scripts/check-ordbok.mjs",
+    "manifest": "node scripts/update-manifest.mjs"
   },
   "dependencies": {
     "idb": "^8.0.4",

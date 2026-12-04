@@ -8,6 +8,7 @@ import { store } from '../core/db';
 import { isMastered } from '../core/srs';
 import { lemmaDisplay } from '../core/words';
 import { wordCard } from '../exercises/word';
+import { textCard } from '../exercises/read';
 import type { Word } from '../types';
 
 export function wordRow(w: Word): HTMLElement {
@@ -22,10 +23,10 @@ export function wordRow(w: Word): HTMLElement {
       'div',
       { class: 'word-row-main' },
       h('i', { class: `st ${status}`, title: !c ? 'neu' : isMastered(c) ? 'gefestigt' : 'in Arbeit' }),
-      h('span', { class: 'wr-nb' }, nbText(lemmaDisplay(w))),
+      h('span', { class: 'wr-nb' }, nbText(lemmaDisplay(w), { dialect: !!w.dialect })),
       h('span', { class: 'wr-de' }, w.de),
       w.check ? svg(I.warn, 'icon warn-mini') : null,
-      speakButtons(lemmaDisplay(w))
+      speakButtons(lemmaDisplay(w), { dialect: !!w.dialect })
     ),
     detail
   );
@@ -43,8 +44,13 @@ export function lessonView(root: HTMLElement, id: string): void {
     root.append(pageHead('Nicht gefunden', { back: '#/pfad' }));
     return;
   }
-  root.append(pageHead(l.title, { back: '#/pfad', sub: `${l.level} · Lektion ${l.nr} · ${l.titleDe}` }));
+  const mod = l.module ? C.manifest.modules?.find((m) => m.id === l.module) : undefined;
+  root.append(pageHead(l.title, { back: '#/pfad', sub: `${mod ? mod.title : l.level} · Lektion ${l.nr} · ${l.titleDe}` }));
   if (l.intro) root.append(h('p', { class: 'intro muted' }, l.intro));
+  if (l.dialect)
+    root.append(
+      h('div', { class: 'tip' }, 'Dialekt/Nynorsk: Die Stimme spricht Bokmål, deshalb wird hier nichts vorgelesen. Geübt wird Verstehen und Erkennen, nicht Schreiben.')
+    );
 
   const firstOpen = l.units.find((u) => !store.units.has(u.id));
   root.append(
@@ -75,6 +81,16 @@ export function lessonView(root: HTMLElement, id: string): void {
     );
   }
 
+  if (l.text) {
+    root.append(
+      card(
+        h('div', { class: 'card-title' }, 'Lesetext'),
+        textCard(l.text),
+        h('a', { class: 'btn ghost wide', href: `#/lesen/${l.id}` }, `Lesen & ${l.text.q.length} Fragen beantworten`)
+      )
+    );
+  }
+
   const words = l.units.flatMap((u) => u.words);
   root.append(card(h('div', { class: 'card-title' }, `Wörter (${words.length})`), h('div', { class: 'muted small' }, 'Tippe auf die Übersetzung für Details.'), ...words.map(wordRow)));
 
@@ -83,7 +99,7 @@ export function lessonView(root: HTMLElement, id: string): void {
     root.append(
       card(
         h('div', { class: 'card-title' }, `Sätze (${sents.length})`),
-        ...sents.map((s) => h('div', { class: 'sent-row' }, nbLine(s.nb), h('div', { class: 'muted small' }, s.de)))
+        ...sents.map((s) => h('div', { class: 'sent-row' }, nbLine(s.nb, { dialect: !!s.dialect }), h('div', { class: 'muted small' }, s.de)))
       )
     );
   }

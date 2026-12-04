@@ -3,12 +3,20 @@
 
 import { h, svg } from './dom';
 import { I } from './icons';
-import { speak } from '../core/tts';
+import { speak, stopSpeaking, tts } from '../core/tts';
 import { lookup } from '../core/content';
 import { lemmaDisplay } from '../core/words';
 
 let pop: HTMLElement | null = null;
 let popTimer = 0;
+
+/** Dialektkontext (Bergensk/Nynorsk): kein Vorlesen, Nachschlagen in Dialektwörtern */
+let dialectMode = false;
+export function setDialectMode(on: boolean): void {
+  dialectMode = on;
+  tts.muted = on;
+  if (on) stopSpeaking();
+}
 
 function closePop(): void {
   pop?.remove();
@@ -16,9 +24,9 @@ function closePop(): void {
   clearTimeout(popTimer);
 }
 
-function showPop(anchor: HTMLElement, token: string): void {
+function showPop(anchor: HTMLElement, token: string, dialect: boolean): void {
   closePop();
-  const hits = lookup(token);
+  const hits = lookup(token, dialect);
   if (!hits.length) return;
   const w = hits[0];
   pop = h(
@@ -68,9 +76,10 @@ export function pressable(el: HTMLElement, onTap: () => void, onLong?: () => voi
 
 const TOKEN_RE = /([\p{L}\p{N}'’-]+)|([^\p{L}\p{N}'’-]+)/gu;
 
-/** Satz als antippbare Wörter */
-export function nbText(text: string, opts: { cls?: string; tag?: 'span' | 'div' | 'p' } = {}): HTMLElement {
-  const el = h(opts.tag ?? 'span', { class: `nb ${opts.cls ?? ''}`, lang: 'nb' });
+/** Satz als antippbare Wörter. dialect: nicht vorlesen, Dialektwörter nachschlagen */
+export function nbText(text: string, opts: { cls?: string; tag?: 'span' | 'div' | 'p'; dialect?: boolean } = {}): HTMLElement {
+  const dia = opts.dialect ?? dialectMode;
+  const el = h(opts.tag ?? 'span', { class: `nb ${dia ? 'dia' : ''} ${opts.cls ?? ''}`, lang: dia ? 'nn' : 'nb' });
   for (const m of text.matchAll(TOKEN_RE)) {
     if (m[1]) {
       const tok = h('span', { class: 'tok' }, m[1]);
@@ -78,10 +87,12 @@ export function nbText(text: string, opts: { cls?: string; tag?: 'span' | 'div' 
       pressable(
         tok,
         () => {
-          speak(word);
-          showPop(tok, word);
+          if (!dia) speak(word);
+          showPop(tok, word, dia);
         },
-        () => speak(word, { slow: true })
+        () => {
+          if (!dia) speak(word, { slow: true });
+        }
       );
       el.append(tok);
     } else {
@@ -91,8 +102,9 @@ export function nbText(text: string, opts: { cls?: string; tag?: 'span' | 'div' 
   return el;
 }
 
-/** Lautsprecher- und Langsam-Knopf für einen Satz */
-export function speakButtons(text: string, opts: { big?: boolean } = {}): HTMLElement {
+/** Lautsprecher- und Langsam-Knopf für einen Satz (im Dialektkontext leer) */
+export function speakButtons(text: string, opts: { big?: boolean; dialect?: boolean } = {}): HTMLElement {
+  if (opts.dialect ?? dialectMode) return h('span', { class: 'speak-btns' });
   const b1 = h('button', { class: `icon-btn ${opts.big ? 'big' : ''}`, 'aria-label': 'Vorlesen' }, svg(I.speaker));
   const b2 = h('button', { class: `icon-btn ${opts.big ? 'big' : ''}`, 'aria-label': 'Langsam vorlesen' }, svg(I.slow));
   b1.addEventListener('click', () => speak(text));
@@ -101,6 +113,6 @@ export function speakButtons(text: string, opts: { big?: boolean } = {}): HTMLEl
 }
 
 /** Satz mit Knöpfen in einer Zeile */
-export function nbLine(text: string, opts: { cls?: string; big?: boolean } = {}): HTMLElement {
-  return h('div', { class: `nb-line ${opts.cls ?? ''}` }, nbText(text), speakButtons(text, { big: opts.big }));
+export function nbLine(text: string, opts: { cls?: string; big?: boolean; dialect?: boolean } = {}): HTMLElement {
+  return h('div', { class: `nb-line ${opts.cls ?? ''}` }, nbText(text, { dialect: opts.dialect }), speakButtons(text, { big: opts.big, dialect: opts.dialect }));
 }

@@ -390,3 +390,20 @@ body.keybar-open .ex-body { padding-bottom: 72px; }
 @media (min-width: 700px) {
   .view { padding-top: 28px; }
 }
+
+/* Zusatzmodule & Dialekt */
+.lvl.mod { background: #2f8f6b; display: inline-flex; align-items: center; }
+.lvl.mod svg { width: 18px; height: 18px; }
+.nb.dia .tok { text-decoration: underline dotted color-mix(in srgb, #2f8f6b 70%, transparent); text-underline-offset: 3px; }
+.md .nb.dia { color: #3fb48a; font-weight: 600; }
+
+/* Lesetexte */
+.badge.read { background: color-mix(in srgb, #2f8f6b 22%, transparent); color: #3fb48a; }
+.reading { margin: 8px 0 12px; }
+.read-title { font-size: 19px; margin: 4px 0 10px; }
+.read-p { margin-bottom: 12px; }
+.read-row { display: flex; gap: 8px; align-items: flex-start; }
+.read-row p { margin: 0; flex: 1; font-size: 17px; line-height: 1.55; }
+.read-de { color: var(--muted); font-size: 14.5px; margin-top: 4px; padding-left: 10px; border-left: 2px solid var(--border); }
+.read-back { margin-top: 16px; }
+.read-back summary { color: var(--accent); cursor: pointer; font-size: 14px; }

@@ -11,7 +11,7 @@ import { lessonView } from './views/lesson';
 import { wordsView } from './views/words';
 import { statsView } from './views/stats';
 import { settingsView } from './views/settings';
-import { practiceSessionView, reviewSessionView, unitSessionView } from './views/learn';
+import { practiceSessionView, readingSessionView, reviewSessionView, unitSessionView } from './views/learn';
 import { hideKeybar } from './ui/keybar';
 
 type View = (root: HTMLElement, ...params: string[]) => void | Promise<void>;
@@ -23,6 +23,7 @@ const routes: [RegExp, View, string][] = [
   [/^\/lernen\/([\w-]+)$/, unitSessionView, 'session'],
   [/^\/wiederholen$/, reviewSessionView, 'session'],
   [/^\/ueben\/([\w-]+)$/, practiceSessionView, 'session'],
+  [/^\/lesen\/([\w-]+)$/, readingSessionView, 'session'],
   [/^\/woerter$/, wordsView, 'woerter'],
   [/^\/statistik$/, statsView, 'statistik'],
   [/^\/einstellungen$/, settingsView, 'einstellungen']

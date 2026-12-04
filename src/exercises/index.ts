@@ -6,6 +6,7 @@ import { actions } from './common';
 import { flashDeNb, flashNbDe, gapWord, genus, intro, listenMc, mcDeNb, mcNbDe, typeDeNb } from './word';
 import { bricks, dictation, gapSent, listenMcS, mcS } from './sentence';
 import { shadow } from './speak';
+import { read } from './read';
 
 async function grammar(t: Task, ctx: Ctx): Promise<Result> {
   const l = C.lessonById.get(t.lessonId ?? '');
@@ -33,5 +34,6 @@ export const EXERCISES: Record<ExType, Exercise> = {
   bricks,
   'gap-sent': gapSent,
   dictation,
-  shadow
+  shadow,
+  read
 };

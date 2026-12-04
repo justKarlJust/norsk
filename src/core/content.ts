@@ -32,11 +32,11 @@ export function buildContent(manifest: Manifest, raws: LessonRaw[]): Content {
       const uid = unitId(raw.id, idx);
       const ws: Word[] = u.words.map((w) => {
         const id = wordId(w);
-        return { ...w, id, kind: 'w', key: `w:${id}`, lesson: raw.id, unit: uid, level: raw.level };
+        return { ...w, id, kind: 'w', key: `w:${id}`, lesson: raw.id, unit: uid, level: raw.level, module: raw.module, dialect: raw.dialect };
       });
       const ss: Sentence[] = (u.sentences ?? []).map((s) => {
         const id = sentenceId(raw.id, s);
-        return { ...s, id, kind: 's', key: `s:${id}`, lesson: raw.id, unit: uid, level: raw.level };
+        return { ...s, id, kind: 's', key: `s:${id}`, lesson: raw.id, unit: uid, level: raw.level, module: raw.module, dialect: raw.dialect };
       });
       for (const it of [...ws, ...ss]) {
         if (items.has(it.key)) console.warn('Doppelte ID', it.key);
@@ -51,7 +51,9 @@ export function buildContent(manifest: Manifest, raws: LessonRaw[]): Content {
         title: u.title,
         words: ws,
         sentences: ss,
-        showGrammar: raw.grammar.length > 0 && idx === Math.min(grammarAt, raw.units.length - 1)
+        showGrammar: raw.grammar.length > 0 && idx === Math.min(grammarAt, raw.units.length - 1),
+        last: idx === raw.units.length - 1,
+        dialect: raw.dialect
       };
       unitById.set(uid, unit);
       return unit;
@@ -64,7 +66,10 @@ export function buildContent(manifest: Manifest, raws: LessonRaw[]): Content {
       titleDe: raw.titleDe,
       intro: raw.intro,
       grammar: raw.grammar,
-      units
+      units,
+      module: raw.module,
+      dialect: raw.dialect,
+      text: raw.text
     });
   }
 
@@ -81,7 +86,7 @@ export function buildContent(manifest: Manifest, raws: LessonRaw[]): Content {
   const lessonById = new Map(lessons.map((l) => [l.id, l]));
   const unitOrder: Unit[] = [];
   for (const lv of manifest.levels) {
-    for (const l of lessons.filter((x) => x.level === lv.id).sort((a, b) => a.nr - b.nr)) {
+    for (const l of lessons.filter((x) => x.level === lv.id && !x.module).sort((a, b) => a.nr - b.nr)) {
       unitOrder.push(...l.units);
     }
   }
@@ -93,7 +98,7 @@ export async function loadContent(base: string): Promise<Content> {
   const res = await fetch(`${base}content/index.json`);
   if (!res.ok) throw new Error('Inhalte konnten nicht geladen werden');
   const manifest = (await res.json()) as Manifest;
-  const files = manifest.levels.flatMap((l) => l.lessons);
+  const files = manifestFiles(manifest);
   const raws = await Promise.all(
     files.map(async (f) => {
       const r = await fetch(`${base}content/${f}`);
@@ -105,16 +110,31 @@ export async function loadContent(base: string): Promise<Content> {
   return C;
 }
 
+/** alle Lektionsdateien: Hauptpfad, dann Module */
+export function manifestFiles(m: Manifest): string[] {
+  return [...m.levels.flatMap((l) => l.lessons), ...(m.modules ?? []).flatMap((x) => x.lessons)];
+}
+
+/** Lektionen des Hauptpfads (ohne Module) */
 export function lessonsOfLevel(level: Level): Lesson[] {
-  return C.lessons.filter((l) => l.level === level).sort((a, b) => a.nr - b.nr);
+  return C.lessons.filter((l) => l.level === level && !l.module).sort((a, b) => a.nr - b.nr);
+}
+
+export function lessonsOfModule(id: string): Lesson[] {
+  return C.lessons.filter((l) => l.module === id).sort((a, b) => a.nr - b.nr);
 }
 
 export function itemsOfLevel(level: Level): Item[] {
-  return [...C.items.values()].filter((i) => i.level === level);
+  return [...C.items.values()].filter((i) => i.level === level && !i.module);
 }
 
-export function lookup(token: string): Word[] {
-  return C.formIndex.get(normalize(token)) ?? [];
+export function itemsOfModule(id: string): Item[] {
+  return [...C.items.values()].filter((i) => i.module === id);
+}
+
+/** Wörter zu einer Form; Dialektwörter nur im Dialektkontext (sonst würde z. B. „di“ falsch erklärt) */
+export function lookup(token: string, dialect = false): Word[] {
+  return (C.formIndex.get(normalize(token)) ?? []).filter((w) => !!w.dialect === dialect);
 }
 
 /** für Tests */
