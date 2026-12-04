@@ -1,0 +1,116 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "nr": 7,
+  "title": "I banken: kontoer og kort",
+  "titleDe": "Konten, Karten, Sicherheit",
+  "intro": "Kontoauszug, Kreditrahmen, Betrugsmaschen – und das Partizip Präsens (-ende).",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Bankalltag in Norwegen",
+      "md": [
+        "- Kontonummern haben elf Ziffern, geschrieben z. B. [[1234 56 78901]].",
+        "- Eingeloggt wird mit [[BankID]] – damit unterschreibst du auch Verträge und meldest dich bei Behörden an.",
+        "- Rechnungen haben eine [[KID]]-Nummer (Kundenidentifikation) – wie der Verwendungszweck im Deutschen, nur als Zahlencode.",
+        "- Bei [[avtalegiro]] zieht die Bank Rechnungen am Fälligkeitstag automatisch ab – ähnlich wie eine Lastschrift.",
+        "- Zwischen Privatleuten zahlt man fast immer per Handy-App (am verbreitetsten: Vipps).",
+        "> Die Bank fragt **nie** am Telefon oder per SMS nach Passwörtern oder BankID-Codes."
+      ]
+    },
+    {
+      "title": "Partizip Präsens: -ende",
+      "md": [
+        "Form: Infinitiv + **-nde**: [[komme]] → [[kommende]], [[gjelde]] → [[gjeldende]]. Bei Verben auf betonten Vokal: [[gå]] → [[gående]], [[bo]] → [[boende]].",
+        "- Als Adjektiv – **immer unverändert**: [[en voksende økonomi]], [[gjeldende regler]], [[kommende uke]], [[manglende betaling]].",
+        "- Bankdeutsch: [[Hvor mye har du innestående?]] – Wie viel Guthaben hast du?",
+        "- Nach [[komme]] und [[bli]]: [[Han kom gående.]] – Er kam zu Fuß. · [[Hun ble sittende.]] – Sie blieb sitzen.",
+        "- Als Adjektiv/Adverb: [[Det er overraskende.]] – Das ist überraschend.",
+        "> Vorsicht, anders als im Englischen: *I am reading* heißt [[Jeg leser]] oder [[Jeg holder på å lese]] – nie „jeg er lesende“."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Konten",
+      "words": [
+        { "nb": "brukskonto", "pos": "subst", "g": "m", "forms": ["brukskontoen", "brukskontoer", "brukskontoene"], "de": "Girokonto", "en": "current account", "ex": ["Lønnen kommer inn på brukskontoen.", "Der Lohn geht auf das Girokonto."] },
+        { "nb": "kontonummer", "pos": "subst", "g": "n", "forms": ["kontonummeret", "kontonummer", "kontonumrene"], "de": "Kontonummer", "en": "account number", "ex": ["Kan du sende meg kontonummeret ditt?", "Kannst du mir deine Kontonummer schicken?"] },
+        { "nb": "saldo", "pos": "subst", "g": "m", "forms": ["saldoen", "saldoer", "saldoene"], "de": "Kontostand", "en": "balance", "ex": ["Saldoen på kontoen er 12 000 kroner.", "Der Kontostand beträgt 12 000 Kronen."] },
+        { "nb": "innskudd", "pos": "subst", "g": "n", "forms": ["innskuddet", "innskudd", "innskuddene"], "de": "Einzahlung, Einlage", "en": "deposit", "ex": ["Hun gjorde et innskudd på 5000 kroner.", "Sie hat 5000 Kronen eingezahlt."] },
+        { "nb": "uttak", "pos": "subst", "g": "n", "forms": ["uttaket", "uttak", "uttakene"], "de": "Abhebung", "en": "withdrawal", "ex": ["Det koster gebyr å gjøre uttak i utlandet.", "Abhebungen im Ausland kosten Gebühren."] },
+        { "nb": "overføring", "pos": "subst", "g": "m", "forms": ["overføringen", "overføringer", "overføringene"], "de": "Überweisung", "en": "transfer", "ex": ["Jeg har gjort en overføring til sparekontoen.", "Ich habe eine Überweisung aufs Sparkonto gemacht."] },
+        { "nb": "kontoutskrift", "pos": "subst", "g": "m", "forms": ["kontoutskriften", "kontoutskrifter", "kontoutskriftene"], "de": "Kontoauszug", "en": "bank statement", "ex": ["Banken trenger kontoutskrifter for de siste tre månedene.", "Die Bank braucht Kontoauszüge der letzten drei Monate."] },
+        { "nb": "mottaker", "pos": "subst", "g": "m", "forms": ["mottakeren", "mottakere", "mottakerne"], "de": "Empfänger(in)", "en": "recipient", "ex": ["Sjekk at navnet på mottakeren er riktig.", "Prüf, ob der Name des Empfängers stimmt."] },
+        { "nb": "kunderådgiver", "pos": "subst", "g": "m", "forms": ["kunderådgiveren", "kunderådgivere", "kunderådgiverne"], "de": "Kundenberater(in)", "en": "customer adviser", "ex": ["Ring kunderådgiveren din i banken.", "Ruf deine Kundenberaterin bei der Bank an."] },
+        { "nb": "innbetaling", "pos": "subst", "g": "m", "forms": ["innbetalingen", "innbetalinger", "innbetalingene"], "de": "Zahlungseingang, Einzahlung", "en": "payment (received)", "ex": ["Vi har ikke mottatt innbetalingen.", "Wir haben die Zahlung nicht erhalten."] }
+      ],
+      "sentences": [
+        { "nb": "Kan du sende meg kontonummeret ditt?", "de": "Kannst du mir deine Kontonummer schicken?" },
+        { "nb": "Lønnen kommer inn på brukskontoen.", "de": "Der Lohn geht auf das Girokonto." },
+        { "nb": "Sjekk at navnet på mottakeren er riktig.", "de": "Prüf, ob der Name des Empfängers stimmt." }
+      ]
+    },
+    {
+      "title": "Karten und Zahlungen",
+      "words": [
+        { "nb": "bankkort", "pos": "subst", "g": "n", "forms": ["bankkortet", "bankkort", "bankkortene"], "de": "Bankkarte, Debitkarte", "en": "debit card", "ex": ["Jeg har mistet bankkortet mitt.", "Ich habe meine Bankkarte verloren."] },
+        { "nb": "kredittkort", "pos": "subst", "g": "n", "forms": ["kredittkortet", "kredittkort", "kredittkortene"], "de": "Kreditkarte", "en": "credit card", "ex": ["Med kredittkort kan renten bli veldig høy.", "Bei Kreditkarten können die Zinsen sehr hoch werden."] },
+        { "nb": "kredittgrense", "pos": "subst", "g": "m", "forms": ["kredittgrensen", "kredittgrenser", "kredittgrensene"], "de": "Kreditrahmen", "en": "credit limit", "ex": ["Kredittgrensen er 20 000 kroner.", "Der Kreditrahmen beträgt 20 000 Kronen."] },
+        { "nb": "kontaktløs", "pos": "adj", "forms": ["kontaktløst", "kontaktløse"], "de": "kontaktlos", "en": "contactless", "ex": ["Du kan betale kontaktløst med kortet.", "Du kannst mit der Karte kontaktlos bezahlen."] },
+        { "nb": "valuta", "pos": "subst", "g": "m", "forms": ["valutaen", "valutaer", "valutaene"], "de": "Währung, Devisen", "en": "currency", "ex": ["Kan jeg betale i utenlandsk valuta?", "Kann ich in ausländischer Währung bezahlen?"] },
+        { "nb": "valutakurs", "pos": "subst", "g": "m", "forms": ["valutakursen", "valutakurser", "valutakursene"], "de": "Wechselkurs", "en": "exchange rate", "ex": ["Valutakursen endrer seg hver dag.", "Der Wechselkurs ändert sich jeden Tag."] },
+        { "nb": "betalingsfrist", "pos": "subst", "g": "m", "forms": ["betalingsfristen", "betalingsfrister", "betalingsfristene"], "de": "Zahlungsfrist", "en": "payment deadline", "ex": ["Betalingsfristen er 14 dager.", "Die Zahlungsfrist beträgt 14 Tage."] },
+        { "nb": "utbetaling", "pos": "subst", "g": "m", "forms": ["utbetalingen", "utbetalinger", "utbetalingene"], "de": "Auszahlung", "en": "payout", "ex": ["Utbetalingen kommer den 20. hver måned.", "Die Auszahlung kommt am 20. jedes Monats."] },
+        { "nb": "avtalegiro", "pos": "subst", "g": "m", "forms": ["avtalegiroen", "avtalegiroer", "avtalegiroene"], "de": "Lastschriftverfahren", "en": "direct debit", "check": true, "note": "Eigentlich ein Produktname der Banken, aber allgemein gebräuchlich.", "ex": ["Strømregningen betales med avtalegiro.", "Die Stromrechnung wird per Lastschrift bezahlt."] },
+        { "nb": "innestående", "pos": "adj", "forms": ["innestående", "innestående"], "de": "(als Guthaben) auf dem Konto", "en": "on deposit", "ex": ["Hvor mye har du innestående på kontoen?", "Wie viel Guthaben hast du auf dem Konto?"] }
+      ],
+      "sentences": [
+        { "nb": "Jeg har mistet bankkortet mitt.", "de": "Ich habe meine Bankkarte verloren." },
+        { "nb": "Du kan betale kontaktløst med kortet.", "de": "Du kannst mit der Karte kontaktlos bezahlen." },
+        { "nb": "Gjeldende rente er fem prosent.", "de": "Der aktuelle Zinssatz beträgt fünf Prozent." },
+        { "nb": "Kommende uke er banken stengt på mandag.", "de": "Nächste Woche ist die Bank am Montag geschlossen." }
+      ]
+    },
+    {
+      "title": "Sicherheit",
+      "words": [
+        { "nb": "svindel", "pos": "subst", "g": "m", "forms": ["svindelen", "-", "-"], "de": "Betrug", "en": "fraud", "ex": ["Banken advarer mot svindel på telefon.", "Die Bank warnt vor Telefonbetrug."] },
+        { "nb": "svindler", "pos": "subst", "g": "m", "forms": ["svindleren", "svindlere", "svindlerne"], "de": "Betrüger(in)", "en": "fraudster", "ex": ["Svindlere later som de ringer fra banken.", "Betrüger geben vor, von der Bank anzurufen."] },
+        { "nb": "sperre", "pos": "verb", "forms": ["sperrer", "sperret", "sperret"], "de": "sperren", "en": "to block", "ex": ["Jeg må sperre kortet med en gang!", "Ich muss die Karte sofort sperren!"] },
+        { "nb": "mistenkelig", "pos": "adj", "forms": ["mistenkelig", "mistenkelige"], "de": "verdächtig (Verdacht erregend)", "en": "suspicious", "note": "Wer selbst misstrauisch ist, ist „mistenksom“.", "ex": ["Jeg fikk en mistenkelig SMS.", "Ich habe eine verdächtige SMS bekommen."] },
+        { "nb": "bekrefte", "pos": "verb", "forms": ["bekrefter", "bekreftet", "bekreftet"], "de": "bestätigen", "en": "to confirm", "ex": ["Du må bekrefte betalingen med BankID.", "Du musst die Zahlung mit BankID bestätigen."] },
+        { "nb": "identitet", "pos": "subst", "g": "m", "forms": ["identiteten", "identiteter", "identitetene"], "de": "Identität", "en": "identity", "ex": ["Du må vise legitimasjon for å bekrefte identiteten din.", "Du musst dich ausweisen, um deine Identität zu bestätigen."] },
+        { "nb": "misbruke", "pos": "verb", "forms": ["misbruker", "misbrukte", "misbrukt"], "de": "missbrauchen", "en": "to misuse", "ex": ["Kortet ble misbrukt i utlandet.", "Die Karte wurde im Ausland missbraucht."] },
+        { "nb": "lenke", "pos": "subst", "g": "m", "forms": ["lenken", "lenker", "lenkene"], "de": "Link; Kette", "en": "link; chain", "ex": ["Ikke klikk på lenker i rare e-poster.", "Klick nicht auf Links in seltsamen E-Mails."] },
+        { "nb": "varsle", "pos": "verb", "forms": ["varsler", "varslet", "varslet"], "de": "benachrichtigen, melden", "en": "to notify", "ex": ["Du må varsle banken med en gang.", "Du musst sofort die Bank benachrichtigen."] },
+        { "nb": "ukjent", "pos": "adj", "forms": ["ukjent", "ukjente"], "de": "unbekannt", "en": "unknown", "ex": ["Jeg fikk en SMS fra et ukjent nummer.", "Ich bekam eine SMS von einer unbekannten Nummer."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg må sperre kortet med en gang!", "de": "Ich muss die Karte sofort sperren!" },
+        { "nb": "Banken spør aldri om passord på telefon.", "de": "Die Bank fragt am Telefon nie nach Passwörtern." },
+        { "nb": "Kortet ble misbrukt i utlandet.", "de": "Die Karte wurde im Ausland missbraucht." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Svindel på telefonen",
+    "nb": [
+      "Telefonen ringte en tirsdag ettermiddag. En vennlig mann sa at han ringte fra banken. «Vi har sett mistenkelige betalinger på kontoen din», sa han. «For å stoppe dem må du bekrefte identiteten din med BankID.»",
+      "Ragnhild ble nervøs. Mannen hørtes profesjonell ut, og nummeret på skjermen så ut som bankens nummer. Men da han ba om koden fra BankID, ble hun mistenksom. Hun la på og ringte banken selv.",
+      "«Det var en svindler», sa kunderådgiveren. «Vi spør aldri om passord eller koder på telefon.» Kontoen var heldigvis ikke misbrukt, men Ragnhild sperret kortet for sikkerhets skyld.",
+      "Banken forteller at stadig flere blir utsatt for slik svindel. Det beste rådet er enkelt: Legg på, og ring banken på nummeret du finner på nettsiden deres."
+    ],
+    "de": [
+      "Das Telefon klingelte an einem Dienstagnachmittag. Ein freundlicher Mann sagte, er rufe von der Bank an. „Wir haben verdächtige Zahlungen auf Ihrem Konto gesehen“, sagte er. „Um sie zu stoppen, müssen Sie Ihre Identität mit BankID bestätigen.“",
+      "Ragnhild wurde nervös. Der Mann klang professionell, und die Nummer auf dem Display sah aus wie die der Bank. Doch als er nach dem BankID-Code fragte, wurde sie misstrauisch. Sie legte auf und rief selbst bei der Bank an.",
+      "„Das war ein Betrüger“, sagte die Kundenberaterin. „Wir fragen am Telefon nie nach Passwörtern oder Codes.“ Das Konto war zum Glück nicht missbraucht worden, aber Ragnhild sperrte die Karte sicherheitshalber.",
+      "Die Bank berichtet, dass immer mehr Menschen Opfer solcher Betrugsmaschen werden. Der beste Rat ist einfach: Auflegen und die Bank unter der Nummer anrufen, die auf ihrer Website steht."
+    ],
+    "q": [
+      { "q": "Hva ville mannen at Ragnhild skulle gjøre?", "a": ["Bekrefte identiteten sin med BankID.", "Sende kontonummeret på e-post.", "Komme til banken."] },
+      { "q": "Hva gjorde Ragnhild da hun ble mistenksom?", "a": ["Hun la på og ringte banken selv.", "Hun ga ham koden.", "Hun ringte politiet."] },
+      { "q": "Hva gjør banken aldri?", "a": ["Spør om passord eller koder på telefon.", "Sperrer kort.", "Ringer kundene sine."] }
+    ]
+  }
+}

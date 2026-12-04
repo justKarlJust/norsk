@@ -1,0 +1,115 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "nr": 9,
+  "title": "Sparing og investering",
+  "titleDe": "Sparen und Geldanlage",
+  "intro": "Fonds, Rendite, Risiko – und „Hätte ich das gewusst …“: das Irrealis der Vergangenheit.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Sparen in Norwegen",
+      "md": [
+        "- [[BSU]] (Boligsparing for ungdom): Bausparen für junge Leute bis einschließlich dem Jahr, in dem du 33 wirst. Bis zu 27 500 Kronen pro Jahr, 10 % davon gibt es als Steuerabzug zurück.",
+        "- [[aksjesparekonto]] (ASK): Aktien und Aktienfonds kaufen und verkaufen, ohne dass sofort Steuern fällig werden. Versteuert wird erst, wenn du Gewinn abhebst.",
+        "- Indexfonds mit niedrigen Kosten sind sehr beliebt.",
+        "- Norwegen hat eine Vermögensteuer ([[formuesskatt]]) – ab einem Freibetrag von gut 1,7 Millionen Kronen pro Person.",
+        "> ⚠ Beträge und Altersgrenzen Stand 2025, sie ändern sich mit dem Staatshaushalt. Aktuell: skatteetaten.no."
+      ]
+    },
+    {
+      "title": "Hätte ich das gewusst … – Irrealis der Vergangenheit",
+      "md": [
+        "Für Dinge, die nicht passiert sind, steht in beiden Satzteilen [[hadde]] + Partizip:",
+        "- [[Hvis jeg hadde begynt å spare tidligere, hadde jeg hatt mer penger nå.]] – Wenn ich früher angefangen hätte zu sparen, hätte ich jetzt mehr Geld.",
+        "- Im Hauptsatz geht auch [[ville ha]]: [[… ville jeg ha hatt mer penger.]]",
+        "- Ohne [[hvis]], mit Verb vorne – wie im Deutschen: [[Hadde jeg visst det, hadde jeg solgt aksjene.]] – Hätte ich das gewusst, hätte ich die Aktien verkauft.",
+        "- [[skulle ha]] = hätte … sollen: [[Jeg skulle ha begynt tidligere.]]",
+        "- [[kunne ha]] = hätte … können: [[Det kunne ha gått verre.]]",
+        "> Gesprochen fällt [[ha]] oft weg: [[Jeg skulle begynt tidligere.]] Beide Varianten sind korrekt."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Sparen",
+      "words": [
+        { "nb": "sparing", "pos": "subst", "g": "m", "forms": ["sparingen", "-", "-"], "de": "Sparen", "en": "saving", "ex": ["Sparing i fond har gitt god avkastning.", "Das Sparen in Fonds hat eine gute Rendite gebracht."] },
+        { "nb": "fond", "pos": "subst", "g": "n", "forms": ["fondet", "fond", "fondene"], "de": "Fonds", "en": "fund", "ex": ["Hun sparer 1000 kroner i måneden i fond.", "Sie spart 1000 Kronen im Monat in Fonds."] },
+        { "nb": "aksjefond", "pos": "subst", "g": "n", "forms": ["aksjefondet", "aksjefond", "aksjefondene"], "de": "Aktienfonds", "en": "equity fund", "ex": ["Et aksjefond investerer i mange selskaper.", "Ein Aktienfonds investiert in viele Unternehmen."] },
+        { "nb": "indeksfond", "pos": "subst", "g": "n", "forms": ["indeksfondet", "indeksfond", "indeksfondene"], "de": "Indexfonds", "en": "index fund", "ex": ["Indeksfond har lave kostnader.", "Indexfonds haben niedrige Kosten."] },
+        { "nb": "spareavtale", "pos": "subst", "g": "m", "forms": ["spareavtalen", "spareavtaler", "spareavtalene"], "de": "Sparplan", "en": "savings plan", "ex": ["Jeg har en spareavtale på 2000 kroner i måneden.", "Ich habe einen Sparplan über 2000 Kronen im Monat."] },
+        { "nb": "buffer", "pos": "subst", "g": "m", "forms": ["bufferen", "buffere", "bufferne"], "de": "Puffer, Notgroschen", "en": "buffer", "ex": ["Ha alltid en buffer for uventede utgifter.", "Hab immer einen Notgroschen für unerwartete Ausgaben."] },
+        { "nb": "månedlig", "pos": "adj", "forms": ["månedlig", "månedlige"], "de": "monatlich", "en": "monthly", "ex": ["Det månedlige sparebeløpet er 1500 kroner.", "Die monatliche Sparrate beträgt 1500 Kronen."] },
+        { "nb": "formue", "pos": "subst", "g": "m", "forms": ["formuen", "formuer", "formuene"], "de": "Vermögen", "en": "wealth, assets", "ex": ["Formuen hennes er på over en million kroner.", "Ihr Vermögen beträgt über eine Million Kronen."] },
+        { "nb": "avkastning", "pos": "subst", "g": "m", "forms": ["avkastningen", "avkastninger", "avkastningene"], "de": "Rendite, Ertrag", "en": "return", "ex": ["Avkastningen var åtte prosent i fjor.", "Die Rendite lag letztes Jahr bei acht Prozent."] },
+        { "nb": "rentes rente", "pos": "uttr", "de": "Zinseszins", "en": "compound interest", "ex": ["Takket være rentes rente vokser pengene raskere over tid.", "Dank Zinseszins wächst das Geld mit der Zeit schneller."] }
+      ],
+      "sentences": [
+        { "nb": "Hun sparer 1000 kroner i måneden i fond.", "de": "Sie spart 1000 Kronen im Monat in Fonds." },
+        { "nb": "Ha alltid en buffer for uventede utgifter.", "de": "Hab immer einen Notgroschen für unerwartete Ausgaben." },
+        { "nb": "Jeg skulle ha begynt å spare tidligere.", "de": "Ich hätte früher anfangen sollen zu sparen." }
+      ]
+    },
+    {
+      "title": "An der Börse",
+      "words": [
+        { "nb": "børs", "pos": "subst", "g": "m", "forms": ["børsen", "børser", "børsene"], "de": "Börse", "en": "stock exchange", "ex": ["Selskapet er notert på Oslo Børs.", "Das Unternehmen ist an der Osloer Börse notiert."] },
+        { "nb": "aksjekurs", "pos": "subst", "g": "m", "forms": ["aksjekursen", "aksjekurser", "aksjekursene"], "de": "Aktienkurs", "en": "share price", "ex": ["Aksjekursen falt fem prosent i dag.", "Der Aktienkurs ist heute um fünf Prozent gefallen."] },
+        { "nb": "utbytte", "pos": "subst", "g": "n", "forms": ["utbyttet", "utbytter", "utbyttene"], "de": "Dividende", "en": "dividend", "ex": ["Selskapet betaler utbytte en gang i året.", "Das Unternehmen zahlt einmal im Jahr eine Dividende."] },
+        { "nb": "gevinst", "pos": "subst", "g": "m", "forms": ["gevinsten", "gevinster", "gevinstene"], "de": "Gewinn", "en": "gain, profit", "ex": ["Gevinsten er skattepliktig.", "Der Gewinn ist steuerpflichtig."] },
+        { "nb": "tap", "pos": "subst", "g": "n", "forms": ["tapet", "tap", "tapene"], "de": "Verlust", "en": "loss", "ex": ["Hun solgte aksjene med tap.", "Sie verkaufte die Aktien mit Verlust."] },
+        { "nb": "risiko", "pos": "subst", "g": "m", "forms": ["risikoen", "risikoer", "risikoene"], "de": "Risiko", "en": "risk", "ex": ["Aksjer har høyere risiko enn en sparekonto.", "Aktien haben ein höheres Risiko als ein Sparkonto."] },
+        { "nb": "spre", "pos": "verb", "forms": ["sprer", "spredte", "spredt"], "de": "streuen, verteilen", "en": "to spread", "ex": ["Det er lurt å spre risikoen.", "Es ist klug, das Risiko zu streuen."] },
+        { "nb": "aksjonær", "pos": "subst", "g": "m", "forms": ["aksjonæren", "aksjonærer", "aksjonærene"], "de": "Aktionär(in)", "en": "shareholder", "ex": ["Aksjonærene får utbytte.", "Die Aktionäre bekommen eine Dividende."] },
+        { "nb": "svinge", "pos": "verb", "forms": ["svinger", "svingte", "svingt"], "de": "schwanken; schwingen", "en": "to fluctuate; to swing", "ex": ["Aksjekursene svinger mye.", "Die Aktienkurse schwanken stark."] },
+        { "nb": "selskap", "pos": "subst", "g": "n", "forms": ["selskapet", "selskaper", "selskapene"], "de": "Unternehmen, Gesellschaft", "en": "company", "ex": ["Hun eier aksjer i flere selskaper.", "Sie besitzt Aktien mehrerer Unternehmen."] }
+      ],
+      "sentences": [
+        { "nb": "Det er lurt å spre risikoen.", "de": "Es ist klug, das Risiko zu streuen." },
+        { "nb": "Aksjekursene svinger mye.", "de": "Die Aktienkurse schwanken stark." },
+        { "nb": "Hadde jeg visst det, hadde jeg solgt aksjene.", "de": "Hätte ich das gewusst, hätte ich die Aktien verkauft." }
+      ]
+    },
+    {
+      "title": "Langfristig denken",
+      "words": [
+        { "nb": "langsiktig", "pos": "adj", "forms": ["langsiktig", "langsiktige"], "de": "langfristig", "en": "long-term", "ex": ["Aksjer passer best for langsiktig sparing.", "Aktien eignen sich am besten zum langfristigen Sparen."] },
+        { "nb": "kortsiktig", "pos": "adj", "forms": ["kortsiktig", "kortsiktige"], "de": "kurzfristig", "en": "short-term", "ex": ["Kortsiktige svingninger er helt normale.", "Kurzfristige Schwankungen sind völlig normal."] },
+        { "nb": "investering", "pos": "subst", "g": "m", "forms": ["investeringen", "investeringer", "investeringene"], "de": "Investition, Geldanlage", "en": "investment", "ex": ["Boligen er familiens største investering.", "Die Wohnung ist die größte Investition der Familie."] },
+        { "nb": "portefølje", "pos": "subst", "g": "m", "forms": ["porteføljen", "porteføljer", "porteføljene"], "de": "Portfolio, Depot", "en": "portfolio", "ex": ["Porteføljen består av aksjer og obligasjoner.", "Das Portfolio besteht aus Aktien und Anleihen."] },
+        { "nb": "forvalte", "pos": "verb", "forms": ["forvalter", "forvaltet", "forvaltet"], "de": "verwalten", "en": "to manage", "ex": ["Hvem forvalter pengene dine?", "Wer verwaltet dein Geld?"] },
+        { "nb": "tålmodig", "pos": "adj", "forms": ["tålmodig", "tålmodige"], "de": "geduldig", "en": "patient", "ex": ["Du må være tålmodig når du sparer i aksjer.", "Beim Sparen in Aktien musst du geduldig sein."] },
+        { "nb": "angre", "pos": "verb", "forms": ["angrer", "angret", "angret"], "de": "bereuen", "en": "to regret", "ex": ["Jeg angrer på at jeg solgte aksjene.", "Ich bereue, dass ich die Aktien verkauft habe."] },
+        { "nb": "aktiv", "pos": "adj", "forms": ["aktivt", "aktive"], "de": "aktiv", "en": "active", "ex": ["Aktive fond er ofte dyrere enn indeksfond.", "Aktive Fonds sind oft teurer als Indexfonds."] },
+        { "nb": "passiv", "pos": "adj", "forms": ["passivt", "passive"], "de": "passiv", "en": "passive", "ex": ["Et passivt fond følger en indeks.", "Ein passiver Fonds bildet einen Index nach."] },
+        { "nb": "formuesskatt", "pos": "subst", "g": "m", "forms": ["formuesskatten", "-", "-"], "de": "Vermögensteuer", "en": "wealth tax", "ex": ["Norge er ett av få land i Europa med formuesskatt.", "Norwegen ist eines der wenigen Länder Europas mit Vermögensteuer."] }
+      ],
+      "sentences": [
+        { "nb": "Jeg angrer på at jeg solgte aksjene.", "de": "Ich bereue, dass ich die Aktien verkauft habe." },
+        { "nb": "Det kunne ha gått verre.", "de": "Es hätte schlimmer kommen können." },
+        { "nb": "Hvem forvalter pengene dine?", "de": "Wer verwaltet dein Geld?" }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Hvis jeg bare hadde begynt før …",
+    "nb": [
+      "Tor er 45 år og har nettopp begynt å spare i fond. «Jeg skulle ha begynt for tjue år siden», sier han.",
+      "Han har regnet på det: Hvis han hadde spart 1000 kroner i måneden fra han var 25, og fondet hadde gitt sju prosent avkastning i året, ville han hatt over en halv million kroner i dag. Selv ville han bare ha betalt inn 240 000 kroner. Resten er rentes rente.",
+      "Men det er ikke alltid så enkelt. I 2008 og i 2020 falt aksjekursene kraftig. «Hadde jeg hatt aksjer da, hadde jeg kanskje solgt i panikk», innrømmer Tor.",
+      "Nå har han valgt et billig indeksfond og en fast spareavtale. Han sprer risikoen og prøver å være tålmodig. «Kortsiktige svingninger bryr jeg meg ikke om. Jeg sparer langsiktig – til pensjonen.»"
+    ],
+    "de": [
+      "Tor ist 45 und hat gerade angefangen, in Fonds zu sparen. „Ich hätte vor zwanzig Jahren anfangen sollen“, sagt er.",
+      "Er hat es durchgerechnet: Hätte er ab 25 jeden Monat 1000 Kronen gespart und hätte der Fonds sieben Prozent Rendite pro Jahr gebracht, hätte er heute über eine halbe Million Kronen. Selbst eingezahlt hätte er nur 240 000. Der Rest ist Zinseszins.",
+      "Aber so einfach ist es nicht immer. 2008 und 2020 sind die Aktienkurse stark gefallen. „Hätte ich damals Aktien gehabt, hätte ich vielleicht panisch verkauft“, gibt Tor zu.",
+      "Jetzt hat er einen günstigen Indexfonds und einen festen Sparplan gewählt. Er streut das Risiko und versucht, geduldig zu sein. „Kurzfristige Schwankungen sind mir egal. Ich spare langfristig – für die Rente.“"
+    ],
+    "q": [
+      { "q": "Hva angrer Tor på?", "a": ["At han ikke begynte å spare tidligere.", "At han kjøpte aksjer i 2008.", "At han solgte fondet."] },
+      { "q": "Hvor mye ville Tor selv ha betalt inn på tjue år?", "a": ["240 000 kroner.", "En halv million kroner.", "1000 kroner."] },
+      { "q": "Hva har Tor valgt nå?", "a": ["Et billig indeksfond.", "Et dyrt aktivt fond.", "Aksjer i ett selskap."] }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "nr": 8,
+  "title": "Lån og renter",
+  "titleDe": "Kredite, Zinsen, Wohnungskauf",
+  "intro": "Tilgung, Bieterrunde, fester oder variabler Zins – und „jo … desto“ wie im Deutschen.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Wohnungskauf in Norwegen",
+      "md": [
+        "- Vor der Besichtigung brauchst du eine Finanzierungsbestätigung der Bank: [[finansieringsbevis]].",
+        "- Gekauft wird in einer [[budrunde]]: Gebote per SMS über den Makler, oft innerhalb weniger Stunden. Ein Gebot ist verbindlich, sobald es angenommen ist.",
+        "- Eigenkapital: mindestens 10 % des Kaufpreises (seit 2025, vorher 15 %). Die Gesamtschulden dürfen höchstens das Fünffache des Bruttojahreseinkommens betragen.",
+        "- [[dokumentavgift]]: 2,5 % des Kaufpreises bei Eigentum ([[selveier]]). In Genossenschaften ([[borettslag]]) fällt sie weg, dafür gibt es oft [[fellesgjeld]] – gemeinsame Schulden aller Bewohner.",
+        "- Die meisten Wohnkredite haben einen variablen Zins: [[flytende rente]].",
+        "> ⚠ Die Kreditregeln werden regelmäßig angepasst (Stand 2025). Aktuell: finanstilsynet.no."
+      ]
+    },
+    {
+      "title": "jo … desto und stadig",
+      "md": [
+        "Genau wie *je … desto* im Deutschen:",
+        "- [[Jo høyere renten er, desto dyrere blir lånet.]] – Je höher der Zins, desto teurer der Kredit.",
+        "- Nach [[jo]] steht das Verb hinten (wie im Nebensatz), nach [[desto]] kommt das Verb direkt: [[desto dyrere blir lånet]].",
+        "- Statt [[desto]] geht auch ein zweites [[jo]]: [[Jo før, jo bedre.]] – Je früher, desto besser.",
+        "**stadig** + Komparativ = *immer* + Komparativ:",
+        "- [[Boligene blir stadig dyrere.]] – Die Wohnungen werden immer teurer.",
+        "- [[Stadig flere jobber hjemmefra.]] – Immer mehr Leute arbeiten von zu Hause.",
+        "- Allein heißt [[stadig]] „ständig“: [[Han ringer stadig.]]"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Der Kredit",
+      "words": [
+        { "nb": "avdrag", "pos": "subst", "g": "n", "forms": ["avdraget", "avdrag", "avdragene"], "de": "Tilgung, Rate", "en": "repayment, instalment", "ex": ["Hver måned betaler vi renter og avdrag.", "Jeden Monat zahlen wir Zinsen und Tilgung."] },
+        { "nb": "nedbetaling", "pos": "subst", "g": "m", "forms": ["nedbetalingen", "nedbetalinger", "nedbetalingene"], "de": "Rückzahlung, Abbezahlen", "en": "repayment", "ex": ["Nedbetalingen begynner om to år.", "Die Rückzahlung beginnt in zwei Jahren."] },
+        { "nb": "nedbetalingstid", "pos": "subst", "g": "m", "forms": ["nedbetalingstiden", "nedbetalingstider", "nedbetalingstidene"], "de": "Laufzeit (Rückzahlung)", "en": "repayment period", "ex": ["Nedbetalingstiden er 25 år.", "Die Laufzeit beträgt 25 Jahre."] },
+        { "nb": "terminbeløp", "pos": "subst", "g": "n", "forms": ["terminbeløpet", "terminbeløp", "terminbeløpene"], "de": "Ratenbetrag", "en": "instalment amount", "ex": ["Terminbeløpet er 12 000 kroner i måneden.", "Die Rate beträgt 12 000 Kronen im Monat."] },
+        { "nb": "gjeld", "pos": "subst", "g": "m", "forms": ["gjelden", "-", "-"], "de": "Schulden", "en": "debt", "ex": ["Mange nordmenn har høy gjeld.", "Viele Norweger haben hohe Schulden."] },
+        { "nb": "långiver", "pos": "subst", "g": "m", "forms": ["långiveren", "långivere", "långiverne"], "de": "Kreditgeber(in)", "en": "lender", "ex": ["Långiveren krever sikkerhet i boligen.", "Der Kreditgeber verlangt die Wohnung als Sicherheit."] },
+        { "nb": "låntaker", "pos": "subst", "g": "m", "forms": ["låntakeren", "låntakere", "låntakerne"], "de": "Kreditnehmer(in)", "en": "borrower", "ex": ["Låntakeren må betale renter hver måned.", "Der Kreditnehmer muss jeden Monat Zinsen zahlen."] },
+        { "nb": "finansieringsbevis", "pos": "subst", "g": "n", "forms": ["finansieringsbeviset", "finansieringsbevis", "finansieringsbevisene"], "de": "Finanzierungsbestätigung", "en": "mortgage pre-approval", "ex": ["Du trenger finansieringsbevis før du kan gi bud.", "Du brauchst eine Finanzierungsbestätigung, bevor du bieten kannst."] },
+        { "nb": "lånesøknad", "pos": "subst", "g": "m", "forms": ["lånesøknaden", "lånesøknader", "lånesøknadene"], "de": "Kreditantrag", "en": "loan application", "ex": ["Banken har godkjent lånesøknaden.", "Die Bank hat den Kreditantrag genehmigt."] },
+        { "nb": "belåningsgrad", "pos": "subst", "g": "m", "forms": ["belåningsgraden", "belåningsgrader", "belåningsgradene"], "de": "Beleihungsquote", "en": "loan-to-value ratio", "ex": ["Belåningsgraden kan være høyst 90 prosent.", "Die Beleihungsquote darf höchstens 90 Prozent betragen."] }
+      ],
+      "sentences": [
+        { "nb": "Hver måned betaler vi renter og avdrag.", "de": "Jeden Monat zahlen wir Zinsen und Tilgung." },
+        { "nb": "Banken har godkjent lånesøknaden.", "de": "Die Bank hat den Kreditantrag genehmigt." },
+        { "nb": "Jo mer du sparer, jo mindre må du låne.", "de": "Je mehr du sparst, desto weniger musst du leihen." }
+      ]
+    },
+    {
+      "title": "Wohnungskauf",
+      "words": [
+        { "nb": "budrunde", "pos": "subst", "g": "m", "forms": ["budrunden", "budrunder", "budrundene"], "de": "Bieterrunde", "en": "bidding round", "ex": ["Budrunden startet klokka ti.", "Die Bieterrunde beginnt um zehn."] },
+        { "nb": "prisantydning", "pos": "subst", "g": "m", "forms": ["prisantydningen", "prisantydninger", "prisantydningene"], "de": "Angebotspreis (Richtpreis)", "en": "asking price", "ex": ["Leiligheten ble solgt over prisantydning.", "Die Wohnung wurde über dem Angebotspreis verkauft."] },
+        { "nb": "kjøpekontrakt", "pos": "subst", "g": "m", "forms": ["kjøpekontrakten", "kjøpekontrakter", "kjøpekontraktene"], "de": "Kaufvertrag", "en": "purchase contract", "ex": ["Vi underskrev kjøpekontrakten hos megleren.", "Wir haben den Kaufvertrag beim Makler unterschrieben."] },
+        { "nb": "overtakelse", "pos": "subst", "g": "m", "forms": ["overtakelsen", "overtakelser", "overtakelsene"], "de": "Übergabe", "en": "handover, takeover", "ex": ["Overtakelsen er 1. august.", "Die Übergabe ist am 1. August."] },
+        { "nb": "eiendom", "pos": "subst", "g": "m", "forms": ["eiendommen", "eiendommer", "eiendommene"], "de": "Grundstück, Immobilie", "en": "property", "ex": ["Eiendommen ligger ved sjøen.", "Das Grundstück liegt am Meer."] },
+        { "nb": "dokumentavgift", "pos": "subst", "g": "m", "forms": ["dokumentavgiften", "dokumentavgifter", "dokumentavgiftene"], "de": "Grunderwerbsteuer", "en": "stamp duty", "ex": ["Dokumentavgiften er 2,5 prosent av kjøpesummen.", "Die Grunderwerbsteuer beträgt 2,5 Prozent des Kaufpreises."] },
+        { "nb": "fellesgjeld", "pos": "subst", "g": "m", "forms": ["fellesgjelden", "-", "-"], "de": "gemeinsame Schulden (Genossenschaft)", "en": "shared debt", "ex": ["Leiligheten har høy fellesgjeld.", "Auf der Wohnung lasten hohe Gemeinschaftsschulden."] },
+        { "nb": "felleskostnader", "pos": "subst", "plOnly": true, "forms": ["-", "felleskostnader", "felleskostnadene"], "de": "Nebenkosten, Hausgeld", "en": "common costs", "ex": ["Felleskostnadene er 3500 kroner i måneden.", "Das Hausgeld beträgt 3500 Kronen im Monat."] },
+        { "nb": "selveier", "pos": "subst", "g": "m", "forms": ["selveieren", "selveiere", "selveierne"], "de": "Eigentümer(in) (Wohnungseigentum)", "en": "freeholder", "ex": ["Er leiligheten selveier eller borettslag?", "Ist die Wohnung Eigentum oder Genossenschaft?"] },
+        { "nb": "tilstandsrapport", "pos": "subst", "g": "m", "forms": ["tilstandsrapporten", "tilstandsrapporter", "tilstandsrapportene"], "de": "Zustandsbericht, Gutachten", "en": "condition report", "ex": ["Les tilstandsrapporten før visningen.", "Lies den Zustandsbericht vor der Besichtigung."] }
+      ],
+      "sentences": [
+        { "nb": "Leiligheten ble solgt over prisantydning.", "de": "Die Wohnung wurde über dem Angebotspreis verkauft." },
+        { "nb": "Overtakelsen er 1. august.", "de": "Die Übergabe ist am 1. August." },
+        { "nb": "Boligene blir stadig dyrere.", "de": "Die Wohnungen werden immer teurer." }
+      ]
+    },
+    {
+      "title": "Zinsen",
+      "words": [
+        { "nb": "fast rente", "pos": "uttr", "de": "fester Zins", "en": "fixed rate", "ex": ["Vi har bundet halve lånet til fast rente.", "Wir haben die Hälfte des Kredits mit festem Zins abgeschlossen."] },
+        { "nb": "flytende rente", "pos": "uttr", "de": "variabler Zins", "en": "floating rate", "ex": ["De fleste i Norge har flytende rente.", "Die meisten in Norwegen haben einen variablen Zins."] },
+        { "nb": "renteøkning", "pos": "subst", "g": "m", "forms": ["renteøkningen", "renteøkninger", "renteøkningene"], "de": "Zinserhöhung", "en": "rate rise", "ex": ["En renteøkning merkes raskt i lommeboka.", "Eine Zinserhöhung spürt man schnell im Geldbeutel."] },
+        { "nb": "øke", "pos": "verb", "forms": ["øker", "økte", "økt"], "de": "steigen; erhöhen", "en": "to increase", "ex": ["Renten har økt tre ganger i år.", "Der Zins ist dieses Jahr dreimal gestiegen."] },
+        { "nb": "synke", "pos": "verb", "forms": ["synker", "sank", "sunket"], "de": "sinken", "en": "to sink, fall", "ex": ["Boligprisene sank litt i høst.", "Die Immobilienpreise sind im Herbst etwas gesunken."] },
+        { "nb": "kostnad", "pos": "subst", "g": "m", "forms": ["kostnaden", "kostnader", "kostnadene"], "de": "Kosten", "en": "cost", "ex": ["Hva er de totale kostnadene?", "Was sind die Gesamtkosten?"] },
+        { "nb": "stadig", "pos": "adv", "de": "immer (+ Komparativ); ständig", "en": "increasingly; constantly", "ex": ["Stadig flere jobber hjemmefra.", "Immer mehr Leute arbeiten von zu Hause."] },
+        { "nb": "betjene", "pos": "verb", "forms": ["betjener", "betjente", "betjent"], "de": "bedienen; (Schulden) tragen können", "en": "to serve; to service (a debt)", "ex": ["Banken sjekker at du kan betjene lånet.", "Die Bank prüft, ob du den Kredit bedienen kannst."] },
+        { "nb": "nominell", "pos": "adj", "forms": ["nominelt", "nominelle"], "de": "nominal", "en": "nominal", "ex": ["Den nominelle renten er fem prosent.", "Der Nominalzins beträgt fünf Prozent."] },
+        { "nb": "effektiv rente", "pos": "uttr", "de": "Effektivzins", "en": "effective rate (APR)", "ex": ["Sammenlign alltid effektiv rente, ikke bare nominell.", "Vergleiche immer den Effektivzins, nicht nur den Nominalzins."] }
+      ],
+      "sentences": [
+        { "nb": "Jo høyere renten er, desto dyrere blir lånet.", "de": "Je höher der Zins, desto teurer der Kredit." },
+        { "nb": "De fleste i Norge har flytende rente.", "de": "Die meisten in Norwegen haben einen variablen Zins." },
+        { "nb": "Banken sjekker at du kan betjene lånet.", "de": "Die Bank prüft, ob du den Kredit bedienen kannst." },
+        { "nb": "Jo før, jo bedre.", "de": "Je früher, desto besser." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Den første leiligheten",
+    "nb": [
+      "Lena og Jonas har lenge drømt om en egen leilighet. I januar fikk de finansieringsbevis fra banken på 3,8 millioner kroner. I tillegg hadde de spart 600 000 kroner i egenkapital.",
+      "På visningen i Åsane var det mange folk. Prisantydningen var 3,9 millioner, men budrunden gikk raskt. Etter en time og sju bud på SMS fikk de tilslaget: 4,15 millioner kroner.",
+      "«Det var mer enn vi hadde planlagt», sier Lena. «Jo lenger budrunden varte, desto mer nervøse ble vi.»",
+      "I mars underskrev de kjøpekontrakten, og overtakelsen var 1. mai. Lånet har flytende rente og en nedbetalingstid på 30 år. Terminbeløpet blir rundt 21 000 kroner i måneden.",
+      "«Vi vet at renten kan øke», sier Jonas. «Derfor har vi laget et budsjett som tåler en renteøkning.»"
+    ],
+    "de": [
+      "Lena und Jonas träumen schon lange von einer eigenen Wohnung. Im Januar bekamen sie von der Bank eine Finanzierungsbestätigung über 3,8 Millionen Kronen. Außerdem hatten sie 600 000 Kronen Eigenkapital gespart.",
+      "Bei der Besichtigung in Åsane waren viele Leute. Der Angebotspreis lag bei 3,9 Millionen, aber die Bieterrunde ging schnell. Nach einer Stunde und sieben Geboten per SMS bekamen sie den Zuschlag: 4,15 Millionen Kronen.",
+      "„Das war mehr, als wir geplant hatten“, sagt Lena. „Je länger die Bieterrunde dauerte, desto nervöser wurden wir.“",
+      "Im März unterschrieben sie den Kaufvertrag, die Übergabe war am 1. Mai. Der Kredit hat einen variablen Zins und eine Laufzeit von 30 Jahren. Die Rate liegt bei etwa 21 000 Kronen im Monat.",
+      "„Wir wissen, dass der Zins steigen kann“, sagt Jonas. „Deshalb haben wir ein Budget gemacht, das eine Zinserhöhung verkraftet.“"
+    ],
+    "q": [
+      { "q": "Hvor høy var prisantydningen?", "a": ["3,9 millioner kroner.", "4,15 millioner kroner.", "600 000 kroner."] },
+      { "q": "Hvordan ga de bud?", "a": ["På SMS.", "På visningen.", "Hos banken."] },
+      { "q": "Hvorfor har de laget et budsjett?", "a": ["Fordi renten kan øke.", "Fordi banken krevde det.", "Fordi de vil selge leiligheten."] }
+    ]
+  }
+}

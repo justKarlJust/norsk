@@ -60,6 +60,8 @@ const MANUAL_OK = {
   'ødelagt': 'Partizip von ødelegge: ødelagt / ødelagte',
   'forsinket': 'Partizip von forsinke: forsinket / forsinkede',
   'siste': 'bestimmte Form von sist',
+  'felleskostnader': 'Plural von felles·kostnad: kostnader / kostnadene (ordbokene: kostnad)',
+  'oljeinntekter': 'Plural von olje·inntekt: inntekter / inntektene (ordbokene: inntekt)',
   'penger': 'Plural von penge: penger / pengene',
   'kontanter': 'Plural von kontant (m): kontanter / kontantene',
   bybane: 'Zusammensetzung by + bane (m): banen / baner / banene'

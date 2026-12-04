@@ -1,0 +1,121 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "nr": 6,
+  "title": "Helsevesenet",
+  "titleDe": "Das Gesundheitssystem",
+  "intro": "Überweisung, Warteliste, Eigenanteil – und das Passiv in allen Zeiten.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "So funktioniert das Gesundheitssystem",
+      "md": [
+        "- [[fastlege]]: Jeder hat Anspruch auf einen festen Hausarzt. Termine gibt es über helsenorge.no oder per Telefon.",
+        "- Zum Facharzt oder ins Krankenhaus kommst du meist nur mit einer [[henvisning]] (Überweisung) vom Hausarzt.",
+        "- [[egenandel]]: Für Arztbesuche, Physiotherapie und viele Medikamente zahlst du einen Eigenanteil – bis zu einer Obergrenze von gut 3000 Kronen im Jahr. Danach bekommst du automatisch ein [[frikort]] und zahlst den Rest des Jahres nichts mehr.",
+        "- Stationäre Behandlung im Krankenhaus ist kostenlos.",
+        "- Abends, nachts und am Wochenende: [[legevakt]], Telefon 116 117. Lebensgefahr: 113.",
+        "> ⚠ Die Obergrenze wird jedes Jahr angepasst – aktuelle Zahlen auf helsenorge.no."
+      ]
+    },
+    {
+      "title": "Das Passiv in allen Zeiten",
+      "md": [
+        "| Zeit | bli-Passiv | s-Passiv |",
+        "|---|---|---|",
+        "| Präsens | [[Pasienten blir undersøkt.]] | [[Pasienten undersøkes.]] |",
+        "| Präteritum | [[Pasienten ble undersøkt.]] | – |",
+        "| Perfekt | [[Pasienten har blitt undersøkt.]] | – |",
+        "| mit Modalverb | [[Pasienten må bli undersøkt.]] | [[Pasienten må undersøkes.]] |",
+        "- Wer es tut, steht mit [[av]]: [[Hun ble operert av en spesialist.]]",
+        "- Im Perfekt geht auch [[er blitt]]: [[Han er blitt operert.]] – beides ist korrekt.",
+        "- Das s-Passiv steht vor allem im Präsens und nach Modalverben, typisch für Anweisungen: [[Medisinen tas med vann.]] · [[Timen må avbestilles innen 24 timer.]]",
+        "- Feste Wendungen: [[bli lagt inn]] – stationär aufgenommen werden · [[bli skrevet ut]] – entlassen werden.",
+        "> bli + Partizip funktioniert fast genau wie *werden* + Partizip im Deutschen."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Das System",
+      "words": [
+        { "nb": "pasient", "pos": "subst", "g": "m", "forms": ["pasienten", "pasienter", "pasientene"], "de": "Patient(in)", "en": "patient", "ex": ["Pasienten ble sendt hjem.", "Der Patient wurde nach Hause geschickt."] },
+        { "nb": "henvisning", "pos": "subst", "g": "m", "forms": ["henvisningen", "henvisninger", "henvisningene"], "de": "Überweisung (zum Facharzt)", "en": "referral", "ex": ["Fastlegen skrev en henvisning til sykehuset.", "Der Hausarzt stellte eine Überweisung ins Krankenhaus aus."] },
+        { "nb": "spesialist", "pos": "subst", "g": "m", "forms": ["spesialisten", "spesialister", "spesialistene"], "de": "Facharzt, Fachärztin", "en": "specialist", "ex": ["Du trenger henvisning for å gå til en spesialist.", "Für einen Facharzt brauchst du eine Überweisung."] },
+        { "nb": "venteliste", "pos": "subst", "g": "m", "forms": ["ventelisten", "ventelister", "ventelistene"], "de": "Warteliste", "en": "waiting list", "ex": ["Hun står på venteliste for en operasjon.", "Sie steht auf der Warteliste für eine Operation."] },
+        { "nb": "ventetid", "pos": "subst", "g": "m", "forms": ["ventetiden", "ventetider", "ventetidene"], "de": "Wartezeit", "en": "waiting time", "ex": ["Ventetiden er tre måneder.", "Die Wartezeit beträgt drei Monate."] },
+        { "nb": "egenandel", "pos": "subst", "g": "m", "forms": ["egenandelen", "egenandeler", "egenandelene"], "de": "Eigenanteil, Zuzahlung", "en": "co-payment", "ex": ["Hvor mye er egenandelen hos legen?", "Wie hoch ist die Zuzahlung beim Arzt?"] },
+        { "nb": "frikort", "pos": "subst", "g": "n", "forms": ["frikortet", "frikort", "frikortene"], "de": "Befreiungskarte (keine Zuzahlungen mehr)", "en": "exemption card", "ex": ["Når du har frikort, betaler du ingen egenandel.", "Mit Befreiungskarte zahlst du keinen Eigenanteil."] },
+        { "nb": "journal", "pos": "subst", "g": "m", "forms": ["journalen", "journaler", "journalene"], "de": "Krankenakte", "en": "medical record", "ex": ["Du kan lese journalen din på nettet.", "Du kannst deine Krankenakte online lesen."] },
+        { "nb": "akutt", "pos": "adj", "forms": ["akutt", "akutte"], "de": "akut", "en": "acute, urgent", "ex": ["Er det akutt, må du ringe 113.", "Ist es ein Notfall, musst du 113 anrufen."] },
+        { "nb": "fysioterapeut", "pos": "subst", "g": "m", "forms": ["fysioterapeuten", "fysioterapeuter", "fysioterapeutene"], "de": "Physiotherapeut(in)", "en": "physiotherapist", "ex": ["Etter operasjonen går hun til fysioterapeut.", "Nach der Operation geht sie zur Physiotherapie."] }
+      ],
+      "sentences": [
+        { "nb": "Fastlegen skrev en henvisning til sykehuset.", "de": "Der Hausarzt stellte eine Überweisung ins Krankenhaus aus." },
+        { "nb": "Hun står på venteliste for en operasjon.", "de": "Sie steht auf der Warteliste für eine Operation." },
+        { "nb": "Når du har frikort, betaler du ingen egenandel.", "de": "Mit Befreiungskarte zahlst du keinen Eigenanteil." }
+      ]
+    },
+    {
+      "title": "Behandlung",
+      "words": [
+        { "nb": "undersøkelse", "pos": "subst", "g": "m", "forms": ["undersøkelsen", "undersøkelser", "undersøkelsene"], "de": "Untersuchung", "en": "examination", "ex": ["Undersøkelsen tar en halvtime.", "Die Untersuchung dauert eine halbe Stunde."] },
+        { "nb": "diagnose", "pos": "subst", "g": "m", "forms": ["diagnosen", "diagnoser", "diagnosene"], "de": "Diagnose", "en": "diagnosis", "ex": ["Legen stilte diagnosen raskt.", "Die Ärztin stellte die Diagnose schnell."] },
+        { "nb": "operasjon", "pos": "subst", "g": "m", "forms": ["operasjonen", "operasjoner", "operasjonene"], "de": "Operation", "en": "operation, surgery", "ex": ["Operasjonen gikk bra.", "Die Operation ist gut verlaufen."] },
+        { "nb": "operere", "pos": "verb", "forms": ["opererer", "opererte", "operert"], "de": "operieren", "en": "to operate", "ex": ["Hun ble operert i kneet.", "Sie wurde am Knie operiert."] },
+        { "nb": "legge inn", "pos": "verb", "forms": ["legger inn", "la inn", "lagt inn"], "de": "(stationär) aufnehmen", "en": "to admit (to hospital)", "ex": ["Han ble lagt inn på sykehuset i går.", "Er wurde gestern ins Krankenhaus aufgenommen."] },
+        { "nb": "skrive ut", "pos": "verb", "forms": ["skriver ut", "skrev ut", "skrevet ut"], "de": "entlassen; (Rezept) ausstellen; ausdrucken", "en": "to discharge; to prescribe; to print", "ex": ["Hun ble skrevet ut etter tre dager.", "Sie wurde nach drei Tagen entlassen."] },
+        { "nb": "kronisk", "pos": "adj", "forms": ["kronisk", "kroniske"], "de": "chronisch", "en": "chronic", "ex": ["Hun har en kronisk sykdom.", "Sie hat eine chronische Krankheit."] },
+        { "nb": "bivirkning", "pos": "subst", "g": "m", "forms": ["bivirkningen", "bivirkninger", "bivirkningene"], "de": "Nebenwirkung", "en": "side effect", "ex": ["Medisinen har få bivirkninger.", "Das Medikament hat wenige Nebenwirkungen."] },
+        { "nb": "tilstand", "pos": "subst", "g": "m", "forms": ["tilstanden", "tilstander", "tilstandene"], "de": "Zustand", "en": "condition", "ex": ["Tilstanden hans er stabil.", "Sein Zustand ist stabil."] },
+        { "nb": "blodtrykk", "pos": "subst", "g": "n", "forms": ["blodtrykket", "blodtrykk", "blodtrykkene"], "de": "Blutdruck", "en": "blood pressure", "ex": ["Sykepleieren måler blodtrykket ditt.", "Die Pflegekraft misst deinen Blutdruck."] }
+      ],
+      "sentences": [
+        { "nb": "Hun ble operert av en spesialist.", "de": "Sie wurde von einem Facharzt operiert." },
+        { "nb": "Han har blitt lagt inn på sykehuset.", "de": "Er ist ins Krankenhaus aufgenommen worden." },
+        { "nb": "Medisinen tas med vann.", "de": "Das Medikament wird mit Wasser eingenommen." },
+        { "nb": "Timen må avbestilles innen 24 timer.", "de": "Der Termin muss innerhalb von 24 Stunden abgesagt werden." }
+      ]
+    },
+    {
+      "title": "Gesund leben",
+      "words": [
+        { "nb": "forebygge", "pos": "verb", "forms": ["forebygger", "forebygde", "forebygd"], "de": "vorbeugen", "en": "to prevent", "ex": ["Mosjon kan forebygge mange sykdommer.", "Bewegung kann vielen Krankheiten vorbeugen."] },
+        { "nb": "psykisk", "pos": "adj", "forms": ["psykisk", "psykiske"], "de": "psychisch", "en": "mental", "ex": ["Psykisk helse er like viktig som fysisk helse.", "Psychische Gesundheit ist genauso wichtig wie körperliche."] },
+        { "nb": "fysisk", "pos": "adj", "forms": ["fysisk", "fysiske"], "de": "körperlich, physisch", "en": "physical", "ex": ["Jobben er fysisk tung.", "Die Arbeit ist körperlich anstrengend."] },
+        { "nb": "sunn", "pos": "adj", "forms": ["sunt", "sunne"], "de": "gesund", "en": "healthy", "ex": ["Det er sunt å gå tur hver dag.", "Es ist gesund, jeden Tag spazieren zu gehen."] },
+        { "nb": "mosjon", "pos": "subst", "g": "m", "forms": ["mosjonen", "-", "-"], "de": "Bewegung, Sport", "en": "exercise", "ex": ["Litt mosjon hver dag er bra for helsen.", "Etwas Bewegung jeden Tag ist gut für die Gesundheit."] },
+        { "nb": "kosthold", "pos": "subst", "g": "n", "forms": ["kostholdet", "kosthold", "kostholdene"], "de": "Ernährung", "en": "diet", "ex": ["Hun har et sunt kosthold.", "Sie ernährt sich gesund."] },
+        { "nb": "søvn", "pos": "subst", "g": "m", "forms": ["søvnen", "-", "-"], "de": "Schlaf", "en": "sleep", "ex": ["Jeg får for lite søvn.", "Ich bekomme zu wenig Schlaf."] },
+        { "nb": "livsstil", "pos": "subst", "g": "m", "forms": ["livsstilen", "livsstiler", "livsstilene"], "de": "Lebensstil", "en": "lifestyle", "ex": ["Han har endret livsstil.", "Er hat seinen Lebensstil geändert."] },
+        { "nb": "overvekt", "pos": "subst", "g": "m", "forms": ["overvekten", "-", "-"], "de": "Übergewicht", "en": "overweight", "ex": ["Overvekt kan gi høyt blodtrykk.", "Übergewicht kann zu hohem Blutdruck führen."] },
+        { "nb": "belastning", "pos": "subst", "g": "m", "forms": ["belastningen", "belastninger", "belastningene"], "de": "Belastung", "en": "strain, burden", "ex": ["Stress er en stor belastning for kroppen.", "Stress ist eine große Belastung für den Körper."] }
+      ],
+      "sentences": [
+        { "nb": "Mosjon kan forebygge mange sykdommer.", "de": "Bewegung kann vielen Krankheiten vorbeugen." },
+        { "nb": "Psykisk helse er like viktig som fysisk helse.", "de": "Psychische Gesundheit ist genauso wichtig wie körperliche." },
+        { "nb": "Jeg får for lite søvn.", "de": "Ich bekomme zu wenig Schlaf." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "På venteliste",
+    "nb": [
+      "Hilde fra Voss hadde hatt vondt i kneet i flere måneder. Til slutt bestilte hun time hos fastlegen. Kneet ble undersøkt, og hun ble sendt til røntgen. Etterpå skrev fastlegen en henvisning til sykehuset i Bergen.",
+      "Så begynte ventingen. Hilde ble satt på venteliste, og ventetiden var tolv uker. «Det var tungt, men smertene ble behandlet med medisiner i mellomtiden», forteller hun.",
+      "I mai ble hun kalt inn til operasjon. Hun ble lagt inn om morgenen og operert samme dag. Allerede dagen etter ble hun skrevet ut.",
+      "Nå går Hilde til fysioterapeut to ganger i uka. «Egenandelene ble ganske dyre, men etter en stund fikk jeg frikort. Systemet er ikke perfekt, men jeg ble godt tatt vare på.»"
+    ],
+    "de": [
+      "Hilde aus Voss hatte seit mehreren Monaten Schmerzen im Knie. Schließlich machte sie einen Termin bei ihrer Hausärztin. Das Knie wurde untersucht, und sie wurde zum Röntgen geschickt. Danach stellte die Hausärztin eine Überweisung ins Krankenhaus in Bergen aus.",
+      "Dann begann das Warten. Hilde wurde auf die Warteliste gesetzt, und die Wartezeit betrug zwölf Wochen. „Das war hart, aber die Schmerzen wurden in der Zwischenzeit mit Medikamenten behandelt“, erzählt sie.",
+      "Im Mai wurde sie zur Operation einbestellt. Sie wurde morgens aufgenommen und am selben Tag operiert. Schon am nächsten Tag wurde sie entlassen.",
+      "Jetzt geht Hilde zweimal pro Woche zur Physiotherapie. „Die Zuzahlungen wurden ziemlich teuer, aber nach einer Weile bekam ich die Befreiungskarte. Das System ist nicht perfekt, aber ich wurde gut versorgt.“"
+    ],
+    "q": [
+      { "q": "Hvem skrev henvisningen?", "a": ["Fastlegen.", "Fysioterapeuten.", "Hilde selv."] },
+      { "q": "Hvor lenge ventet Hilde på operasjonen?", "a": ["Tolv uker.", "Tolv dager.", "Ett år."] },
+      { "q": "Når ble hun skrevet ut?", "a": ["Dagen etter operasjonen.", "Samme morgen.", "Etter en uke."] }
+    ]
+  }
+}

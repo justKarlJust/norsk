@@ -1,0 +1,120 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "nr": 10,
+  "title": "Økonomi og samfunn",
+  "titleDe": "Norges Bank, Ölfonds, Konjunktur",
+  "intro": "Leitzins, Ölfonds, Inflation – und wie man Nachrichten in indirekter Rede wiedergibt.",
+  "grammarAt": 1,
+  "grammar": [
+    {
+      "title": "Norges Bank und der Ölfonds",
+      "md": [
+        "- [[Norges Bank]] ist die Zentralbank. Sie legt den Leitzins ([[styringsrenten]]) fest, auf acht Sitzungen im Jahr. Ziel: eine Inflation um 2 %.",
+        "- [[Oljefondet]] (offiziell *Statens pensjonsfond utland*) legt die Öleinnahmen des Staates im Ausland an: in Aktien, Anleihen und Immobilien in rund 70 Ländern. Er wird von Norges Bank verwaltet.",
+        "- Wert: rund 20 000 Milliarden Kronen (⚠ Stand 2025, schwankt täglich – nbim.no).",
+        "- [[handlingsregelen]]: Der Staat soll im Schnitt nur etwa 3 % des Fondswerts pro Jahr im Haushalt ausgeben – ungefähr die erwartete Realrendite.",
+        "- Eine schwache Krone macht Importe teurer und Exporte günstiger."
+      ]
+    },
+    {
+      "title": "Indirekte Rede mit Zeitverschiebung",
+      "md": [
+        "Norwegisch hat keinen Konjunktiv wie das Deutsche („sie sagte, der Zins *bleibe* …“). Stattdessen verschiebt sich die Zeit – wie im Englischen:",
+        "| direkt | indirekt nach [[sa]] |",
+        "|---|---|",
+        "| [[«Renten er for høy.»]] | [[Hun sa at renten var for høy.]] |",
+        "| [[«Vi har bestemt oss.»]] | [[Hun sa at de hadde bestemt seg.]] |",
+        "| [[«Renten vil gå ned.»]] | [[Hun sa at renten ville gå ned.]] |",
+        "| [[«Vi kan ikke love noe.»]] | [[Hun sa at de ikke kunne love noe.]] |",
+        "- Nach einem Verb im Präsens ([[sier]]) bleibt die Zeit: [[Hun sier at renten er for høy.]]",
+        "- Fragen werden mit [[om]] oder Fragewort angeschlossen: [[Han spurte om renten ville gå ned.]] · [[Hun spurte hvorfor kronen var så svak.]]",
+        "- Im Nebensatz steht [[ikke]] vor dem Verb: [[… at de ikke kunne love noe]]."
+      ]
+    }
+  ],
+  "units": [
+    {
+      "title": "Die Zentralbank",
+      "words": [
+        { "nb": "sentralbank", "pos": "subst", "g": "m", "forms": ["sentralbanken", "sentralbanker", "sentralbankene"], "de": "Zentralbank", "en": "central bank", "ex": ["Norges Bank er Norges sentralbank.", "Norges Bank ist Norwegens Zentralbank."] },
+        { "nb": "styringsrente", "pos": "subst", "g": "m", "forms": ["styringsrenten", "styringsrenter", "styringsrentene"], "de": "Leitzins", "en": "policy rate", "ex": ["Norges Bank holdt styringsrenten uendret.", "Norges Bank ließ den Leitzins unverändert."] },
+        { "nb": "pengepolitikk", "pos": "subst", "g": "m", "forms": ["pengepolitikken", "-", "-"], "de": "Geldpolitik", "en": "monetary policy", "ex": ["Målet med pengepolitikken er lav og stabil inflasjon.", "Ziel der Geldpolitik ist eine niedrige und stabile Inflation."] },
+        { "nb": "prisvekst", "pos": "subst", "g": "m", "forms": ["prisveksten", "-", "-"], "de": "Preisanstieg, Teuerung", "en": "price growth, inflation", "ex": ["Prisveksten var høy i 2022 og 2023.", "Die Teuerung war 2022 und 2023 hoch."] },
+        { "nb": "inflasjonsmål", "pos": "subst", "g": "n", "forms": ["inflasjonsmålet", "inflasjonsmål", "inflasjonsmålene"], "de": "Inflationsziel", "en": "inflation target", "ex": ["Inflasjonsmålet er to prosent.", "Das Inflationsziel liegt bei zwei Prozent."] },
+        { "nb": "kronekurs", "pos": "subst", "g": "m", "forms": ["kronekursen", "kronekurser", "kronekursene"], "de": "Kronenkurs", "en": "krone exchange rate", "ex": ["Kronekursen påvirker prisene på importvarer.", "Der Kronenkurs beeinflusst die Preise von Importwaren."] },
+        { "nb": "svak", "pos": "adj", "forms": ["svakt", "svake"], "de": "schwach", "en": "weak", "ex": ["En svak krone gjør ferie i utlandet dyrere.", "Eine schwache Krone macht Urlaub im Ausland teurer."] },
+        { "nb": "heve", "pos": "verb", "forms": ["hever", "hevet", "hevet"], "de": "anheben; (Geld) abheben", "en": "to raise; to withdraw", "ex": ["Sentralbanken hevet renten i fjor.", "Die Zentralbank hat den Zins letztes Jahr angehoben."] },
+        { "nb": "senke", "pos": "verb", "forms": ["senker", "senket", "senket"], "de": "senken", "en": "to lower", "ex": ["Norges Bank senket renten med 0,25 prosentpoeng.", "Norges Bank senkte den Zins um 0,25 Prozentpunkte."] },
+        { "nb": "uendret", "pos": "adj", "forms": ["uendret", "uendrede"], "de": "unverändert", "en": "unchanged", "ex": ["Renten er uendret.", "Der Zins ist unverändert."] }
+      ],
+      "sentences": [
+        { "nb": "Norges Bank holdt styringsrenten uendret.", "de": "Norges Bank ließ den Leitzins unverändert." },
+        { "nb": "Inflasjonsmålet er to prosent.", "de": "Das Inflationsziel liegt bei zwei Prozent." },
+        { "nb": "Hun sa at renten ville gå ned.", "de": "Sie sagte, der Zins werde sinken." }
+      ]
+    },
+    {
+      "title": "Der Ölfonds",
+      "words": [
+        { "nb": "oljefond", "pos": "subst", "g": "n", "forms": ["oljefondet", "oljefond", "oljefondene"], "de": "Ölfonds", "en": "oil fund", "ex": ["Oljefondet er et av verdens største fond.", "Der Ölfonds ist einer der größten Fonds der Welt."] },
+        { "nb": "handlingsregel", "pos": "subst", "g": "m", "forms": ["handlingsregelen", "handlingsregler", "handlingsreglene"], "de": "Haushaltsregel (Ölfonds)", "en": "fiscal rule", "ex": ["Handlingsregelen sier hvor mye av fondet politikerne kan bruke.", "Die Haushaltsregel legt fest, wie viel vom Fonds die Politik ausgeben darf."] },
+        { "nb": "statsbudsjett", "pos": "subst", "g": "n", "forms": ["statsbudsjettet", "statsbudsjetter", "statsbudsjettene"], "de": "Staatshaushalt", "en": "national budget", "ex": ["Regjeringen legger fram statsbudsjettet i oktober.", "Die Regierung legt den Staatshaushalt im Oktober vor."] },
+        { "nb": "oljeinntekter", "pos": "subst", "plOnly": true, "forms": ["-", "oljeinntekter", "oljeinntektene"], "de": "Öleinnahmen", "en": "oil revenues", "ex": ["Oljeinntektene går inn i fondet.", "Die Öleinnahmen fließen in den Fonds."] },
+        { "nb": "velferdsstat", "pos": "subst", "g": "m", "forms": ["velferdsstaten", "velferdsstater", "velferdsstatene"], "de": "Sozialstaat", "en": "welfare state", "ex": ["Den norske velferdsstaten er dyr å drive.", "Der norwegische Sozialstaat ist teuer im Unterhalt."] },
+        { "nb": "fremtidig", "pos": "adj", "forms": ["fremtidig", "fremtidige"], "de": "zukünftig", "en": "future", "ex": ["Fondet skal komme fremtidige generasjoner til gode.", "Der Fonds soll künftigen Generationen zugutekommen."] },
+        { "nb": "generasjon", "pos": "subst", "g": "m", "forms": ["generasjonen", "generasjoner", "generasjonene"], "de": "Generation", "en": "generation", "ex": ["Tre generasjoner bor i samme hus.", "Drei Generationen wohnen im selben Haus."] },
+        { "nb": "etisk", "pos": "adj", "forms": ["etisk", "etiske"], "de": "ethisch", "en": "ethical", "ex": ["Fondet har etiske retningslinjer.", "Der Fonds hat ethische Richtlinien."] },
+        { "nb": "bærekraftig", "pos": "adj", "forms": ["bærekraftig", "bærekraftige"], "de": "nachhaltig", "en": "sustainable", "ex": ["Er norsk økonomi bærekraftig uten olje?", "Ist die norwegische Wirtschaft ohne Öl nachhaltig?"] },
+        { "nb": "forbruk", "pos": "subst", "g": "n", "forms": ["forbruket", "-", "-"], "de": "Verbrauch, Konsum", "en": "consumption", "ex": ["Forbruket i husholdningene falt i fjor.", "Der Konsum der Haushalte ist letztes Jahr gesunken."] }
+      ],
+      "sentences": [
+        { "nb": "Oljeinntektene går inn i fondet.", "de": "Die Öleinnahmen fließen in den Fonds." },
+        { "nb": "Fondet har etiske retningslinjer.", "de": "Der Fonds hat ethische Richtlinien." },
+        { "nb": "Han spurte om fondet var bærekraftig.", "de": "Er fragte, ob der Fonds nachhaltig sei." }
+      ]
+    },
+    {
+      "title": "Konjunktur",
+      "words": [
+        { "nb": "konjunktur", "pos": "subst", "g": "m", "forms": ["konjunkturen", "konjunkturer", "konjunkturene"], "de": "Konjunktur", "en": "business cycle", "ex": ["Konjunkturene er svake for tiden.", "Die Konjunktur ist zurzeit schwach."] },
+        { "nb": "vekst", "pos": "subst", "g": "m", "forms": ["veksten", "-", "-"], "de": "Wachstum", "en": "growth", "ex": ["Veksten i økonomien er lav.", "Das Wirtschaftswachstum ist niedrig."] },
+        { "nb": "nedgang", "pos": "subst", "g": "m", "forms": ["nedgangen", "nedganger", "nedgangene"], "de": "Rückgang, Abschwung", "en": "decline, downturn", "ex": ["Det er en nedgang i boligsalget.", "Der Wohnungsverkauf geht zurück."] },
+        { "nb": "arbeidsledighet", "pos": "subst", "g": "m", "forms": ["arbeidsledigheten", "-", "-"], "de": "Arbeitslosigkeit", "en": "unemployment", "ex": ["Arbeidsledigheten i Norge er lav.", "Die Arbeitslosigkeit in Norwegen ist niedrig."] },
+        { "nb": "BNP", "pos": "uttr", "de": "BIP (Bruttoinlandsprodukt)", "en": "GDP", "note": "Ausgeschrieben: bruttonasjonalprodukt.", "ex": ["BNP vokste med én prosent i fjor.", "Das BIP ist letztes Jahr um ein Prozent gewachsen."] },
+        { "nb": "eksport", "pos": "subst", "g": "m", "forms": ["eksporten", "-", "-"], "de": "Export", "en": "export", "ex": ["Fisk er en viktig del av eksporten.", "Fisch ist ein wichtiger Teil des Exports."] },
+        { "nb": "import", "pos": "subst", "g": "m", "forms": ["importen", "-", "-"], "de": "Import", "en": "import", "ex": ["Importen av elbiler har økt.", "Der Import von E-Autos ist gestiegen."] },
+        { "nb": "lavkonjunktur", "pos": "subst", "g": "m", "forms": ["lavkonjunkturen", "lavkonjunkturer", "lavkonjunkturene"], "de": "Rezession, Konjunkturflaute", "en": "recession", "ex": ["I en lavkonjunktur mister mange jobben.", "In einer Rezession verlieren viele ihre Arbeit."] },
+        { "nb": "kjøpekraft", "pos": "subst", "g": "m", "forms": ["kjøpekraften", "-", "-"], "de": "Kaufkraft", "en": "purchasing power", "ex": ["Høy prisvekst svekker kjøpekraften.", "Hohe Teuerung schwächt die Kaufkraft."] },
+        { "nb": "lønnsvekst", "pos": "subst", "g": "m", "forms": ["lønnsveksten", "-", "-"], "de": "Lohnwachstum", "en": "wage growth", "ex": ["Lønnsveksten var høyere enn prisveksten.", "Die Löhne stiegen stärker als die Preise."] }
+      ],
+      "sentences": [
+        { "nb": "Arbeidsledigheten i Norge er lav.", "de": "Die Arbeitslosigkeit in Norwegen ist niedrig." },
+        { "nb": "Høy prisvekst svekker kjøpekraften.", "de": "Hohe Teuerung schwächt die Kaufkraft." },
+        { "nb": "Økonomen sa at veksten hadde vært lav.", "de": "Der Ökonom sagte, das Wachstum sei niedrig gewesen." }
+      ]
+    }
+  ],
+  "text": {
+    "title": "Rentemøtet",
+    "nb": [
+      "Torsdag morgen klokka ti sto sentralbanksjefen foran journalistene. Hun sa at Norges Bank hadde bestemt å holde styringsrenten uendret.",
+      "Hun forklarte at prisveksten fortsatt var høyere enn inflasjonsmålet på to prosent. Samtidig var arbeidsledigheten lav, og lønnsveksten hadde vært høy. «Vi må være tålmodige», sa hun.",
+      "En journalist spurte om renten ville bli satt ned før jul. Sentralbanksjefen svarte at det var for tidlig å si, men at renten sannsynligvis ville gå litt ned i løpet av neste år.",
+      "For Lena og Jonas, som nettopp har kjøpt leilighet, var det ikke gode nyheter. «Vi hadde håpet at renten skulle synke», sier Lena. «Men heldigvis har vi en buffer.»",
+      "Flere økonomer mener at en svak krone gjør det vanskeligere å få ned prisveksten, fordi importvarer blir dyrere."
+    ],
+    "de": [
+      "Am Donnerstag um zehn Uhr stand die Zentralbankchefin vor den Journalisten. Sie sagte, Norges Bank habe beschlossen, den Leitzins unverändert zu lassen.",
+      "Sie erklärte, die Teuerung liege noch immer über dem Inflationsziel von zwei Prozent. Gleichzeitig sei die Arbeitslosigkeit niedrig und das Lohnwachstum hoch gewesen. „Wir müssen geduldig sein“, sagte sie.",
+      "Ein Journalist fragte, ob der Zins vor Weihnachten gesenkt werde. Die Zentralbankchefin antwortete, dafür sei es zu früh, aber der Zins werde im Laufe des nächsten Jahres wahrscheinlich etwas sinken.",
+      "Für Lena und Jonas, die gerade eine Wohnung gekauft haben, waren das keine guten Nachrichten. „Wir hatten gehofft, dass der Zins sinkt“, sagt Lena. „Aber zum Glück haben wir einen Puffer.“",
+      "Mehrere Ökonomen meinen, dass eine schwache Krone es schwerer macht, die Teuerung zu senken, weil Importwaren teurer werden."
+    ],
+    "q": [
+      { "q": "Hva bestemte Norges Bank?", "a": ["Å holde styringsrenten uendret.", "Å heve renten.", "Å senke renten."] },
+      { "q": "Hva spurte journalisten om?", "a": ["Om renten ville bli satt ned før jul.", "Om kronen var for sterk.", "Om arbeidsledigheten var høy."] },
+      { "q": "Hvorfor gjør en svak krone det vanskeligere å få ned prisveksten?", "a": ["Fordi importvarer blir dyrere.", "Fordi lønningene synker.", "Fordi eksporten faller."] }
+    ]
+  }
+}

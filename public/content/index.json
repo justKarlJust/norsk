@@ -64,7 +64,12 @@
         "b1/02-arbeidsliv.json",
         "b1/03-arbeidskontrakt.json",
         "b1/04-moter.json",
-        "b1/05-skatt-og-nav.json"
+        "b1/05-skatt-og-nav.json",
+        "b1/06-helsevesenet.json",
+        "b1/07-bank-kontoer.json",
+        "b1/08-lan-og-renter.json",
+        "b1/09-sparing.json",
+        "b1/10-okonomi.json"
       ]
     },
     {
